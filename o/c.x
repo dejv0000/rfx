@@ -13,6 +13,63 @@
       <link>https://www.chosun.com</link>
     </image>
     <item>
+      <title>휴일 아침 대치동 아파트 화재… 70대 부모 사망, 40·50대 아들 부상</title>
+      <link>https://www.chosun.com/national/national_general/2026/11/29/ZKM3FW2FIRAXVHBB2QTHST7J6Y/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/11/29/ZKM3FW2FIRAXVHBB2QTHST7J6Y/</guid>
+      <dc:creator>양인성 기자</dc:creator>
+      <description/>
+      <pubDate>Sun, 29 Nov 2026 01:28:03 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/O5L6N6OONREDNMCYM7DNBUKKX4.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;29일 서울 강남구 대치동의 한 아파트 화재현장/ 연합뉴스&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;휴일 아침 대치동 한 아파트에서 불이 나 70대 부부가 사망하고 40대 아들 2명이 다쳤다.&lt;br&gt;&lt;br&gt;소방 당국에 따르면 29일 오전 6시 32분 서울 강남구 대치동의 지상 15층·지하 1층짜리 아파트 1층에서 화재가 발생해 70대 부부가 심정지 상태로 병원에 이송됐지만 끝내 숨졌다. 함께 살던 40대 아들 2명은 각각 의식 장애와 연기 흡입으로 병원에 옮겨져 치료받고 있다.&lt;br&gt;&lt;br&gt;당시 아들 1명이 창문으로 고개를 내밀며 도움을 요청했고, 아파트 경비원과 주민 등이 돌을 던져 창문을 깨고 그를 구출한 것으로 전해졌다. 70대 부부와 다른 아들 1명은 소방이 현관으로 진입해 구조한 것으로 알려졌다. 불길이 번진 아파트 다른 호실 주민 23명은 스스로 대피했다. 아파트 경비원 A씨는 “화재 당시 큰 소리가 나진 않았으며 집 안에 연기가 가득 찬 상황이었다”고 했다.&lt;br&gt;&lt;br&gt;신고를 받고 출동한 소방은 장비 28대와 인원 112명을 동원해 화재 발생 20여 분 만인 오전 6시 50분쯤 불길을 잡았고 그로부터 약 15분 뒤인 7시 6분 불을 완전히 껐다. 소방은 정확한 화재 원인을 조사 중이다.&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>인천 대초지도 인근 해상서 부선과 어선 충돌... 실종자 1명 수색</title>
+      <link>https://www.chosun.com/national/incident/2026/11/29/6CEFIFBOPVDXDDRI445HOW44XU/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/incident/2026/11/29/6CEFIFBOPVDXDDRI445HOW44XU/</guid>
+      <dc:creator>인천=이현준 기자</dc:creator>
+      <description/>
+      <pubDate>Sun, 29 Nov 2026 01:16:46 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/THYO5YWSVNHU3PWU7F2EF2ZOOM.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;실종자 수색 중인 해경./ 인천 해양경찰서&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;인천 옹진군 해상에서 부선과 어선이 충돌해 어선에 타고 있던 1명이 실종됐다. &lt;br&gt;&lt;br&gt;29일 인천 해양경찰서에 따르면 이날 오전 8시 30분쯤 인천시 옹진군 대초지도 인근 해상에서 3493t급 부선과 9.77t급 어선이 충돌했다.&lt;br&gt;&lt;br&gt;이 사고로 어선이 침몰했고, 어선에 타고 있던 선장 한국인 50대 남성 A씨가 실종됐다. 어선엔 당시 A씨 혼자 타고 있던 것으로 알려졌다.&lt;br&gt;&lt;br&gt;신고는 애초 300t급 예인선과 어선이 충돌했다고 접수됐으나, 해경 확인 결과, 어선이 충돌한 배는 모래를 싣고 있던 부선인 것으로 파악됐다. 부선은 별도의 동력이 없이 짐을 싣고 다니는 배로, 예인선 등 다른 배에 끌려 다닌다. 충돌한 부선은 별다른 손상이 없는 것으로 전해졌다. &lt;br&gt;&lt;br&gt;인천 해경은 경비함정 5척, 연안구조정 3척, 특공대, 구조대, 중부지방해양경찰청 회전익 항공대를 현장에 급파해 수색에 나섰다. &lt;br&gt;&lt;br&gt;한성숙 국무총리는 이번 사고와 관련, “해양수산부와 해양경찰청은 경비함정 및 주변 운항 중인 어선과 공조해 인명 구조를 최우선으로 하고, 정확한 승선원을 확인하는 데에 가능한 모든 조치를 취하라”고 지시했다.&lt;br&gt;&lt;br&gt;이어 행정안전부와 국방부, 인천시 등 관계기관에는 “인명 구조에 필요한 인력과 장비를 적극 지원하고, 현장 구조활동이 원활히 이뤄지도록 적극 협조하라”고 주문했다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/ZFG7JXSVWVCDPLIOK2LVFGHWAQ.png"&gt;&lt;figcaption&gt;&lt;small&gt;인천 대초지도 인근 선박 충돌 사고 위치도./ 인천 해양경찰서&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>인천 영흥도 야산에서 불… 9시간 50여분 만에 진화</title>
+      <link>https://www.chosun.com/national/incident/2026/11/29/2XDYWQWMKFHPVJ2JUSWSIHHLUM/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/incident/2026/11/29/2XDYWQWMKFHPVJ2JUSWSIHHLUM/</guid>
+      <dc:creator>인천=이현준 기자</dc:creator>
+      <description/>
+      <pubDate>Sun, 29 Nov 2026 01:58:41 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MHVNB2B2WJHGXODIDACQLHGZVI.JPG"&gt;&lt;figcaption&gt;&lt;small&gt;119 소방 로고./ 뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;인천 영흥도에서 발생한 산불이 9시간 50여분 만에 꺼졌다.&lt;br&gt;&lt;br&gt;29일 인천소방본부에 따르면, 전날 오후 10시 50분쯤 인천시 옹진군 영흥면 십리포해수욕장 인근 야산에서 화재가 발생했다.&lt;br&gt;&lt;br&gt;이 불로 인명 피해는 없는 것으로 파악됐다. &lt;br&gt;&lt;br&gt;소방 당국은 화재 발생 이후 2시간여 만인 이날 0시 56분쯤 ‘대응 1단계’를 발령하고 진화에 나섰다. 대응 1단계는 관할 소방서 인력 전체가 출동하는 경보령이다. &lt;br&gt;&lt;br&gt;인력 190여 명과 장비 50여 대를 투입해 이날 오전 5시 16분쯤 주불을 잡고 오전 5시 52분쯤 경보령을 해제했다.&lt;br&gt;&lt;br&gt;잔불 정리에 나선 산림과 소방 당국은 이날 오전 8시 45분쯤 불을 모두 껐다. &lt;br&gt;&lt;br&gt;산림과 소방 당국은 정확한 피해 면적과 화재 원인 등을 조사할 예정이다. &lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>강풍 속 경주 산불… 7시간 만에 주불 잡아</title>
+      <link>https://www.chosun.com/national/regional/2026/11/29/SADKELGR4NGDDAKWITRB2OKOIA/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/regional/2026/11/29/SADKELGR4NGDDAKWITRB2OKOIA/</guid>
+      <dc:creator>경주=노인호 기자</dc:creator>
+      <description/>
+      <pubDate>Sun, 29 Nov 2026 01:14:13 +0000</pubDate>
+      <content:encoded>&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/VZQYZAWWTFBKND4KVWCUZZJ354.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;29일 오전 1시 36분쯤 경북 경주시 양남면 상라리 인근 야산 9부 능선에서 산불이 발생해 7시간여만에 진화됐다. 사진은 불이 난 산의 모습./경북소방본부&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;경북 경주시 한 야산에서 원인을 알 수 없는 불이 났다. 산림 당국은 7시간여 만에 주불을 진화했다.&lt;br&gt;&lt;br&gt;29일 경북소방본부에 따르면, 이날 오전 1시 36분쯤 경북 경주시 양남면 상라리 인근 야산 9부 능선에서 산불이 발생했다. &lt;br&gt;&lt;br&gt;강한 바람이 부는 상황에 불이 나자 경주시와 산림 당국 등은 소방 대응 1단계를 발령하고 장비 72대와 인력 253명을 동원해 진화에 나섰다. 오전 7시 10분쯤엔 헬기 13대를 추가 투입했고, 화재 발생 7시간여 만인 오전 9시쯤 주불을 잡았다. 현재 잔불 정리 중이다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/VQMNTRLJZZCZTLPNDSKZWXVIG4.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;소방대원들이 2일 오전 1시 36분쯤 경북 경주시 양남면 상라리 인근 야산 9부 능선 화재 잔불 정리를 하고 있다. /경북소방본부&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;경주시는 산불 발생 직후 확산에 대비해 입산과 현장 주변 접근을 금지하는 내용의 재난 안전 문자를 보내고, 인근 마을 주민 9명의 대피를 유도했다.&lt;br&gt;&lt;br&gt;소방 당국 등은 산불 발생 원인과 피해 규모 등을 조사하고 있다.&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>“나 안 불 건데”… 음주 측정 거부한 운전자들 잇따라 처벌</title>
+      <link>https://www.chosun.com/national/regional/2026/11/29/PINZZCKGPVGGRCU3W2BVJ2UL3M/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/regional/2026/11/29/PINZZCKGPVGGRCU3W2BVJ2UL3M/</guid>
+      <dc:creator>춘천=정성원 기자</dc:creator>
+      <description/>
+      <pubDate>Sun, 29 Nov 2026 01:07:01 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/GBSGEOLGMZSDKODCGZSDSMJUMY.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;춘천지법./뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;경찰의 음주 측정 요구를 거부한 운전자들이 잇따라 처벌받았다.&lt;br&gt;&lt;br&gt;춘천지법 형사2단독 고범진 부장판사는 도로교통법상 음주 측정 거부 혐의로 기소된 A(62)씨에게 징역 1년 6개월에 집행유예 3년을 선고했다고 29일 밝혔다.&lt;br&gt;&lt;br&gt;A씨는 지난 4월 음주 운전 의심 신고를 받고 출동한 경찰관의 음주 측정 요구를 거부한 혐의다. A씨는 허공에 입김을 부는 시늉만 하거나 “나 안 불 건데”라며 음주 측정에 응하지 않은 것으로 조사됐다.&lt;br&gt;&lt;br&gt;재판부는 A씨가 과거 음주 운전으로 벌금형을 받은 전력이 있는데도 또다시 동종 범죄를 저지른 점을 양형에 고려했다.&lt;br&gt;&lt;br&gt;또 고 부장판사는 같은 혐의로 기소된 B(29)씨에게도 벌금 600만원을 선고했다.&lt;br&gt;&lt;br&gt;B씨는 지난 5월 술을 마신 상태에서 운전하다가 신호 대기 중 잠이 들었다. 신고를 받고 출동한 경찰관이 하차를 요구했지만 무시한 채 순찰차를 들이받았다. 이후 음주 측정 요구에도 “타협점을 보자”며 거부하기도 했다.&lt;br&gt;&lt;br&gt;고 부장판사는 “B씨가 범행을 시인한 점, 형사처벌 전력이 없는 점 등을 양형에 참작했다”고 밝혔다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[르포] 밤샘 회식도 귀갓길은 가볍게... 새벽 누비는 ‘반딧불이버스’ 첫 운행</title>
+      <link>https://www.chosun.com/national/2026/11/29/JHNNOMYOHFCVPCPKPISERC3CHY/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/2026/11/29/JHNNOMYOHFCVPCPKPISERC3CHY/</guid>
+      <dc:creator>김양혁 기자(조선비즈)</dc:creator>
+      <description>27일 오후 11시 15분 신분당선강남역 버스정류장. 전광판에 익숙한 버스노선 번호와 함께 ‘반딧01’이라는 노선이 차고지에 있다는 안내가 나와있다. 5분 뒤인 오후 11시 20분 빨간색 버스 한 대가 버스중앙차로로 들어왔다. 이날부터 강남역에서 출발해 홍대입구역까지 총 62개 버스 정류소를 경유하는 ‘반딧불이버스’다.  이날부터 강남역에서 출발해 홍대입구</description>
+      <pubDate>Sat, 28 Nov 2026 23:24:50 +0000</pubDate>
+      <content:encoded>27일 오후 11시 15분 신분당선강남역 버스정류장. 전광판에 익숙한 버스노선 번호와 함께 ‘반딧01’이라는 노선이 차고지에 있다는 안내가 나와있다. 5분 뒤인 오후 11시 20분 빨간색 버스 한 대가 버스중앙차로로 들어왔다. 이날부터 강남역에서 출발해 홍대입구역까지 총 62개 버스 정류소를 경유하는 ‘반딧불이버스’다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/GZSTQYLFMEZWKMRXGJRDKOLCHE.gif"&gt;&lt;figcaption&gt;&lt;small&gt;27일 오후 11시 20분 서울 신분당선강남역에서 첫 운행을 시작한 반딧불이버스에 승객들이 탑승하고 있다. /김양혁 기자&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;이날부터 강남역에서 출발해 홍대입구역까지 총 62개 버스 정류소를 경유하는 ‘반딧불이버스’다. 반딧불이버스는 서울시가 주요 야간명소와 상업지역 등 거점 간 이동에 특화했다. 강남역을 시작으로, 반포한강공원, 서울역, 명동, 동대문디자인플라자(DDP), 광화문 등을 거쳐 홍대입구역에서 회차한다. 운행 구간은 왕복 기준 총 50㎞다.&lt;br&gt;&lt;br&gt;운행 구간은 이동 수요를 고려했다. 서울시가 올해 4~6월 오후 11시부터 다음 날 새벽 2시까지 외국인 관광객의 이동패턴을 분석한 결과, 하루 평균 2만3523명이 이동하고 있었다. 이들의 주요 목적지는 홍대입구, 명동일대, 강남지역, DDP 순으로 많았다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MMZGGNBVMNRGKOBUGIYGCYJQMQ.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;27일 오후 11시 서울 신분당선강남역 버스정류장에 첫 운행을 앞둔 반딧불이버스가 차고지에 있다는 알림이 나와 있다. /김양혁 기자&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;이날 첫차 기준 강남역에서 회차구간인 홍대입구까지 편도 기준 약 1시간 20분이 걸렸다. 첫차 편도 기준 30여개 정류소를 경유하는 동안 탑승객은 10명 안팎이었다. 홍대입구역에서 강남역으로 회차하는 버스도 비슷한 수준이었다. 총 40여명이 탑승할 수 있는 좌석형 광역버스로 운행돼 빈자리가 곳곳에 눈에 띄었다.&lt;br&gt;&lt;br&gt;첫 운행인만큼 시민들이 노선에 익숙치 않은 영향으로 풀이된다. 명동역에서 탑승한 30대 부부는 “목적지가 홍대입구역이라는 안내만 보고 탔다”며 “오늘 첫 운행하는 버스인지 몰랐다”고 말했다. 동교동 삼거리 정류장에 있던 승객은 탑승 전 목적지로 가는지 물었다. 또 반대 방향 정류소에서 목적지로 향하는지 묻는 승객도 있었다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/HBTDMZTEGU4WCZDGMM2DCMZZGQ.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;27일 오후 11시 20분 서울 신분당선강남역에서 첫 운행을 시작한 반딧불이버스 내부. /김양혁 기자&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;늦은 시각 택시에 비해 저렴한 비용으로 이동할 수 있는 수단이 생긴 것에 대해 기대감을 드러내는 반응도 있었다. 광화문역 인근 버스정류장에서 만난 30대 조모씨는 “(반딧불이버스)노선 대부분이 서울 주요 도심지”라며 “부담 없이 이용할 수 있을 것 같다”고 했다.&lt;br&gt;&lt;br&gt;서울시는 한 달 정도 운행을 거치면 유의미한 통계가 나올 것으로 예상하고 있다. 시민과 관광객이 반딧불이버스를 정기 노선으로 인식하는데 시차가 있다는 것이다. 서울시는 총 8대의 차량을 투입해 매일 20~30분 간격으로, 반딧불이버스를 8회 운행할 계획이다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/G5RGCMLCG4YGCMBRGBSWGMZSGQ.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;27일 오후 11시 20분 첫 운행을 시작한 반딧불이버스 노선도. /김양혁 기자&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;아울러 내달부터 지역에서 개최하는 축제와 반딧불이버스를 연계할 예정이다. 반딧불이버스는 내달 11일부터 열리는 ‘2026 서울윈터페스티벌’의 주요 행사장인 광화문광장, DDP 등을 모두 경유한다.&lt;br&gt;&lt;br&gt;서울시 관계자는 “앞으로도 교통 서비스가 시민과 관광객들의 편의 향상뿐만 아니라 관광과 지역상권 활성화 기여까지 다양한 민생 효과로 이어질 수 있게 체감 높은 정책을 적극 추진해 나가겠다”고 말했다.&lt;br&gt;&lt;br&gt;</content:encoded>
+      <media:content url="https://www.chosun.com/resizer/v2/GZSTQYLFMEZWKMRXGJRDKOLCHE.gif?auth=7bed0e64d530450242901a636d718266429dff3112682d8f9c440daf635d53f6&amp;smart=true&amp;width=808&amp;height=424" type="image/jpeg" height="424" width="808">
+        <media:description type="plain">27일 오후 11시 20분 서울 신분당선강남역에서 첫 운행을 시작한 반딧불이버스에 승객들이 탑승하고 있다. /김양혁 기자</media:description>
+      </media:content>
+    </item>
+    <item>
       <title>스토킹에서 살인·살인미수까지 평균 75일…우리가 놓친 위험신호 </title>
       <link>https://www.chosun.com/national/2026/11/29/WYY7K6XH6BG6XIKUVUMHNEYGRE/</link>
       <guid isPermaLink="true">https://www.chosun.com/national/2026/11/29/WYY7K6XH6BG6XIKUVUMHNEYGRE/</guid>
@@ -948,61 +1005,6 @@
       <description/>
       <pubDate>Thu, 26 Nov 2026 15:44:00 +0000</pubDate>
       <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/6AGIAKWQ4FBTRE2JFAQYGKSS3A.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;김재준 군산시장. /군산시&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;김재준(55) 전북 군산시장은 26일 본지 인터뷰에서 “임기 내 현대차그룹 공장이 실제로 가동되도록 하는 게 목표”라며 “군산을 제2의 울산으로 만들겠다”고 했다.&lt;br&gt;&lt;br&gt;현대차그룹은 지난 2월 새만금에 총 9조원을 투자하겠다고 발표했다. AI(인공지능) 데이터센터 5조8000억원, 태양광 발전 1조3000억원, 수소 생산 시설 1조원 등이다.&lt;br&gt;&lt;br&gt;김 시장은 문재인 전 대통령이 국회의원이던 시절 보좌관을 지냈다. 청와대 춘추관장, 국회의장 공보수석비서관 등을 거쳤다. 지난 6·3 군산시장 선거에서 더불어민주당 후보로 출마해 당선됐다. &lt;br&gt;&lt;br&gt;-현대차 투자에 거는 기대가 큰데.&lt;br&gt;&lt;br&gt;“군산은 자동차·조선업 침체로 많은 어려움을 겪었다. 이제 현대차그룹 투자를 통해 산업 구조를 바꾸고 새로운 성장 동력을 확보할 기회가 왔다. 현대차 측은 2029년부터 인력 채용을 준비해 2030년 시설을 가동할 계획이라고 했다. 지난달 30일에는 현대차그룹 새만금사무소가 문을 열었다. 전담 인력이 상주하며 인허가와 착공을 챙기고 있다.”&lt;br&gt;&lt;br&gt;-현대차가 요구하는 것은.&lt;br&gt;&lt;br&gt;“군산에 올 근로자 중에는 젊은 층이 많다. 기업 측에서 요구하는 사항도 분만과 소아 응급 의료, 보육 등으로 상당히 구체적이다. 군산전북대병원 건립을 서두르고 LH(한국토지주택공사)와 협력해 임대주택을 공급하는 방안을 검토하고 있다.”&lt;br&gt;&lt;br&gt;-현대차 투자를 어떻게 지원하나.&lt;br&gt;&lt;br&gt;“시장 직속으로 현대차 투자 지원단을 신설할 계획이다. 기업이 지방에 투자할 때 가장 답답해하는 것 중 하나가 인허가 지연이다. 기업에 필요한 행정 절차를 한곳에서 신속하게 처리하고 문제가 생기면 바로 해결할 수 있는 체계를 만들겠다.”&lt;br&gt;&lt;br&gt;-새만금공항 건설이 차질을 빚고 있다.&lt;br&gt;&lt;br&gt;“공항이 있으면 기업 투자와 물류에 훨씬 좋은 조건이 마련되는 것은 분명하다. 그러나 공항 문제로 현대차가 투자를 원점에서 재검토하지는 않을 것으로 본다. 현대차 측과 협의하면서 공항 건설 상황에 따라 투자 여부를 결정한다는 이야기는 듣지 못했다.”&lt;br&gt;&lt;br&gt;-SK 데이터센터 투자도 재추진하나.&lt;br&gt;&lt;br&gt;“새만금개발청과 함께 SK 측과 지속적으로 논의하고 있다. 투자 재개 가능성을 기대하고 있지만 아직 확정된 것은 아니다.”&lt;br&gt;&lt;br&gt;-전 시민 민생 지원금 공약은 철회했나.&lt;br&gt;&lt;br&gt;“철회가 아니다. 지원금을 지급하려면 약 300억원이 필요한데 시 재정 상황이 생각보다 심각하다. 비상시에 쓸 예비비도 30억~40억원에 불과하다. 지급 시기와 방식을 조정하겠다. 저소득층과 차상위계층을 우선 지원하는 방안도 검토하고 있다. 지금은 재정을 아껴 기업이 제대로 투자할 수 있는 환경을 만들고 그 성과를 나중에 시민들에게 돌려주겠다. 현대차 투자 성공을 위해 군산 시민들도 당분간 허리띠를 졸라매야 한다.”&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>[단독] 잇단 비위 논란 중수청, 감찰 규정은 공소청보다 수위 낮췄다</title>
-      <link>https://www.chosun.com/national/court_law/2026/11/26/APLZI4TCFFF55OP3VOS2IJHXBA/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/court_law/2026/11/26/APLZI4TCFFF55OP3VOS2IJHXBA/</guid>
-      <dc:creator>김민혁 기자</dc:creator>
-      <description/>
-      <pubDate>Fri, 27 Nov 2026 01:32:24 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MU3DQYZYGRSWMZDFGA2WEYLGGA.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;서울 중구 중대범죄수사청 본청 모습. 2026.10.5 ⓒ 뉴스1 김진환 기자&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;최근 소속 수사관들의 비위 의혹이 잇따라 제기되고 있는 중대범죄수사청(중수청)이 정작 내부 감찰 규정은 공소청보다 느슨하게 마련한 것으로 확인됐다. 이에 법조계에서는 “중수청은 검찰을 대신해 중요 범죄 수사를 담당하는 수사기관인 만큼 엄정한 감찰 규정이 필요하다”는 지적이 나온다.&lt;br&gt;&lt;br&gt;수원지방중수청 소속 6급 수사관 A씨는 최근 동료 여성 수사관에게 부적절한 신체 접촉을 했다는 의혹으로 감찰을 받고 있다. 또 서울지방중수청 소속 5급 수사관 B씨는 공연음란 혐의로 벌금을 낸 사실이 뒤늦게 드러나 지난 6월부터 검찰에서 감찰을 받고 있었는데도, 중수청 임용 절차를 통과해 논란이 됐다. 서울지방중수청의 또다른 6급 수사관 C씨는 검찰에 근무할 때 수사 대상이던 한 대기업으로부터 10만원 상당의 상품권을 받은 사실이 뒤늦게 드러나 비수사 부서로 인사 조치됐다.&lt;br&gt;&lt;br&gt;&lt;b&gt;◇상급자 감찰 완화에 가중 규정은 삭제&lt;/b&gt;&lt;br&gt;&lt;br&gt;사정이 이런데도 중수청이 마련한 감찰 규정은 공소청보다 수위가 낮은 것으로 확인됐다. ‘중수청 공무원 범죄 및 비위 처리 지침’을 보면, 잘못을 저지른 직원의 상급자에게 관리 책임을 묻는 감찰을 ‘실시할 수 있다’고 규정했다. 반면 공소청 내부 지침은 비위 직원의 상급자 감찰을 ‘실시해야 한다’고 명시하고 있다. 공소청은 상급자 감찰을 의무화했지만, 중수청은 이를 재량의 영역으로 푼 것이다. &lt;br&gt;&lt;br&gt;과거 검찰(현 공소청)에서는 부하 직원의 잘못에 상급자가 옷을 벗기도 했다. 지난 2012년 석동현 당시 서울동부지검 검사장은 ‘성추문 검사’ 사건에 대한 감독을 소홀히 한 책임을 지고 사퇴했다. 소속 검사가 자신의 집무실과 모텔에서 불기소 처분을 대가로 여성 피의자와 성관계를 맺었다는 의혹이 불거진 이후였다.&lt;br&gt;&lt;br&gt;비위 사실을 숨긴 직원은 더 엄격하게 감찰한다는 조항도 중수청 지침에서 빠졌다. 공소청은 음주 운전이나 폭력 행위 등으로 형사처벌받은 직원이 징계 시효가 끝날 때까지 범죄 전력을 숨겼을 경우, 해당 직원을 따로 분류해 3년 동안 감찰 관리하고 있다. 일반 감찰 관리 기간은 최대 2년이 원칙이지만, 비위를 숨긴 것에 대해 감찰을 강화하겠다는 조치다. 그러나 중수청은 이런 가중 조항을 지침에 넣지 않았다.&lt;br&gt;&lt;br&gt;중수청 측은 “공소청 내부 지침보다 상위 법령인 ‘국가공무원법(공무원 징계령 시행규칙 제3조)’에 따라 상급자에 대한 감찰을 하지 않을 수 있도록 했다”고 했다. 해당 법령은 상급자가 부하의 비위를 미리 보고했거나 철저히 감독한 사실이 입증되면 문책하지 않을 수 있다고 규정한다. 같은 행정안전부 소속 경찰의 징계 규정에도 부하 직원의 비위 행위를 사전에 발견하거나 감독 범위를 벗어난 경우 상급자에게 책임을 묻지 않을 수 있다는 조항이 있다. 비위를 숨긴 직원에 대한 가중 조항을 뺀 데 대해서는 “현실적으로 공무원 신분은 은폐가 어려워 실익이 없다고 판단했으며, 이 조항이 없더라도 감찰 관리 대상으로 지정할 수 있다”고 했다. 중수청 측은 “상위 법령과 달리 개정 가능한 지 검토해보겠다”고 했다.&lt;br&gt;&lt;br&gt;&lt;b&gt;◇법조계 “수사기관 감찰 느슨해선 안 돼”&lt;/b&gt;&lt;br&gt;&lt;br&gt;한편 중수청 감찰관은 현재 공석인 상태다. 이에 징계 지침을 마련했지만 정작 감찰 업무를 총괄할 책임자가 없어 감찰 지휘에 공백이 생길 수 있다는 우려가 나온다. 중수청 측은 “빠른 시일 내에 내·외부 공모 절차를 진행할 예정”이라고 했다.&lt;br&gt;&lt;br&gt;법조계에서는 중수청이 수사기관인 만큼 감찰과 징계 규정이 느슨해서는 안 된다는 지적이 나온다. 한 법조계 관계자는 “중수청은 수사만 하는 기관이기 때문에 직원 비위가 발생할 가능성이 기소 권한만 남은 공소청보다 더 높다고 본다“며 ”공소청에 비해 감찰 규정이 느슨할 이유가 없고, 검찰, 경찰, 변호사 등 여러 분야에서 모인 조직이기 때문에 오히려 더 강화해야 한다”고 했다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>박완수 경남지사, 선거법 위반 혐의 불송치… 캠프 관계자 등 12명 송치 </title>
-      <link>https://www.chosun.com/national/regional/2026/11/27/MEXWW2M5GFB4HOQ2RJX75LFQDA/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/regional/2026/11/27/MEXWW2M5GFB4HOQ2RJX75LFQDA/</guid>
-      <dc:creator>창원=김주영 기자</dc:creator>
-      <description/>
-      <pubDate>Fri, 27 Nov 2026 00:42:05 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MJSTEYJRGEZTQNTBGA4WENRTMI.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;지난 6월 9일 박완수 경남지사 후보 캠프의 딥페이크 영상 제작·관권선거 의혹을 수사하던 경찰이 경남도청 압수수색을 마친 뒤 압수품을 들고 이동하고 있다. /뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;지난 6·3 지방선거에서 공직선거법을 위반한 혐의로 경찰 수사를 받던 박완수 경남지사가 증거 불충분으로 불송치됐다. 경찰은 전·현직 공무원 3명과 박 지사 선거 캠프 관계자 등 12명은 창원지방공소청에 송치했다.&lt;br&gt;&lt;br&gt;경남경찰청 사이버수사과는 공직선거법 위반(유사 선거사무소 설치 등) 혐의로 전·현직 공무원 3명과 캠프 관계자, 홍보 영상 제작업체 관계자 등 12명을 창원지방공소청에 송치했다고 27일 밝혔다. 경찰은 박 지사에 대해선 불송치 결정을 내렸다. 경찰 관계자는 “박 지사에 대한 수사 결과 직접 증거가 없어 증거 불충분으로 이같이 결정했다”고 말했다.&lt;br&gt;&lt;br&gt;송치된 12명 가운데 9명은 홍보 영상 제작 대가로 금품을 주고받은 혐의를 받는다. 전·현직 공무원 3명은 공직에서 물러나기 전 선거 관련 자료를 캠프 측에 넘기는 등 공무원 신분으로 선거에 관여한 혐의를 받는다. 8명에게는 공식 선거사무소와 별도로 유사 선거사무소를 설치한 혐의 등도 적용됐다. 경찰은 송치된 이들 중 선거사무장이나 회계 책임자로 등록된 사람은 없다고 밝혔다.&lt;br&gt;&lt;br&gt;이번 수사는 선거를 앞둔 지난 5월 28일 박 지사 캠프 측이 상대 후보인 더불어민주당 김경수 후보를 비방하는 딥페이크 영상을 제작·유포하고 이 과정에 경남도청 공무원이 관여했다는 의혹이 제기되면서 시작됐다.&lt;br&gt;&lt;br&gt;경찰은 영상 제작에 인공지능(AI) 기술이 쓰였지만 실제 영상과 구분하기 어려운 수준은 아니라고 보고, 딥페이크 영상 제작 혐의에 대해서는 불송치 결정을 내렸다.&lt;br&gt;&lt;br&gt;박 지사는 이날 입장문을 내고 “지난 수개월간 힘들었지만 법과 원칙에 따라 수사에 성실히 임했다”며 “일부 전·현직 공무원을 비롯한 관련자들이 송치된 데 대해서는 안타깝게 생각한다”고 밝혔다.&lt;br&gt;&lt;br&gt;이어 “아직 사법적 판단이 끝나지 않은 만큼 향후 절차를 지켜보겠다”며 “도지사로서 책무를 충실히 수행해 도민 신뢰에 보답하겠다”고 했다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>“나눔 함께해요” 자선냄비 전달식</title>
-      <link>https://www.chosun.com/national/national_general/2026/11/27/QTCRBMEI3ZDMVMUCLAGDJHASNA/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/11/27/QTCRBMEI3ZDMVMUCLAGDJHASNA/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Thu, 26 Nov 2026 15:45:00 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/NLPORX5EJVH5BO3ZHJ5KBMMJGE.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;최기웅 기자
-&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;한국구세군과 휘슬러코리아가 26일 오전 서울 중구 서울광장에서 ‘2026 사랑ON 자선냄비 전달식’을 열었다. 아이들이 자선냄비 앞에서 구세군 종을 울리고 있다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>서울 중구 여인숙서 화재... 70대 남성 사망</title>
-      <link>https://www.chosun.com/national/national_general/2026/11/27/YFVYK4XZGFDALB5D32UGM2OHVY/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/11/27/YFVYK4XZGFDALB5D32UGM2OHVY/</guid>
-      <dc:creator>정동하 기자</dc:creator>
-      <description/>
-      <pubDate>Fri, 27 Nov 2026 01:02:49 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/IDD5KOENNRBZ7L2773NJGW3D4I.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;27일 오전 4시 46분쯤 불이 난 서울 중구 광희동 여인숙 인근 골목./연합뉴스&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;서울 중구의 한 여인숙에서 불이 나 거주민 1명이 사망했다.&lt;br&gt;&lt;br&gt;27일 소방 당국에 따르면 이날 오전 4시 46분쯤 서울 중구 광희동의 한 여인숙 2층에서 화재가 발생해 해당 층에 살던 70대 남성 1명이 숨졌다.&lt;br&gt;&lt;br&gt;이 불로 다른 층에 거주하던 70대 거주민 1명이 연기를 흡입해 경상을 입었고, 또 다른 70대 거주민 1명은 스스로 대피했다.&lt;br&gt;&lt;br&gt;사망한 70대 남성은 기초생활수급자였던 것으로 전해졌다.&lt;br&gt;&lt;br&gt;소방 당국은 출근 중이던 건너편 건물 청소 노동자의 신고를 받아 출동했고, 차량 21대와 인력 67명을 투입해 신고 접수 46분 만인 오전 5시 32분쯤 불을 완전히 껐다.&lt;br&gt;&lt;br&gt;경찰과 소방 당국은 정확한 화재 원인을 조사 중이다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>양대 노총은 “65세 정년연장”… 청년 노조는 “신규 채용부터 늘려야”</title>
-      <link>https://www.chosun.com/national/labor/2026/11/27/IIADL47RBBEQ3L27JBG2QRQEVY/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/labor/2026/11/27/IIADL47RBBEQ3L27JBG2QRQEVY/</guid>
-      <dc:creator>윤상진 기자</dc:creator>
-      <description/>
-      <pubDate>Fri, 27 Nov 2026 01:09:07 +0000</pubDate>
-      <content:encoded>양대 노총이 법정 정년을 60세에서 65세로 늘릴 것을 요구하고 있는 가운데, 청년층이 주축인 노동단체들이 “정년이 늘어나면 청년 채용이 줄어들 수 있다”며 반대 집회를 열었다. 정년연장을 둘러싸고 노동계 내부에서도 세대별로 입장이 갈리고 있는 것이다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/HVSCKYIEZZCJ3DQJMUUDPIGNRE.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;27일 오전 서울 여의도 국회의사당 앞에서 청년 세대 중심의 노동 단체들이 더불어민주당이 추진하는 정년 연장 방안에 대해 반대하는 집회를 열고 있다. /새로고침노동자협의회&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;27일 오전 ‘MZ세대’ 중심 노조인 새로고침노동자협의회와 청년 노동단체들은 서울 여의도 국회 정문 앞에서 정년연장 반대 집회를 열었다. 이날 더불어민주당 정년연장특별위원회는 10시부터 노사 소위원회를 열고 정년연장 방안을 논의하는데, 이에 맞춰 반대 의사를 밝힌 것이다.&lt;br&gt;&lt;br&gt;이날 송시영 새로고침노동자협의회 위원장은 “정원과 인건비가 묶인 사업장에서는 올해 몇 명이 퇴직하느냐에 따라 내년에 몇 명을 뽑을 수 있는지가 달라진다”며 “퇴직은 늦추면서 정원을 얼마나 늘리고 인건비를 어떻게 마련할지는 설명하지 않은 채 청년 채용까지 확보하겠다는 것은 ‘뜨거운 아이스 아메리카노’ 같은 말”이라고 했다.&lt;br&gt;&lt;br&gt;그러면서 그는 “청년들은 취업난과 주거비, 연금과 국가 부채 부담을 함께 떠안고 있다”며 “정부가 지금 집중해야 할 일은 정년연장보다 청년 고용”이라고 했다. 정년을 늘리기 전에 공공기관과 기업이 청년 채용을 유지할 수 있도록 대책부터 내놓아야 한다는 것이다.&lt;br&gt;&lt;br&gt;앞서 한국노동조합총연맹과 전국민주노동조합총연맹은 지난 25일 국회 앞에서 조합원 500여 명이 참여한 공동 기자회견을 열고 65세 법정 정년연장을 올해 안에 입법하라고 요구했다. 국민연금 수급 개시 연령이 늦춰지는 만큼 정년도 늘려 연금을 받을 때까지 소득이 끊기는 문제를 해결해야 한다는 주장이다. 반면 경영계에선 인건비 부담과 그에 따른 청년 고용 위축을 우려하며 ‘퇴직 후 재고용’ 방식을 주장하고 있다. 60세 정년 퇴직 이후 기업들이 다시 근로계약을 맺어 고용하는 방식이다. &lt;br&gt;&lt;br&gt;한편 새로고침노동자협의회는 이날 정부가 추진하는 ‘동일노동 동일임금’ 정책에도 반대 의사를 밝혔다. 같은 직무를 맡더라도 개인의 숙련도와 책임이 다른데, 노동의 가치와 임금을 일률적으로 정하기 어렵고 성괴에 따른 보상도 어려워질 수 있다는 것이다. 송 위원장은 “노력해서 쌓은 숙련도와 더 무거운 책임을 맡은 대가도 인정받지 못한다면 공정하다고 할 수 없다”며 “임금이 낮은 쪽으로 맞춰질 우려가 있다”고 했다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>기말고사 앞두고 금속탐지기 품귀… “지금 주문해도 보름” </title>
-      <link>https://www.chosun.com/national/education/2026/11/27/LHX5VK2QMFGJ7LQGI3YAXMGCTQ/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/education/2026/11/27/LHX5VK2QMFGJ7LQGI3YAXMGCTQ/</guid>
-      <dc:creator>장윤 기자</dc:creator>
-      <description/>
-      <pubDate>Fri, 27 Nov 2026 01:14:32 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/GIZTCZRQGNSDMZJZGFSTCYZZMQ.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;2027학년도 수능이 치뤄진 지난 19일, 한 학교에서 감독관이 금속탐지기를 들고 있다./뉴시스&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;중·고교 기말고사를 앞두고 휴대용 금속 탐지기 주문이 몰리면서 품절과 배송 지연이 잇따르고 있다. 교육부가 지난 24일 스마트 기기 부정행위를 막기 위해 내신 시험 전후에 모든 응시 학생을 금속 탐지기로 검사하는 방안을 발표하면서다. &lt;br&gt;&lt;br&gt;휴대용 금속 탐지기를 제조하는 한 국내 업체는 27일 연합뉴스에 “평소와 비교해 문의량이 100배는 늘어난 것 같다”고 말했다. 이 업체는 주문이 몰리자 생산량을 크게 늘렸지만, 수요를 따라가기 어렵다고 했다. 다른 업체는 “지금 주문하면 보름 정도는 기다려야 한다”고 했다. 한 온라인 판매처는 제품이 품절돼 예약 주문만 받는다며 다음 달 4일 재입고될 예정이라고 안내했다.&lt;br&gt;&lt;br&gt;구매가 어려워지면서 대여 문의도 늘고 있다. 한 금속 탐지기 대여업체 관계자는 “보안이 필요한 행사장에 장비를 빌려준 적은 있지만 시험 감독용 대여는 없었다”며 “최근 기말고사를 앞둔 학교에서 문의가 많이 들어온다”고 전했다.&lt;br&gt;&lt;br&gt;학교와 시험 주관 기관이 금속 탐지기 확보에 나선 건 옷이나 소지품에 숨긴 초소형 카메라를 맨눈으로 가려내기 어렵기 때문이다. 교육부는 최근 전국 시·도 교육청에 스마트 기기를 이용한 내신 부정행위를 막기 위한 시험 관리 유의 사항을 안내하고 금속 탐지기 지원 계획을 밝혔다. &lt;br&gt;&lt;br&gt;전국 시·도 교육청이 현재 보유한 금속 탐지기는 약 8300대다. 시·도 교육청은 다음 달 첫째~둘째 주에 예정된 고교 1·2학년 기말고사에 대비해 약 1만2000대를 추가 구매할 계획이다. 다만 주문이 한꺼번에 몰리면서 장비 확보 시점에 따라 학교나 고사장별로 검사 여건에 차이가 생길 수 있다는 우려도 나온다. 교육부는 지난 26일 장비가 부족한 학교에 경찰 등 지역 공공기관의 금속 탐지기를 빌리거나 인근 학교와 공동으로 사용할 수 있도록 지원하겠다고 밝혔다.&lt;br&gt;&lt;br&gt;한국토익위원회도 오는 29일 정기시험부터 스마트 기기를 이용한 부정행위를 예방·적발하기 위해 금속 탐지기를 활용하기로 했다.&lt;br&gt;&lt;br&gt;</content:encoded>
     </item>
     <item>
       <title>성매매 여성 ‘먹튀’하자 유인한 후 폭행·강도 2인조 징역형 </title>
