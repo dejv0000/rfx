@@ -13,6 +13,111 @@
       <link>https://www.chosun.com</link>
     </image>
     <item>
+      <title>인천 검단구 다가구주택서 화재… 1명 화상, 3명 연기 흡입</title>
+      <link>https://www.chosun.com/national/incident/2026/11/29/N6O4WVKVPNEW3BNMC3OYQ2S4PI/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/incident/2026/11/29/N6O4WVKVPNEW3BNMC3OYQ2S4PI/</guid>
+      <dc:creator>인천=이현준 기자</dc:creator>
+      <description/>
+      <pubDate>Sun, 29 Nov 2026 10:59:21 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/7NVPTZCHKJE2JHIFQGXAYSN6L4.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;인천 검단구 마전동 화재 현장. / 인천소방본부&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;인천 검단구의 한 다가구주택에서 불이나 4명이 다쳤다. &lt;br&gt;&lt;br&gt;29일 인천소방본부에 따르면 이날 오후 4시 13분쯤 인천 검단구 마전동의 한 다가구주택 3층에서 화재가 발생했다는 신고가 접수됐다. &lt;br&gt;&lt;br&gt;이 불로 3층 주민 50대 남성 A씨가 2도 화상을 입고, 4층 주민 30대 여성 B씨 등 3명이 연기를 마시는 등 4명이 다쳐 병원으로 옮겨졌다. &lt;br&gt;&lt;br&gt;또 주민 3명이 대피했고, 5명이 소방 당국에 의해 구조됐다. &lt;br&gt;&lt;br&gt;소방 당국은 소방관 등 57명과 장비 23대를 투입해 진화에 나서 오후 4시 50분쯤 불을 껐다. &lt;br&gt;&lt;br&gt;소방 당국은 정확한 화재 원인 등을 조사하고 있다. &lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>남경필 장남, 前연인 스토킹·폭행 혐의로 구속</title>
+      <link>https://www.chosun.com/national/regional/2026/11/29/GTFM6AHFMREGNHPO5EVN3GX6QQ/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/regional/2026/11/29/GTFM6AHFMREGNHPO5EVN3GX6QQ/</guid>
+      <dc:creator>권태완 기자</dc:creator>
+      <description/>
+      <pubDate>Sun, 29 Nov 2026 09:43:02 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/ME2GEZBXHA2GCYRUMZSDONTCGU.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;남경필 전 경기도지사의 장남 남모씨가 지난 2023년 4월1일 구속전 피의자 심문(영장실질심사)에 출석하기 위해 경기도 용인동부경찰서에서 나오고 있다. /뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;마약 투약 혐의로 복역하고 출소한 남경필 전 경기도지사의 장남이 1년 만에 전 연인을 폭행·스토킹한 혐의로 다시 구속됐다.&lt;br&gt;&lt;br&gt;수원지법 성남지원 도영오 부장판사는 29일 성폭력처벌법 및 스토킹처벌법 위반, 폭행, 특수협박 등 혐의를 받는 30대 남모씨의 구속영장을 발부했다. 도 판사는 “피의자는 증거를 인멸할 염려가 있고 도망할 염려가 있다”고 구속 영장 발부 사유를 밝혔다.&lt;br&gt;&lt;br&gt;남씨는 지난해 10월부터 약 1년간 교제하다 헤어진 전 연인 A씨를 여러 차례 폭행하고, 성관계 영상을 유포하겠다고 협박한 혐의를 받는다. 이별한 뒤에도 반복적으로 연락하거나 물건을 보내는 등 스토킹한 혐의도 있다. A씨는 남씨가 교제 기간 흉기로 자신을 위협했다고도 주장하는 것으로 알려졌다.&lt;br&gt;&lt;br&gt;남씨는 이날 구속 전 피의자 심문을 받기 위해 법원에 들어가면서 ‘성관계 영상 유포 협박을 한 적이 없냐’는 질문에 “없다”고 답했다. 이어 피해자에게 할 말이 없느냐는 질문에는 “죄송합니다”라고 답했다.&lt;br&gt;&lt;br&gt;경찰은 남씨의 신병을 확보한 만큼 압수물 분석 결과 등을 토대로 보강 수사를 이어갈 방침이다. &lt;br&gt;&lt;br&gt;앞서 법원은 2022년 7월 대마를 흡입하고 같은 해 8월부터 2023년 3월까지 16차례에 걸쳐 필로폰을 투약한 남씨에게 징역 2년 6개월을 선고했다. 형기를 마치고 지난해 10월 출소한 남씨는 언론 인터뷰를 통해 마약 중독 극복 의지를 밝힌 바 있다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>캄보디아 범죄 소굴 덮친 ‘코리아전담반’ 1년…韓 납치·감금 신고 93% 줄어</title>
+      <link>https://www.chosun.com/national/national_general/2026/11/29/JNHJ3HO43RBS5I2GW5LYXEI7QY/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/11/29/JNHJ3HO43RBS5I2GW5LYXEI7QY/</guid>
+      <dc:creator>이나윤 기자</dc:creator>
+      <description/>
+      <pubDate>Sun, 29 Nov 2026 04:42:11 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/QJEAYINULROTBNHZNMOSWTG7JU.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;캄보디아 범죄단지서 검거된 한국인 피싱범들. 한국과 캄보디아 경찰관들이 합동 근무하는 '코리아 전담반'은 지난해 12월 18일 캄보디아 프놈펜에서 300㎞ 떨어진 '몬돌끼리' 내 범죄단지에서 피싱 범죄를 벌이던 한국인 26명을 검거하고, 20대 남성 1명을 구출했다./경찰청. &lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;캄보디아에서 한국인을 대상으로 한 범죄가 잇따르자 양국 경찰이 공동 대응을 위해 설치한 ‘한·캄 코리아전담반’이 출범 1주년을 맞았다. 전담반은 지난해 12월부터 올해 10월까지 현지에서 범죄자 289명을 검거하고 범죄 단지 등에 억류돼 있던 한국인 10명을 구조했다.&lt;br&gt;&lt;br&gt;경찰청은 코리아전담반이 출범 이후 올해 10월까지 온라인 사기(스캠) 등 초국가범죄에 대응하기 위해 70여 차례 합동 작전을 벌였다고 29일 밝혔다. 검거된 범죄자 중 스캠 사범이 256명(88.5%)으로 가장 많았고, 온라인 도박 19명(6.5%), 마약 3명(1%) 순이었다.&lt;br&gt;&lt;br&gt;스캠 사범 중에서는 예약부도(노쇼) 사기를 저지른 이들이 103명(40.2%)으로 가장 많았다. 이어 투자 리딩방 사기 64명(25%), 연애 감정을 이용해 돈을 뜯어내는 로맨스 스캠 54명(21.1%), 보이스피싱 26명(10.2%) 순이었다. 전담반이 범죄 단지 등에서 구조한 한국인 10명 중에는 지적장애인과 여성 등도 포함됐다.&lt;br&gt;&lt;br&gt;코리아전담반 출범 이후 캄보디아 내 한국인 납치·감금 피해 신고도 크게 줄었다. 경찰에 따르면 2024년 12월부터 지난해 10월까지 주캄보디아 한국 대사관에 접수된 스캠 관련 한국인 납치·감금 피해 신고 인원은 477명이었다. 전담반이 활동을 시작한 지난해 12월부터 올해 10월까지는 33명으로 약 93% 줄었다.&lt;br&gt;&lt;br&gt;국내 보이스피싱 피해도 감소했다. 올해 1월부터 10월까지 국내 보이스피싱 피해 발생 건수는 1만118건으로 전년 동기(1만9972건) 대비 49.3% 줄었다. 같은 기간 피해액은 1조566억원에서 4435억원으로 58% 감소했다.&lt;br&gt;&lt;br&gt;코리아전담반은 지난해 8월 캄보디아에서 한국인 대학생이 사망하는 등 한국인을 대상으로 한 범죄가 잇따르자 양국 경찰이 공동 대응하기 위해 만든 조직이다. 지난해 11월 양국 경찰청이 전담반 설치를 위한 양해각서(MOU)를 체결한 뒤 12월부터 정식 운영에 들어갔다.&lt;br&gt;&lt;br&gt;전담반에서 한국 경찰은 범죄 첩보 수집·분석과 디지털 증거 분석 등을 지원하고, 캄보디아 경찰은 현지 법령에 따라 체포·수색 등 현장 수사를 담당한다. 한국 경찰은 현지에서 압수한 전자기기의 자료 추출부터 분석, 증거 보존까지 디지털 포렌식 전 과정도 지원하고 있다.&lt;br&gt;&lt;br&gt;경찰은 대규모 스캠 범죄 단지가 잇따라 해체되고 있지만, 일부 범죄 조직은 단속을 피해 소규모 조직으로 흩어져 활동을 이어가고 있는 것으로 파악했다. 양국 경찰은 지난 4월 경찰 수뇌부 회담을 통해 기존 온라인 스캠에 한정됐던 전담반의 수사 범위를 마약과 온라인 도박 범죄까지 확대하기로 했다.&lt;br&gt;&lt;br&gt;김동권 경찰청 국제치안협력국장은 “코리아전담반은 범정부적 노력의 결실이자, 국제 공조의 새로운 모델”이라며 “앞으로도 캄보디아 경찰과의 긴밀한 협력을 바탕으로 범죄 조직의 상선과 범죄 자금까지 철저히 추적하겠다”고 했다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>건강검진서 폐암 놓친 의사… 法 “일시금 3억5000만원 배상해야”</title>
+      <link>https://www.chosun.com/national/regional/2026/11/29/SEFRIPYZJ5B4RKTWXIGST6ZB6Y/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/regional/2026/11/29/SEFRIPYZJ5B4RKTWXIGST6ZB6Y/</guid>
+      <dc:creator>부산=권태완 기자</dc:creator>
+      <description/>
+      <pubDate>Sun, 29 Nov 2026 04:41:01 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/NGF6LIB2YFASPESKNAP26UZWJM.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;법원 /일러스트=정다운&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;2020년 12월 정형외과 전문의 A씨는 한 내과 의원에서 정기 건강검진을 받았다. 당시 흉부 방사선 촬영 결과 A씨에게 폐 질환 의심 정황이 있었지만 내과 의사 B씨는 이를 ‘정상’으로 판정했다. 하지만 1년 뒤 B씨 병원에서 다시 건강검진을 한 A씨는 양쪽 폐에 다발성 암 전이가 의심된다는 진단을 받았다. A씨는 이후 종합병원에서 정밀 검사를 한 결과 폐선암 4기였다.&lt;br&gt;&lt;br&gt;이에 A씨는 B씨에게 일실 수입(사고가 없었더라면 벌었을 미래 소득) 등을 배상하라며 소송을 냈다. A씨는 항암 치료와 호흡 곤란, 통증 등으로 의사 업무를 중단했다고 한다. B씨는 진단 과실을 인정하면서도 손해배상 책임은 인정할 수 없다고 맞섰다. B씨는 폐암은 다른 암보다 재발이나 전이가 많아 조기에 치료받았더라도 노동 능력을 상실했을 가능성이 있다고 반박했다.&lt;br&gt;&lt;br&gt;부산지법 민사6부(재판장 이상윤)는 29일 “(B씨 의원에서) 1년 이상의 진단 지연이 (A씨 병세) 악화를 초래했다고 보는 것이 타당하다”며 B씨의 배상 책임을 인정했다. 재판부는 A씨의 남은 수명이 불확실한 점을 감안해 “일시금 3억5869만원과 지연손해금을 지급하고, A씨의 생존을 조건으로 올해 12월부터 만 65세가 되는 2029년 10월까지 매월 171만8100원을 지급하라”고 판결했다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>응급구조사 시험서 ‘전자기기 미제출’ 3건 적발... 무효 처리</title>
+      <link>https://www.chosun.com/national/welfare-medical/2026/11/29/DAZNXV6MX5FONKOFJJ4TXKJWBY/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/welfare-medical/2026/11/29/DAZNXV6MX5FONKOFJJ4TXKJWBY/</guid>
+      <dc:creator>안준용 기자</dc:creator>
+      <description/>
+      <pubDate>Sun, 29 Nov 2026 04:06:02 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/QT44RIRL6JJZZIGXG7F7J3ZSAM.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;정은경 보건복지부 장관이 28일 치과기공사 국가시험 고사장인 서울 용산철도고등학교를 방문해 시험 준비 상황과 스마트 기기 부정행위 관리 대책 실태를 점검하고 있다. /보건복지부&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;최근 인공지능(AI)과 첨단 전자기기를 이용한 시험 부정행위 사례가 잇따라 드러난 가운데 보건의료인 국가시험에서도 태블릿PC와 무선 이어폰을 제출하지 않은 응시자 3명이 적발됐다. 부정행위를 막기 위해 시험장에 배치한 전파 탐지기에 걸린 것이다.&lt;br&gt;&lt;br&gt;29일 보건복지부에 따르면, 전날 전국 9개 시·도 23개 시험장에서 치러진 1·2급 응급구조사, 치과기공사, 의지·보조기기사 국가시험에서 응시자 준수 사항 위반 사례 3건이 확인됐다. 이날 약 4000명이 시험에 응시했는데, 위반 사례는 모두 응급구조사 시험에서 나왔다.&lt;br&gt;&lt;br&gt;적발된 응시자들은 시험 전 제출해야 하는 태블릿 PC(1명)와 무선 이어폰(2명)을 가방 등에 넣어뒀다가 전파 탐지기 검색 과정에서 적발됐다. 시험 도중 전자기기를 직접 소지하거나 사용한 사실은 확인되지 않았지만, 복지부는 사전에 모든 전자기기를 제출하도록 안내한 만큼 규정에 따라 이들의 시험을 무효 처리할 방침이다. 복지부 관계자는 “전자기기는 모두 제출하도록 안내했고 이를 어기면 시험 준수 사항 위반이라고 고지했는데도 제출하지 않은 사례”라고 했다.&lt;br&gt;&lt;br&gt;최근 스마트 안경과 초소형 카메라 등을 이용한 시험 부정행위 우려가 커지자 복지부와 한국보건의료인국가시험원(국시원)은 국가시험 감독을 강화했다. 시험 전 감독관이 응시자의 전자기기 전원이 꺼져 있는지 직접 확인한 뒤 일괄 수거한다. 시험 중에는 전파 탐지기와 스마트 기기 관리 전담 인력을 활용해 제출하지 않은 기기가 있는지 점검한다. 응시자의 휴대전화 번호로 무작위 전화를 걸어 제출하지 않은 휴대전화가 있는지도 확인한다.&lt;br&gt;&lt;br&gt;복지부와 국시원은 옷 등에 숨긴 초소형 전자기기를 이용한 부정행위를 막기 위해 가운형 전신 가리개도 도입하기로 했다. 정은경 복지부 장관은 전날 치과기공사 국가시험이 치러진 서울 용산철도고를 찾아 전파 탐지기 작동 여부와 전자기기 수거·보관 체계 등을 점검했다.&lt;br&gt;&lt;br&gt;복지부와 국시원은 내년 초 의사·한의사·간호사 등 주요 보건의료인 국가시험을 앞두고 이번 시험에서 드러난 미비점을 보완할 계획이다. 시험장 감독 강화뿐 아니라 시험 결과를 정밀 분석해 부정행위 의심 사례를 사후 조사하기로 했다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>대구 도심은 온통 푸른 물결… 삼성 라이온즈 우승 카퍼레이드</title>
+      <link>https://www.chosun.com/national/regional/2026/11/29/MSA3LDXKJ5FL5APNVK6CQXLL5I/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/regional/2026/11/29/MSA3LDXKJ5FL5APNVK6CQXLL5I/</guid>
+      <dc:creator>대구=노인호 기자</dc:creator>
+      <description/>
+      <pubDate>Sun, 29 Nov 2026 09:01:42 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/GV2SG7XGXJODJLJXUOAKL46A4Q.JPG"&gt;&lt;figcaption&gt;&lt;small&gt;29일 오후 대구 중구 반월당~국채보상운동기념공원 구간에서 'V9 삼성 라이온즈 한국시리즈 우승 기념 카퍼레이드'가 열리고 있다./뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt; “삼성 라이온즈 우승 카퍼레이드 보려고 서울에서 왔어요” “내년 이맘때 다시 한번 더 볼 수 있었으면 좋겠습니다.” “다들 힘든 시기인데 ‘할 수 있다’는 희망을 보여줘서 고맙습니다.”&lt;br&gt;&lt;br&gt;12년 만에 한국시리즈 우승을 기념한 삼성 라이온즈 선수단의 카퍼레이드가 열린 29일 오후 1시쯤 대구 중구 반월당에서 만난 야구 팬들과 시민들은 현재 기분을 이렇게 표현했다. 카퍼레이드 시작 한 시간 전부터 선수단이 지나가는 구간마다 팬들과 시민들로 인도는 가득 찼다. 유니폼을 입은 어린이 팬에서부터 스케치북에 “내년에도 우승하자”라는 응원 문구를 들고 있는 팬들도 있었다. 대구시는 이날 최소 1만명이 넘는 팬들이 현장을 찾아온 것으로 추정했다.&lt;br&gt;&lt;br&gt;이날 오후 2시쯤 대구 반월당에서 시작한 카퍼레이드는 중앙네거리를 거쳐 종각네거리까지 1.54㎞ 구간까지 이어졌다. 맨 앞은 육군 군악대가 맡았고, 그 뒤로 박진만 감독과 최형우·강민호 등 선수 등을 태운 오픈카, 삼성 구단 깃발을 든 기수들, 퍼포먼스팀, 선수들이 탄 오픈 탑 버스 등이 뒤를 이었다. &lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/GA3GCZDGGZRWCM3GGQ2DOYJRHA.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;V9 달성 삼성 라이온즈, 대구 도심서 우승 카퍼레이드./뉴시스&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;오픈카에 타고 있던 최형우, 강민호 선수들은 밝은 표정으로 팬들을 향해 양손을 흔들거나 손가락으로 만든 하트를 보여주기도 했다. 추경호 대구시장과 임인환 대구시의회 의장도 선수들과 함께 오픈카에 올라 감사 인사를 전했다. &lt;br&gt;&lt;br&gt;카퍼레이드가 진행되는 반대편 차선에서는 차량 정체가 빚어지기도 했지만, 운전자와 동승자들은 짜증을 내기보다 휴대전화를 꺼내 사진을 찍거나 선수 이름을 부르며 응원의 메시지를 전했다. 반대편 차선에 있던 김민우(44)씨는 “평소 2분이면 충분한 거리를 10분 정도 걸려 통과했지만, 오히려 선수들을 가까이에서 더 오래 볼 수 있어 좋았다”면서 “처음에는 왜 막히나 해서 짜증이 났는데 삼성 선수들을 보는 순간 기분이 좋아졌다”고 말했다. &lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/GA3WENZSHEYDAMZRHEZDGOLDGQ.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;'V9 삼성 라이온즈 한국시리즈 우승 기념 카퍼레이드'./뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;삼성 라이온즈 팬이라고 밝힌 최미영(33)씨는 “아버지로부터 20년 전에 대구 도심에서 우승 카퍼레이드 했다는 걸 들었는데 내가 직접 보게 되다니 믿기지 않는다”며 “내년에도 목이 터지라 응원해 다시 한번 카퍼레이드를 보고 싶다”고 말했다. 이 행사를 보기 위해 서울에서 왔다는 최민철(51)씨 가족은 “우승의 기쁨을 한 번 더 느낄 수 있는 순간이었다. 내년에도 우승해 다시 카퍼레이드가 열린다면 그때도 올 것”이라고 전했다. &lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/3O5LON6ENZLRPG63BON7HUWNOA.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;29일 대구 중구 국채보상운동기념공원에서 ‘V9 삼성 라이온즈 한국시리즈 우승 기념 카퍼레이드'를 보기 위해 모인 팬들이 삼성 라이온즈 응원가를 부르고 있다./뉴시스&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;선수단은 카퍼레이드 도착 장소인 국채보상운동기념공원 특설 무대에 올라 팬들과 함께 ‘승리의 라이온즈’ ‘승리를 위해’ 등 구단 응원가를 부르며 감사의 인사를 전했다.&lt;br&gt;&lt;br&gt;이 자리에서 박진만 감독은 “선수 때인 2006년에도 카퍼레이드를 하고, 20년이 지나 감독으로서 카퍼레이드에 동참하게 돼 너무나 행복하고 영광스럽다”며 “내년에도 우승해서 카퍼레이드를 한 번 더 할 수 있도록 선수들과 열심히 준비하겠다”고 말했다.&lt;br&gt;&lt;br&gt;삼성라이온즈는 2006년 프로야구 한국시리즈 2연패에 성공한 이후 대구시청 앞에서 출발해 봉산육거리~반월당~대구역을 거쳐 당시 홈 구장인 대구 북구 시민운동장 야구장에 이르는 3.5㎞구간에서 카퍼레이드를 펼쳤다. 박진만 감독은 당시 한국시리즈 MVP를 차지했다. &lt;br&gt;&lt;br&gt;강민호 선수도 “선수 생활을 하면서 꿈꿔왔던 우승 순간의 일원이 됐다는 거에 대해 정말 감사하게 생각한다”며 “선수들이 힘들 때마다 경기장이 가득 찬 모습을 보면 힘이 나는데 올 시즌 라이온즈파크를 가득 메워준 대구 시민께 감사드린다. 열심히 준비할 테니 내년에도 라이온즈파크를 가득 메워달라. 우승하겠다”고 감사를 표했다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/HBRWMODDGU2DEYLEGM3GCODDHE.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;29일 오후 대구 중구 반월당~국채보상운동기념공원 구간에서 'V9 삼성 라이온즈 한국시리즈 우승 기념 카퍼레이드'가 열리고 있다./뉴스1 &lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;추경호 대구시장은 “꺾이지 않는 마음과 간절함으로 한국시리즈 우승을 일궈낸 선수단과 감독, 코칭스태프, 그리고 한마음으로 응원해 주신 팬과 시민 여러분께도 깊이 감사드린다”며 “선수들의 불굴의 투지는 팬들과 시민들에게 큰 감동과 자부심을 안겨줬고, 대구를 다시 하나로 뭉치게 했다. 앞으로도 대구시와 대구 시민은 삼성 라이온즈의 든든한 백업이 되겠다”고 밝혔다. &lt;br&gt;&lt;br&gt;하지만 이 자리에는 구자욱·원태인 선수는 참여하지 않았고, 르윈 디아즈, 크리스 페덱, 아리엘 후라도 등 외국인 선수들도 개인 일정 등을 이유로 참여하지 않았다. &lt;br&gt;&lt;br&gt;</content:encoded>
+      <media:content url="https://www.chosun.com/resizer/v2/GA3WENZSHEYDAMZRHEZDGOLDGQ.jpg?auth=e00e839093f770f0a532567f83a3763e214d5d927a7ec492875aebcaec07e037&amp;smart=true&amp;width=3000&amp;height=2143" type="image/jpeg" height="2143" width="3000">
+        <media:description type="plain">'V9 삼성 라이온즈 한국시리즈 우승 기념 카퍼레이드'./뉴스1</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>왕십리역 주차장서 카페 돌진한 SUV… 운전자는 “급발진” 주장</title>
+      <link>https://www.chosun.com/national/national_general/2026/11/29/KGLJBFISCZC3XFANI2HN6FCZDQ/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/11/29/KGLJBFISCZC3XFANI2HN6FCZDQ/</guid>
+      <dc:creator>양인성 기자</dc:creator>
+      <description/>
+      <pubDate>Sun, 29 Nov 2026 05:20:39 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MIZDGMLEMMYDANBTGM2DAZJZGM.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;서울 성동경찰서. /연합뉴스&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;왕십리역 쇼핑몰 주차장에서 70대 운전자가 몰던 스포츠유틸리티차량(SUV)이 카페 벽을 뚫고 들어가는 사고가 났다.&lt;br&gt;&lt;br&gt;서울 성동경찰서는 29일 오전 9시 10분쯤 성동구 왕십리역사 5층 주차장에서 70대 여성 A씨가 운전하던 SUV가 같은 층에 있는 카페 벽을 들이받았다고 밝혔다.&lt;br&gt;&lt;br&gt;A씨는 새벽 예배를 마치고 귀가하기 위해 주차장에서 차를 빼던 중 사고를 낸 것으로 조사됐다. 부상 정도가 가벼워 병원은 가지 않은 것으로 파악됐다. 사고 당시 카페는 문을 열기 전이어서 추가 인명 피해는 없었다.&lt;br&gt;&lt;br&gt;A씨는 사고 당시 음주 상태는 아니었다고 한다. 대신 A씨는 차량이 급발진했다고 주장하고 있다. 경찰은 운전 미숙 가능성 등을 염두에 두고 정확한 사고 경위를 조사 중이다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>경찰, ‘리트 만점’ 故이진우 휴대전화 확보</title>
+      <link>https://www.chosun.com/national/national_general/2026/11/29/MGPEQAMJAJDHLANHMJ4F4BJCTM/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/11/29/MGPEQAMJAJDHLANHMJ4F4BJCTM/</guid>
+      <dc:creator>강혜진 기자</dc:creator>
+      <description/>
+      <pubDate>Sun, 29 Nov 2026 05:33:00 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MRTDQM3DMUZGKODGMQ2GKMJSGU.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;지난 26일 서울경찰청 금융범죄수사대 수사관들이 압수수색 영장 집행을 위해 이진우씨 주거지에 진입하고 있다./뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;경찰이 법학적성시험(LEET·리트) 만점자로 알려진 고(故)이진우씨가 생전 사용하던 휴대전화를 확보했다.&lt;br&gt;&lt;br&gt;29일 경찰 등에 따르면 서울경찰청 광역수사단 금융범죄수사대는 최근 이씨의 주거지와 유족 자택 등을 압수수색하는 과정에서 이씨가 사용하던 휴대전화를 확보했다.&lt;br&gt;&lt;br&gt;경찰은 휴대전화 디지털포렌식을 통해 인공지능(AI) 사용 흔적과 공범 여부 등을 확인할 것으로 보인다. &lt;br&gt;&lt;br&gt;지난 26일 경찰은 압수수색을 통해 이씨의 유품과 지난해 대학수학능력시험(수능) 시험지 등을 확보했다. 압수수색 영장에는 이씨와 ‘성명불상 공범’을 피의자로 적시했다. 적용 혐의는 위계에 의한 공무집행방해와 업무방해, 사기 등이다.&lt;br&gt;&lt;br&gt;경찰은 피고발인인 이씨가 사망해 그를 대상으로 강제수사를 할 수 없어 성명불상의 공범을 피의자로 적시해 영장을 신청한 것으로 알려졌다.&lt;br&gt;&lt;br&gt;이씨는 2024년 정시로 고려대 정치외교학과에 합격했고, 지난해에는 전 과목 1등급을 받아 서울대 치의학과에 입학했다. 올해 리트에서는 만점을 받으며 AI 부정행위 의혹이 불거졌다. 이씨는 올해 수능 당일 국어 문제를 공개적으로 풀겠다고 공언했으나 검증 현장에 모습을 드러내지 않았고, 그날 숨진 채 발견됐다.&lt;br&gt;&lt;br&gt;금융범죄수사대는 이씨에 대한 사기 등 혐의 고발 사건을 수사하고 있다. 이씨가 지난 19일 사망하면서 ‘공소권 없음’으로 수사가 종결될 거라는 전망이 나왔지만 경찰은 실체적 진실 확인을 위해 수사를 이어가겠다고 밝혔다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>노동부 “연속 야간근무 관리하고, 초심야엔 더 쉬게 하라” 권고</title>
+      <link>https://www.chosun.com/national/labor/2026/11/29/SNV65CD4MVA7ZO7WT47YAISXQI/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/labor/2026/11/29/SNV65CD4MVA7ZO7WT47YAISXQI/</guid>
+      <dc:creator>곽래건 기자</dc:creator>
+      <description/>
+      <pubDate>Sun, 29 Nov 2026 07:21:49 +0000</pubDate>
+      <content:encoded> &lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/34YPRNAVMRAGJJOVLNHWAC3MKM.png"&gt;&lt;figcaption&gt;&lt;small&gt;서울의 한 도로에서 오토바이와 자전거를 탄 배달 라이더들이 정차해 있다. /이건송 영상미디어 기자&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;정부가 한밤중에 일하는 ‘야간 노동자’의 연속 근무 일수를 ‘3일 이하’처럼 기준을 정해 관리하고, 자정~오전 4시까지 일하는 경우 추가 휴식 시간을 주라고 권고했다. 법적 강제성은 없지만 정부 권고안인 만큼 새벽 배송이나 병원, 숙박업 등 심야에 이뤄지는 노동 현장에 영향을 줄 것으로 보인다.&lt;br&gt;&lt;br&gt;고용노동부는 29일 이런 내용이 담긴 ‘야간 노동자 건강 보호 방안’을 발표했다. 정부가 야간 노동자 건강 보호를 위해 내놓은 최초의 가이드라인이다. 정부가 국정 과제로 내세운 ‘야간 노동 규율 신설’과 지난해 12월 노사정 합의에 따른 후속 조치다.&lt;br&gt;&lt;br&gt;정부는 우선 각 사업장이 업무 특성이나 운영 여건 등을 고려해 야간 노동이 꼭 필요한지 점검하도록 권고했다. 불가피한 경우에도 시간, 빈도, 투입 인력 등을 파악하고 업무 조정이나 작업 방식 개선 등을 통해 불필요한 야간 작업을 줄이도록 했다. 현행 법상 근로자별 야간 근로 시간수를 임금 대장에 적는 것에 더해, 근로일별로 야간 노동 시간은 물론 빈도와 연속 근무 일수 등도 기록하라고 했다.&lt;br&gt;&lt;br&gt;이어 연속 야간 노동 횟수를 적정하게 관리하라고 권고하면서 야간 작업이 3일을 넘기지 않도록 하라는 산업안전보건공단의 지침 등을 제시했다. 일률적인 상한을 정하지는 않았지만, 사업장에서 연속 야간 근무 기준을 정할 때 참고하도록 구체적인 수치를 제시한 것이다. &lt;br&gt;&lt;br&gt;야간 노동 도중에는 휴게 시간을 주고, 근무가 끝난 뒤에도 충분히 쉬고 회복할 기회를 보장하도록 권고했다. 구체적인 휴게·휴식 방식은 근무 빈도와 시간, 작업 강도 등을 고려해 노사가 협의하도록 했다.&lt;br&gt;&lt;br&gt;정부는 야간 노동 중 자정~오전 4시를 ‘초심야 시간대’로 구분하고 추가적인 건강 보호 조치도 권고했다. 현행 근로기준법이 야간 근로로 정한 오후 10시~다음 날 오전 6시 가운데 건강상 부담과 사고 위험이 더 큰 시간대라는 것이다. 별도의 법적 근로시간 개념을 신설한 것은 아니다.&lt;br&gt;&lt;br&gt;초심야 근무자에게는 법정 휴게시간 외에 추가 휴게나 짧은 수면 휴식인 ‘사이잠’을 보장하도록 노력하라고 했다. 근무가 끝난 뒤에도 일반 야간 근무보다 긴 휴식을 주고, 보상 휴가제를 활용하는 경우에는 임금에 상응하는 휴가에 추가 휴가를 더 주도록 권고했다. 다만 추가 휴게·휴식·휴가의 구체적인 시간이나 일수는 정하지 않았다.&lt;br&gt;&lt;br&gt;노동계와 경영계 등에선 이번 권고가 향후 새벽 배송 노동 규제 논의의 출발점이 될 수 있다는 관측도 나온다. 한 기업 관계자는 “제조업과 병원, 경비원, 물류 등 한밤중에 일하는 경우가 정말 많아 산업에 미치는 영향이 클 것 같다”고 했다.&lt;br&gt;&lt;br&gt;노동부는 “야간 노동이 불가피하게 이뤄지고 있지만 통상적인 수면 시간대라 생체 리듬 교란, 수면 부족, 피로 누적 등을 초래해 노동자의 건강을 해치고 사고 위험을 높일 우려가 있다”고 설명했다. 다만 “야간 노동에 대한 새로운 법적 규제를 부과하는 것은 아니며 야간 노동자 건강 보호를 위한 다양한 방안을 권고한 것”이라고 했다.&lt;br&gt;&lt;br&gt;정부는 내년부터 노사 합의로 임금 감소 없이 야간 노동을 줄이거나 추가 휴게·휴식을 보장하는 사업장을 지원한다. 초심야 노동 단축에는 인당 20만원을 추가 지원할 계획이다. 야간 노동자 정의와 노동시간 상한, 휴식 보장 등은 사회적 대화로 추가 논의하고, 돌봄·택배업에 대해서는 별도 보호 방안 논의도 추진한다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[오늘의 운세] 11월 30일 월요일 (음력 10월 22일 戊申)</title>
+      <link>https://www.chosun.com/national/national_general/2026/11/29/LQNVE2BM3VHAJINYNQ42IKROK4/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/11/29/LQNVE2BM3VHAJINYNQ42IKROK4/</guid>
+      <dc:creator>한소평</dc:creator>
+      <description/>
+      <pubDate>Sun, 29 Nov 2026 08:00:00 +0000</pubDate>
+      <content:encoded>&lt;img src="https://www.chosun.com/resizer/v2/5IGLZDMABVE3FH4TEHBX53HF5E.jpg?auth=67b64aeaf47c28fa02dc263af79116256eae079c70a8b66c21dc10712506b4af&amp;smart=true&amp;width=1232&amp;height=652" alt="" height="652" width="1232"/&gt;&lt;p&gt;조선일보의 ‘오늘의 운세’를 2017년부터 연재한 금오산방(金烏山房) 한소평 강주. 그가 풀어주는 띠별·나이별 운세를 매일 아침 전해드립니다.&lt;/p&gt;</content:encoded>
+      <media:content url="https://www.chosun.com/resizer/v2/5IGLZDMABVE3FH4TEHBX53HF5E.jpg?auth=67b64aeaf47c28fa02dc263af79116256eae079c70a8b66c21dc10712506b4af&amp;smart=true&amp;width=1232&amp;height=652" type="image/jpeg" height="652" width="1232">
+        <media:credit role="author" scheme="urn:ebu"/>
+      </media:content>
+    </item>
+    <item>
+      <title>이용철 신임 법무부 장관, 30일 취임...“새 형사사법체계 안착 최우선 과제”</title>
+      <link>https://www.chosun.com/national/court_law/2026/11/29/CHT67DLATVBSJKXSRW4TSHVQLA/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/court_law/2026/11/29/CHT67DLATVBSJKXSRW4TSHVQLA/</guid>
+      <dc:creator>지혜진 기자</dc:creator>
+      <description/>
+      <pubDate>Sun, 29 Nov 2026 06:45:12 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/GI4DKNBSMU3DMZJVGJTDCOJWGQ.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;이용철 법무부 장관./뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;이용철 신임 법무부 장관이 29일 “새로운 형사사법체계 안착을 최우선 과제로 삼고, 국민을 위한 법치, 인권을 존중하는 법무행정을 이루겠다”고 밝혔다.&lt;br&gt;&lt;br&gt;이 장관은 이날 임명 소감을 통해 “78년 만의 형사사법체제 대전환의 시기에 법무부 장관에 임명돼 막중한 책임감을 느낀다”며 이같이 밝혔다. 이어 “국민의 목소리를 겸허히 듣고 국민의 눈높이에 맞춰 사법정의 구현과 인권보호 및 국민안전을 지키는 데 최선을 다하겠다”며 “국민 여러분들의 따뜻한 관심과 조언을 부탁드린다”고 했다.&lt;br&gt;&lt;br&gt;이날 김성완 청와대 대변인은 이재명 대통령이 지난 27일 이용철 법무부 장관 후보자에 대한 임명안을 재가했다고 밝혔다. 국회 법제사법위원회는 24일 이 후보자에 대한 인사청문회를 열고, 사흘 만인 27일 범여권 주도로 인사청문경과보고서를 채택했다. 국민의힘은 표결을 거부했다.&lt;br&gt;&lt;br&gt;전북 순창 출신인 이 장관은 사법연수원 21기로 민변(민주사회를 위한 변호사모임)을 거쳐 노무현 정부 청와대 법무비서관, 민정2비서관 등을 역임했다. 이 대통령이 과거 대표 변호사로 있던 법무법인 새길 출신이기도 하다. 이 대통령이 성남시장에 당선됐을 때엔 인수위원으로 활동했고 성남산업진흥재단(현 성남산업진흥원) 대표이사로 선임됐다. 2006년 초대 방위사업청 차장을 지낸 이력으로 현 정부 출범 후인 작년 11월 방위사업청장에 임명됐다.&lt;br&gt;&lt;br&gt;이 장관은 30일 오전 9시 국립서울현충원에 방문해 참배한 뒤 10시 정부과천청사에 위치한 법무부로 출근해 업무를 시작한다. 취임식은 같은날 오전 11시 열린다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
       <title>휴일 아침 대치동 아파트 화재… 70대 부모 사망, 40·50대 아들 부상</title>
       <link>https://www.chosun.com/national/national_general/2026/11/29/ZKM3FW2FIRAXVHBB2QTHST7J6Y/</link>
       <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/11/29/ZKM3FW2FIRAXVHBB2QTHST7J6Y/</guid>
@@ -895,82 +1000,6 @@
       <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/HBSTCYJUMEZDIZBTGY3WCM3FGY.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;중대범죄수사청./뉴스 1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;중대범죄수사청(중수청)이 이르면 이달 말 변호사와 회계사 등 외부 전문인력을 대상으로 경력 경쟁 채용을 준비 중이다. 중수청 출범 이후 부족한 수사 인력을 충원하고 전문성을 강화하기 위해서다. 이르면 이달 말 공고를 내고 채용 절차를 진행할 예정이라고 한다. &lt;br&gt;&lt;br&gt;채용 계획이 알려지자 변호사 업계에선 “낮은 보수 등으로 인해 지원할 유인이 떨어진다”는 반응이 나오는 반면, 중수청 내부에선 “수사 경험도 없는 신입 변호사들은 오히려 부담될 것”이라는 반응이다.&lt;br&gt;&lt;br&gt;본지 취재를 종합하면, 중수청은 최근 본청과 각 지방중수청의 부서별 전문인력 수요 조사를 마쳤다. 변호사·회계사·세무사 등 법령에 규정된 전문직뿐 아니라 언론·언어 전문가 등 다양한 분야의 인력 수요도 파악한 것으로 전해졌다. 한 중수청 관계자는 “변호사는 법률 적용과 영장 검토, 회계사는 회계 자료 분석, 변리사는 산업기술·특허 관련 수사 등에 활용될 수 있다”고 했다.&lt;br&gt;&lt;br&gt;&lt;b&gt;◇변호사들, 중수청行에 시큰둥?&lt;/b&gt;&lt;br&gt;&lt;br&gt;중수청이 확보하려는 핵심 인력 중 하나는 법률 전문성을 갖춘 변호사다. 그러나 정작 변호사들의 반응은 시큰둥하다. 한 변호사는 “진행 중이던 수십 건의 사건과 의뢰인을 두고 중수청으로 옮기기는 쉽지 않다”며 “공무원 보수도 낮아 실제 지원자가 얼마나 될지는 지켜봐야 한다”고 했다. 또 다른 변호사는 “향후 사건 수임을 생각해 중수청 경력을 쌓으려는 지원자도 있겠지만, 요즘은 유튜브 활동, 언론 활동 등으로 인지도를 높이는 게 훨씬 효과가 있다”고 했다. &lt;br&gt;&lt;br&gt;중수청 안팎에서는 변호사 출신 수사관에게 어느 정도의 직급을 부여할지가 논란이다. 지난달 2일 시행된 중수청수사관 임용령을 보면, 변호사 자격을 취득한 사람은 5급 이하, 4년 이상 경력이면 4급 이하, 8년 이상 경력이면 3급 이하 수사관으로 임용할 수 있게 돼 있다. 중수청 관계자는 “4년 이상 경력이 있다고 해서 모두 4급으로 임용되는 것은 아니고 5·6급으로도 임용할 수 있다”며 “다른 기관의 채용 기준과 변호사 수급 상황 등을 종합적으로 고려해 뽑게 될 것”이라고 했다.&lt;br&gt;&lt;br&gt;&lt;b&gt;◇“수사경험 없는 변호사, 부담만 될 듯”&lt;/b&gt;&lt;br&gt;&lt;br&gt;이런 가운데 대한변호사협회와 서울지방변호사회 등 변호사 단체들은 지난달부터 중수청과 변호사 채용에 대한 협의를 이어가고 있다. 김정욱 대한변호사협회장은 지난 17일 김지용 중수청장을 예방한 자리에서 “경찰청이 변호사를 경감(6급 상당)으로 채용하는데, 이보다 높은 직급을 부여해야 우수한 인력이 중수청에 지원할 것”이라며 임용 후 승진과 보수 등에서 변호사 출신 수사관을 우대해줘야 한다는 취지의 요구를 한 것으로 전해졌다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/HIV3TAGUQ5KSXKUAJROFYSHNBU.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;검찰을 폐지하고 수사와 기소를 완전히 분리하는 내용의 개정 형사소송법이 시행된지 한 달째인 지난 2일 서울 중구 중대범죄수사청의 모습./연합뉴스&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;반면 중수청 내부에선 수사 경험이 없는 신입 변호사가 기존 수사관들을 지휘하는 팀장, 과장 등 상급자로 임용되면 수사에 차질이 빚어질 수 있다는 우려와 불만이 나오고 있다. 검찰 수사관 출신의 중수청 수사관은 “검찰은 수사와 기소를 같이 했기 때문에 법률전문가(검사)와 업무가 나눠질 수 있었지만, 중수청은 그야말로 수사 경험과 전문성이 제일 중요한 기관”이라며 “수사 한 번 안해본 3~4년차 변호사가 어떻게 수사를 지휘할 수 있겠냐”고 했다.&lt;br&gt;&lt;br&gt;현재 중수청에서는 1급 수사관은 지방중수청장과 본청 차장, 2급 수사관은 지방중수청 차장과 본청 대변인 등 기획관, 3급 수사관은 지방중수청 수사 담당 국장을 맡고 있다. 4급은 과장, 5급 팀장, 그 이하는 팀원들이다. &lt;br&gt;&lt;br&gt;&lt;b&gt;◇“자격증으로 또 조직 이원화하나”&lt;/b&gt;&lt;br&gt;&lt;br&gt;검찰에서 넘어온 수사관들의 경우, 기존 급수를 그대로 옮겨왔다. 다만 검사들은 검사장이 1급, 차·부장검사급이 2급, 법조경력 10년 이상인 검사가 3급, 10년 미만인 검사가 4급으로 임용됐다. 변호사와 비교해 보면, 변호사들은 수사를 전문으로 해왔던 검사보다 법조 경력이 짧아도 같은 급수를 받게 되는 셈이다. 한 지방중수청 간부는 “수사팀장만 해도 열댓 명의 팀원을 이끌면서 수사 방향을 정하고 판단해야 하는 자리”라며 “비 수사 부서에 있던 검사들도 힘들어하는데, 신입 변호사가 곧바로 팀장이나 결재권자가 된다는 건 말이 안 된다”고 말했다.&lt;br&gt;&lt;br&gt;법조계에서는 “검사와 수사관으로 나눠져 있던 검찰의 이원화 문제를 없애기 위해 전문수사관으로 일원화 했는데, 자격증 가진 사람과 없는 사람을 또 이원화하려고 시도하는 것 같다”는 지적도 나온다. 한 검사 출신 변호사는 “검찰 수사관들은 경력이 20년 이상 되어도 팀장이 안 된 사람도 있다”며 “나이도 어리고, 경험도 없는 변호사들이 지휘권을 쥐게 되면 조직은 다시 갈라져서 갈등이 생길 것”이라고 했다. &lt;br&gt;&lt;br&gt;</content:encoded>
     </item>
     <item>
-      <title>[단독] ‘포상금 1억’ 효과?… 수능 일주일 만에 부정행위 신고 306건 쏟아져</title>
-      <link>https://www.chosun.com/national/education/2026/11/27/PUSILOZV4RF6ZCYNKGE4TVVUFM/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/education/2026/11/27/PUSILOZV4RF6ZCYNKGE4TVVUFM/</guid>
-      <dc:creator>황규락 기자</dc:creator>
-      <description/>
-      <pubDate>Fri, 27 Nov 2026 00:49:52 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/5NJUSKYCWFIIBMUE3KKLIPNVTQ.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;2027학년도 대학수학능력시험(수능)이 실시된 19일 오전 서울 용산구 용산고등학교에서 시험 감독관이 금속탐지기를 들고 있다./사진공동취재단&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;2027학년도 대학수학능력시험(수능)이 끝난 지 일주일 만에 교육부에 접수된 수능 부정행위 신고가 300건을 넘어섰다. 정부가 신고자에게 최소 1억원의 포상금을 주겠다고 밝히면서 신고가 잇따르고 있는 것이다. 접수된 신고 중 스마트 기기를 실제로 사용한 ‘중대한 부정행위’는 확인되지 않은 것으로 나타났다.&lt;br&gt;&lt;br&gt;27일 국회 교육위원회 김희정 의원실에 따르면, 지난 19일 치러진 수능 이후 교육부에 접수된 부정행위 신고는 지난 25일까지 306건으로 집계됐다. 교육부가 신고 내용을 하나씩 확인하고 있지만, 아직 중대한 부정행위로 볼 만한 사례는 나오지 않았다. 이 중에는 특정인을 겨냥한 음해성 제보나 소문을 옮긴 ‘카더라’식 제보도 섞여 있다고 한다. 교육부는 스마트 기기를 단순 소지한 경우가 아니라, 이를 실제로 사용한 경우를 중대한 부정행위로 판단한다.&lt;br&gt;&lt;br&gt;올해 수능에서는 스마트 안경, 초소형 카메라 등 첨단 기기를 이용한 부정행위 의혹이 잇따랐다. 교육부가 이날 국회 교육위원회에 보고한 자료에 따르면, 이번 수능 부정행위는 모두 474건으로 지난해(279건)보다 195건 늘었다. 이 가운데 스마트 기기와 관련된 부정행위가 112건으로 지난해(31건)의 3.6배 수준이다. 교육부는 스마트 기기로 문제를 촬영하거나 스마트 안경을 쓰는 등 중대 부정행위를 한 수험생 6명을 경찰에 고발했다.&lt;br&gt;&lt;br&gt;정부는 수능 부정행위를 엄단하겠다는 방침이다. 이재명 대통령은 지난 24일 국무회의에서 “단 하나의 부정행위도 용납하지 않는다는 확고한 원칙” 아래 행정력을 총동원해 엄정하게 대응하라고 지시하기도 했다. 신고자에게 최소 1억원의 포상금을 주고, 적발 인원이 많으면 포상금을 더 주겠다고도 했다. &lt;br&gt;&lt;br&gt;교육부는 올해 수능뿐 아니라 과거 수능에 대한 신고도 받고 있다. 신고 접수는 국민권익위원회가 받아 교육부에 넘기면 교육부가 사실관계를 조사하고, 포상금은 권익위의 공익 신고 포상금 제도를 활용해 지급하는 방식으로 운영된다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>가족과 낚시하러 온 80대, 통영 달아항서 바다에 빠져 숨져</title>
-      <link>https://www.chosun.com/national/regional/2026/11/27/AJKXBIB6ORGDRASSAWTXCRQJ6E/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/regional/2026/11/27/AJKXBIB6ORGDRASSAWTXCRQJ6E/</guid>
-      <dc:creator>통영=김주영 기자</dc:creator>
-      <description/>
-      <pubDate>Fri, 27 Nov 2026 01:56:23 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MQ3WMN3FGZSGKOLDGQYTIZTDGQ.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;통영해양경찰서. /뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;가족과 낚시하러 경남 통영시 산양읍 달아항을 찾은 80대 남성이 바다에 빠져 숨졌다.&lt;br&gt;&lt;br&gt;지난 26일 오후 1시 19분쯤 경남 통영시 산양읍 달아항에서 80대 남성 A씨가 바다에 빠졌다는 신고가 112에 접수됐다.&lt;br&gt;&lt;br&gt;경찰의 요청을 받고 출동한 소방당국은 심정지 상태의 A씨를 발견해 병원에 옮겼으나 숨졌다.&lt;br&gt;&lt;br&gt;A씨는 차량 추락 방지턱에 걸터앉아 있던 중 바다에 빠진 것으로 전해졌다.&lt;br&gt;&lt;br&gt;통영해양경찰서는 정확한 사고 경위를 조사하고 있다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>[부음] 서희석 별세 외</title>
-      <link>https://www.chosun.com/national/obituary-personnel/2026/11/27/UDCRXJNVUJDW5M3FSPD5BBCEZ4/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/obituary-personnel/2026/11/27/UDCRXJNVUJDW5M3FSPD5BBCEZ4/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Thu, 26 Nov 2026 15:39:00 +0000</pubDate>
-      <content:encoded>&lt;b&gt;▲서희석 &lt;/b&gt;별세, &lt;b&gt;이창서 &lt;/b&gt;애드애드 대표·&lt;b&gt;이형옥 &lt;/b&gt;모친상, &lt;b&gt;서한손 &lt;/b&gt;장모상, &lt;b&gt;유경자 &lt;/b&gt;시모상=26일7시41분 중앙보훈병원, 발인 28일6시30분, (02)2225-1004&lt;br&gt;&lt;br&gt;&lt;b&gt;▲전수남 &lt;/b&gt;별세, &lt;b&gt;전승희&lt;/b&gt; 신세계 백화점부문 홍보기획팀장 부친상, &lt;b&gt;안광건&lt;/b&gt; 메가비엠씨 사업운영장 상무 장인상=26일3시30분 신촌세브란스병원, 발인 28일5시, (02)2227-7500&lt;br&gt;&lt;br&gt;&lt;b&gt;▲조병주 &lt;/b&gt;별세, &lt;b&gt;조정호&lt;/b&gt; 연합뉴스 부산취재본부장 부친상=26일2시40분 부산시민장례식장, 발인 28일6시, (051)636-4444&lt;br&gt;&lt;br&gt;&lt;b&gt;▲최의순 &lt;/b&gt;별세, &lt;b&gt;한옥경&lt;/b&gt;·&lt;b&gt;한영희&lt;/b&gt;·&lt;b&gt;한혜원&lt;/b&gt; 건축사사무소 한빛 대표·&lt;b&gt;한동섭&lt;/b&gt; 한양대 미디어커뮤니케이션학과 교수 모친상, &lt;b&gt;최중명 &lt;/b&gt;경희대 의대 예방의학교실 명예교수·&lt;b&gt;차기훈&lt;/b&gt; 차상찬기념사업회 상임이사 장모상=26일6시 한양대병원, 발인 28일8시, (02)2290-9458&lt;br&gt;&lt;br&gt;&lt;b&gt;▲황경연 &lt;/b&gt;별세, &lt;b&gt;곽승훈 &lt;/b&gt;티더블유이지 대표 모친상=26일10시 일산복음병원, 발인 28일11시, (031)960-0235&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>[인사] 경찰청</title>
-      <link>https://www.chosun.com/national/obituary-personnel/2026/11/27/GPED2E4XZBHXXL5SAYCEDP5WOA/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/obituary-personnel/2026/11/27/GPED2E4XZBHXXL5SAYCEDP5WOA/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Thu, 26 Nov 2026 15:39:00 +0000</pubDate>
-      <content:encoded>▲경찰청◇치안정감▷경찰청 차장 송영호▷부산광역시경찰청장 김병기◇치안감▷경찰청 대변인 박우현▷경찰청 경비국장 김종민▷경찰청 치안정보국장 직무대리 강상길▷대구광역시경찰청장 박준성▷충청남도경찰청장 이서영▷경상남도경찰청장 직무대리 함영욱&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>김용준·권남근 등 ‘성균언론인상’</title>
-      <link>https://www.chosun.com/national/people/2026/11/27/BM2YSW2R4VDQXHSVGOYSRIVFJE/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/people/2026/11/27/BM2YSW2R4VDQXHSVGOYSRIVFJE/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Thu, 26 Nov 2026 15:39:00 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/SXWBNKF42VDMLIAMUHESSC4EUE.png"&gt;&lt;figcaption&gt;&lt;small&gt;2026 자랑스러운 성균언론인상을 수상한 김용준(왼쪽부터) 한국경제 편집국장, 권남근 헤럴드경제 편집국장, 오광수 법무법인 대륙아주 대표변호사, 윤영선 전 관세청장./성균관대학교&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;성균관대 출신 언론인 모임 성균언론인회(회장 이종환)는 26일 ‘2026 자랑스러운 성균언론인상’ 언론 부문에 김용준 한국경제 편집국장과 권남근 헤럴드경제 편집국장을 선정했다. 대외 부문에는 오광수 법무법인 대륙아주 대표변호사와 윤영선 전 관세청장이 선정됐다. 시상식은 30일 오후 7시 성균관대 600주년 기념관 조병두홀에서 열릴 예정이다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>홍진욱·김건일 아시아기자協 이사</title>
-      <link>https://www.chosun.com/national/people/2026/11/27/2MSCN7HABVBUNPPBX7BI3F7RAE/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/people/2026/11/27/2MSCN7HABVBUNPPBX7BI3F7RAE/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Thu, 26 Nov 2026 15:39:00 +0000</pubDate>
-      <content:encoded>아시아기자협회(AJA·이사장 이기우)는 25일 서울 한국프레스센터 20층 무궁화실에서 창립 22주년 정기 이사회를 열고 홍진욱 전 주싱가포르 대한민국 대사와 김건일 전 한라일보 대표이사를 신임 이사로 선임했다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>“네 개의 심장 소리 듣고 하나도 포기 할 수 없었죠”</title>
-      <link>https://www.chosun.com/national/welfare-medical/2026/11/27/KWM3PGATAZCERLOBHY2MVY6VIM/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/welfare-medical/2026/11/27/KWM3PGATAZCERLOBHY2MVY6VIM/</guid>
-      <dc:creator>안준용 기자</dc:creator>
-      <description/>
-      <pubDate>Thu, 26 Nov 2026 15:40:00 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/D3VJP3H43NBCZOX4KR3O6UH2B4.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;지난 18일 경기 안양시 만안구에 사는 조세린(뒷줄 왼쪽)·국은혁씨 부부의 집에서 조씨 부부가 딸인 둘째 채이(앞줄 왼쪽부터), 아들인 첫째 태이, 셋째 래이, 막내 재이 네 쌍둥이와 함께 가족사진 포즈를 취하고 있다. /임지훈 기자&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;지난 18일 오전 11시 경기도 안양의 한 주거용 오피스텔 거실에 생후 15개월 된 네 쌍둥이 태이·채이·래이·재이가 함께 놀고 있었다. ‘태채래재 네 쌍둥이’로 불리는 이들 중 둘째 채이가 딸, 나머지 셋은 아들이다. 아이들은 거실을 기어다니다 서로 다리를 잡아보기도 하고, 한참 눈을 맞추기도 했다. 한 아이가 웃으면 다 같이 “까르르” 웃고, 한 아이가 손뼉 치면 다른 아이들도 따라 쳤다. 엄마 조세린(35)씨가 “이제 낮잠 잘 시간이야” 하자, 아빠 국은혁(36)씨가 아이들을 차례로 침대로 옮겼다. 처음엔 떼쓰던 아이들이 5분쯤 지나니 다 같이 잠이 들었다. 조씨는 “아이가 넷이라 자기들끼리 놀고, 잠도 침대에서 다 함께 잔다”고 했다.&lt;br&gt;&lt;br&gt;2023년 결혼한 조씨 부부는 3~4년쯤 뒤 경제적으로 어느 정도 안정이 되면 아이 하나만 낳을 생각이었다. 하지만 신혼여행에서 돌아와 건강검진 삼아 받아본 산전 검사에서 조씨가 난임이란 사실을 알게 되면서 계획이 바뀌었다. 자연 임신 시도와 인공 수정, 시험관 시술이 2년 가까이 이어졌고, 세 번째 시험관 시술에서 마침내 아이들이 찾아왔다. 조씨는 “배아 상태가 좋지 않아 3개를 한꺼번에 이식하게 됐는데 모두 착상했고, 이 중 하나가 일란성 쌍둥이가 되면서 네 쌍둥이가 됐다”고 했다.&lt;br&gt;&lt;br&gt;당시 의료진은 산모와 태아의 건강을 고려해 네 아이 중 두 아이를 포기하는 선택적 유산(선택적 태아 감축술)을 권유했다. 고민에 빠졌던 조씨는 초음파 검사에서 네 아이의 심장 소리를 들은 뒤 모두 낳기로 마음을 굳혔다고 했다. 조씨는 “심장 4개가 뛰는 소리를 듣고 차마 아이들을 포기할 수 없었다”고 했다.&lt;br&gt;&lt;br&gt;임신 과정이 순탄치는 않았다. 역류성 식도염까지 찾아와 응급실로 실려 간 적도 있지만, 아이들을 생각하며 꿋꿋이 버텨냈다. 이후 작년 8월 6일 임신 28주에 이대목동병원에서 제왕절개로 네 쌍둥이를 낳았다. 첫째 1.24㎏, 둘째 1.28㎏, 셋째 990g, 넷째 1.11㎏으로 다 합쳐도 4.62㎏밖에 안 됐다. 아이들은 태어나자마자 기도 삽관을 한 채 신생아집중치료실(NICU)로 옮겨졌고, 두 달 뒤부터 한 명씩 차례로 퇴원했다. 가장 작은 몸으로 태어나 패혈증까지 앓았던 셋째를 마지막으로 데리러 가던 작년 10월 31일을 조씨 부부는 아직도 기억한다. 조씨가 남편 국씨에게 “이제 우리 6명 다 모이는데 어떨 것 같아?”라고 묻자 국씨가 “엉망진창이겠지? 우리 살아남을 수 있을까”라며 함께 웃었다고 했다.&lt;br&gt;&lt;br&gt;전화 상담사인 조씨뿐 아니라 건설 자재 관련 일을 하는 국씨도 바로 육아휴직에 들어갔다. 오후에는 근처에 사는 시어머니까지 ‘지원군’으로 합류해 네 아이를 함께 돌본다. 조씨는 “처음엔 남편과 손발이 안 맞았는데, 지금은 한 사람이 기저귀를 갈면 다른 사람은 설거지하고, 한 사람이 아이들 옷을 입히면 다른 사람은 알아서 왜건(유아용 이동 수레)을 준비할 만큼 말을 하지 않아도 척척 맞는다”고 했다. 지난 8월 조씨가 복직해 오후 1~10시 재택근무를 시작하면서, 오후에는 남편 국씨가 아이들을 돌본다. 그는 “분유는 사흘에 두 통, 하루에 쓰는 기저귀만 30장 정도 된다”고 했다. 네 쌍둥이는 1년 3개월 만에 10㎏, 9.3㎏, 9.4㎏, 9.6㎏이 됐다. 합쳐서 4.62㎏이던 아이들이 38.3㎏이 된 것이다. 아이들은 동네에서도 이미 유명 인사다. 산책하러 나가면 이웃 어르신들이 “귀엽다”며 용돈도 쥐여준다고 한다.&lt;br&gt;&lt;br&gt;부부에게 고민이 하나 있다면 바로 경제적 부담이다. 조씨는 “내년 남편 복직에 대비해 집 앞까지 통학 차량이 오는 민간 어린이집을 알아봤는데, 지자체 지원금을 빼도 월 80만원이 든다”고 했다. RSV(호흡기세포융합바이러스) 예방 항체 주사도 작년엔 대한적십자사의 지원을 받아 접종했지만, 올해는 예산 소진으로 지원 사업이 중단됐다. 조씨는 “네 아이 모두에게 주사를 맞히려면 400만원가량이 들어 망설이는 중”이라며 “다둥이 가정은 비용 문제부터 정부 지원 돌봄 선생님 구하기까지 하나하나 장벽이 너무 높은데, 정부·지자체가 좀 더 신경을 써주면 좋겠다”고 했다. 아이들 옷, 육아용품 등은 세쌍둥이 이상 키우는 엄마들이 모인 단체 채팅방에서 중고 물품을 저렴하게 사는 경우가 많다고 한다.&lt;br&gt;&lt;br&gt;이들 부부는 네 아이를 보며 하루하루 살아갈 힘을 얻는다고 했다. 조씨는 “출산 전 소원은 그저 아이들이 살아서 태어나면 좋겠다는 것이었는데, 지금은 그 소원이 이뤄진 채 살고 있는 것”이라며 “내가 누워 있을 때 배 위로 아이들이 올라와 방방 뛰면서 좋아하는 시간이 하루 중 가장 행복한 시간”이라고 했다. 국씨도 “아이들 웃고 우는 소리를 듣다 보면 하루가 금방 간다”며 “힘들고 지칠 때 아이들이 웃어주고 ‘아빠’ 하면 진짜 그 힘듦이 다 날아가는 느낌”이라고 했다.&lt;br&gt;&lt;br&gt;끝으로 조씨는 자신처럼 난임으로 걱정하는 이들에게 꼭 해주고 싶은 말이 있다고 했다. “조급해하지 말고 꼭 내 건강부터 챙기세요. 임신은 물론 출산, 육아도 모두 엄마 아빠가 함께 건강해야 해낼 수 있는 일이더라고요.”&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;인구전략위원회와 조선일보가 공동 기획합니다. 위원회 유튜브에서 관련 내용을 볼 수 있습니다. 아이들이 선물한 행복을 공유하고 싶은 분들은 위원회(betterfuture@korea.kr)로 사연을 보내주세요.&lt;br&gt;&lt;br&gt;</content:encoded>
-      <media:content url="https://www.chosun.com/resizer/v2/D3VJP3H43NBCZOX4KR3O6UH2B4.jpg?auth=12cefbdc53a3ae437ae4b767de1c0ca53702ec08822849113d0a2b913cf7a944&amp;smart=true&amp;width=5712&amp;height=3892" type="image/jpeg" height="3892" width="5712">
-        <media:description type="plain">지난 18일 경기 안양시 만안구에 사는 조세린(뒷줄 왼쪽)·국은혁씨 부부의 집에서 조씨 부부가 딸인 둘째 채이(앞줄 왼쪽부터), 아들인 첫째 태이, 셋째 래이, 막내 재이 네 쌍둥이와 함께 가족사진 포즈를 취하고 있다. /임지훈 기자</media:description>
-        <media:credit role="author" scheme="urn:ebu">LIM</media:credit>
-      </media:content>
-    </item>
-    <item>
-      <title>[우리 아기가 태어났어요] 장하영·박종혁 아들 수호 외</title>
-      <link>https://www.chosun.com/national/welfare-medical/2026/11/27/PMKTQ6UCPJFM5LFJBSFILZZXNY/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/welfare-medical/2026/11/27/PMKTQ6UCPJFM5LFJBSFILZZXNY/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Thu, 26 Nov 2026 15:40:00 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/VI5SWGMOLJA75AGN2H6QJCAJAM.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;온 가족에게 기쁨을 안겨 준 아기의 탄생을 알려주세요. 홈페이지 주소 입력창에 아가야안녕.com이라고 입력하면 됩니다. 매일유업 육아 정보 사이트 매일아이(maeili.com)를 통해서도 접속할 수 있습니다. 추첨을 통해 출산 소식과 사진이 지면에 실린 가족에게는 ①케이크 구매권 ②엄마와 아이를 위한 매일두 포인트 3만원 ③출산 소식을 생일 날짜 본지 1면에 담은 PDF 파일 ④조선일보 1개월 무료 구독권을 드립니다. 당첨자 중 한 가족을 선정하여 해당 지면을 고급 프레임에 담아 제공하는 조선일보 리프린트도 제작해 드립니다. 홈페이지에서는 균형 영양식 메디웰 2만원 할인 혜택도 드리고 있습니다.&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
       <title>경찰, ‘한동훈 공무상 비밀 누설’ 고발 관련 법무부·공소청 압수수색</title>
       <link>https://www.chosun.com/national/national_general/2026/11/27/U6SHVDXZDJGAVJDNJGNYCIFO3Q/</link>
       <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/11/27/U6SHVDXZDJGAVJDNJGNYCIFO3Q/</guid>
@@ -978,33 +1007,6 @@
       <description/>
       <pubDate>Fri, 27 Nov 2026 00:45:17 +0000</pubDate>
       <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/NUCEKXU2GVA55G2XMP5BZDYXDI.JPG"&gt;&lt;figcaption&gt;&lt;small&gt;한동훈 무소속 의원./뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;무소속 한동훈(부산 북갑) 의원과 검사들이 김승원 전 법무부 장관 후보자 사건의 수사 기록을 유출했다는 의혹과 관련해 경찰이 강제 수사에 나섰다.&lt;br&gt;&lt;br&gt;서울경찰청 광역수사단 광역수사대는 27일 오전부터 법무부, 서울중앙지방공소청, 서울서부지방공소청 등에서 압수수색을 진행 중이라고 밝혔다. 경찰은 공소청 정보통신계와 감찰계 등 사무실에서 자료를 확보하고 있는 것으로 전해졌다.&lt;br&gt;&lt;br&gt;한 의원은 김 전 후보자의 ‘신약 청탁’ 의혹을 제기하는 과정에서 검찰 내부 자료인 기소 계획서를 공개했다는 의혹을 받고 있다.&lt;br&gt;&lt;br&gt;앞서 한 의원은 지난 9월 더불아민주당 김동아 의원으로부터 공무상 비밀 누설 등 혐의로 고발당했다. 이에 한 의원은 해당 자료를 공익 제보를 통해 확보했다고 밝혔다.&lt;br&gt;&lt;br&gt;김 전 후보자에게 임상시험 승인을 청탁한 브로커 양모씨 또한 지난달 한 의원을 정보통신망 이용 촉진 및 정보보호 등에 관한 법률 위반(명예훼손), 통신비밀보호법 위반, 공무상비밀누설교사 혐의로 경찰에 고발했다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>[알립니다] 우리 아이 출생  소식 액자에 담아 간직하세요</title>
-      <link>https://www.chosun.com/special/announcement/2026/11/27/ENMVFNVQW5D6NA33ZKRIHTTCHU/</link>
-      <guid isPermaLink="true">https://www.chosun.com/special/announcement/2026/11/27/ENMVFNVQW5D6NA33ZKRIHTTCHU/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Thu, 26 Nov 2026 15:40:00 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/Y6YHXNBGCND37BQ5KGDZM2GSLI.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;출산면_리프린트_26-11-27일자&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;조선일보에 실린 아기 출생 소식, 본인이나 지인의 인터뷰·사진 기사를 영원히 추억으로 간직하세요. 조선일보는 독자가 원하는 신문 지면을 그대로 고급 액자에 담아 드리는 ‘조선일보 리프린트’ 서비스를 합니다. 매주 ‘아이가 행복입니다’ 지면에 소개된 한 가족을 추첨해 리프린트를 선물로 드립니다. 지난 20일 ‘우리 아기가 태어났어요’ 코너에 실린 김연서&amp;lt;사진&amp;gt;양이 이번 주 주인공입니다. 자세한 내용은 홈페이지(reprint.chosun.com)에서 확인할 수 있습니다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>‘서울 최대 재개발’ 한남3구역 23년 만에 첫삽</title>
-      <link>https://www.chosun.com/national/national_general/2026/11/27/WMGKZJXT2BFP7JCNDYZRW2PKTU/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/11/27/WMGKZJXT2BFP7JCNDYZRW2PKTU/</guid>
-      <dc:creator>오유진 기자</dc:creator>
-      <description/>
-      <pubDate>Thu, 26 Nov 2026 15:44:00 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/U26RSTYQ4VBYNE3675CUAGF5BE.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;서울 용산구 한남3구역. /서울시&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;서울 최대 재개발 사업지인 용산구 한남3구역이 26일 공사를 시작했다. 2003년 뉴타운으로 지정된 지 23년 만이다. 한남뉴타운 5개 구역 중 첫 착공이다. 2030년 한강변 낡은 주택가가 5970가구 아파트 단지로 바뀔 전망이다.&lt;br&gt;&lt;br&gt;한남3구역은 한남동·보광동 일대 38만6000㎡에 지하 7층~지상 최고 21층 아파트 123동을 짓는 사업이다. 부지가 서울 여의도공원의 1.7배다. 단지 안에는 초등학교와 공원, 공공 청사도 들어선다. 공공임대주택은 1020가구다. 시공은 현대건설이 맡았다. 2030년 12월 준공이 목표다. &lt;br&gt;&lt;br&gt;착공까지 우여곡절이 많았다. 2012년 조합을 설립했지만 박원순 시장 시절인 2015년 서울시가 건축심의를 보류했다. 남산 경관을 보호해야 한다는 이유였다. 서울시는 2017년 최고 층수를 29층에서 22층으로 낮췄다. 2019년 사업시행인가를 받기까지 6년 6개월이 걸렸다. &lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/RCWBDU3NDVBJTJ3IP3YIEXWDVU.png"&gt;&lt;figcaption&gt;&lt;small&gt;그래픽=양인성&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;2021년 오세훈 시장이 취임한 이후 사업에 속도가 붙었다. 서울시는 높이 제한을 유지하면서 도로와 공원 위치를 바꿔 아파트 지을 땅을 넓혔다. 용도지역도 상향했다. 조합은 2023년 관리처분인가를 받았다. 서울시는 지난 9월 건축·교통·환경 등 8개 분야 심의를 마쳤다. 심의를 통합해 약 4개월 만에 끝냈다. 오 시장은 이날 착공식에서 “재개발·재건축의 속도는 곧 서울의 주택 공급 속도”라며 “약속한 물량을 약속한 시기에 공급하겠다”고 했다. &lt;br&gt;&lt;br&gt;한남3구역에 이어 2구역도 내년 하반기 착공을 앞두고 있다. 4구역은 내년 관리처분인가를 받아 2033년 입주하는 게 목표다. 5구역은 사업시행인가를 받고 관리처분계획을 세우고 있다. 2017년 정비구역에서 해제된 1구역은 사업이 가장 더디다. 1구역 일부가 서울시 신속통합기획 후보지로 선정돼 재개발을 다시 추진하고 있다. 한남뉴타운 5개 구역 재개발이 모두 끝나면 아파트 1만3000여 가구가 들어선다. ‘미니 신도시’ 규모다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>“현대차 시설 4년내 가동… 군산을 제2 울산으로”</title>
-      <link>https://www.chosun.com/national/regional/2026/11/27/TGOXPE6355DQLO7OXXPRBYHTIE/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/regional/2026/11/27/TGOXPE6355DQLO7OXXPRBYHTIE/</guid>
-      <dc:creator>군산=김정엽 기자</dc:creator>
-      <description/>
-      <pubDate>Thu, 26 Nov 2026 15:44:00 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/6AGIAKWQ4FBTRE2JFAQYGKSS3A.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;김재준 군산시장. /군산시&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;김재준(55) 전북 군산시장은 26일 본지 인터뷰에서 “임기 내 현대차그룹 공장이 실제로 가동되도록 하는 게 목표”라며 “군산을 제2의 울산으로 만들겠다”고 했다.&lt;br&gt;&lt;br&gt;현대차그룹은 지난 2월 새만금에 총 9조원을 투자하겠다고 발표했다. AI(인공지능) 데이터센터 5조8000억원, 태양광 발전 1조3000억원, 수소 생산 시설 1조원 등이다.&lt;br&gt;&lt;br&gt;김 시장은 문재인 전 대통령이 국회의원이던 시절 보좌관을 지냈다. 청와대 춘추관장, 국회의장 공보수석비서관 등을 거쳤다. 지난 6·3 군산시장 선거에서 더불어민주당 후보로 출마해 당선됐다. &lt;br&gt;&lt;br&gt;-현대차 투자에 거는 기대가 큰데.&lt;br&gt;&lt;br&gt;“군산은 자동차·조선업 침체로 많은 어려움을 겪었다. 이제 현대차그룹 투자를 통해 산업 구조를 바꾸고 새로운 성장 동력을 확보할 기회가 왔다. 현대차 측은 2029년부터 인력 채용을 준비해 2030년 시설을 가동할 계획이라고 했다. 지난달 30일에는 현대차그룹 새만금사무소가 문을 열었다. 전담 인력이 상주하며 인허가와 착공을 챙기고 있다.”&lt;br&gt;&lt;br&gt;-현대차가 요구하는 것은.&lt;br&gt;&lt;br&gt;“군산에 올 근로자 중에는 젊은 층이 많다. 기업 측에서 요구하는 사항도 분만과 소아 응급 의료, 보육 등으로 상당히 구체적이다. 군산전북대병원 건립을 서두르고 LH(한국토지주택공사)와 협력해 임대주택을 공급하는 방안을 검토하고 있다.”&lt;br&gt;&lt;br&gt;-현대차 투자를 어떻게 지원하나.&lt;br&gt;&lt;br&gt;“시장 직속으로 현대차 투자 지원단을 신설할 계획이다. 기업이 지방에 투자할 때 가장 답답해하는 것 중 하나가 인허가 지연이다. 기업에 필요한 행정 절차를 한곳에서 신속하게 처리하고 문제가 생기면 바로 해결할 수 있는 체계를 만들겠다.”&lt;br&gt;&lt;br&gt;-새만금공항 건설이 차질을 빚고 있다.&lt;br&gt;&lt;br&gt;“공항이 있으면 기업 투자와 물류에 훨씬 좋은 조건이 마련되는 것은 분명하다. 그러나 공항 문제로 현대차가 투자를 원점에서 재검토하지는 않을 것으로 본다. 현대차 측과 협의하면서 공항 건설 상황에 따라 투자 여부를 결정한다는 이야기는 듣지 못했다.”&lt;br&gt;&lt;br&gt;-SK 데이터센터 투자도 재추진하나.&lt;br&gt;&lt;br&gt;“새만금개발청과 함께 SK 측과 지속적으로 논의하고 있다. 투자 재개 가능성을 기대하고 있지만 아직 확정된 것은 아니다.”&lt;br&gt;&lt;br&gt;-전 시민 민생 지원금 공약은 철회했나.&lt;br&gt;&lt;br&gt;“철회가 아니다. 지원금을 지급하려면 약 300억원이 필요한데 시 재정 상황이 생각보다 심각하다. 비상시에 쓸 예비비도 30억~40억원에 불과하다. 지급 시기와 방식을 조정하겠다. 저소득층과 차상위계층을 우선 지원하는 방안도 검토하고 있다. 지금은 재정을 아껴 기업이 제대로 투자할 수 있는 환경을 만들고 그 성과를 나중에 시민들에게 돌려주겠다. 현대차 투자 성공을 위해 군산 시민들도 당분간 허리띠를 졸라매야 한다.”&lt;br&gt;&lt;br&gt;</content:encoded>
     </item>
     <item>
       <title>성매매 여성 ‘먹튀’하자 유인한 후 폭행·강도 2인조 징역형 </title>
