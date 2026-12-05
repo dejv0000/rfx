@@ -13,6 +13,102 @@
       <link>https://www.chosun.com</link>
     </image>
     <item>
+      <title>이례적 겨울비...수도권 곳곳서 12월 일강수량 경신</title>
+      <link>https://www.chosun.com/national/transport-environment/2026/12/05/UBK3RUUQ2VGLXDVYEKZ2WXUBIA/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/transport-environment/2026/12/05/UBK3RUUQ2VGLXDVYEKZ2WXUBIA/</guid>
+      <dc:creator>김민기 기자</dc:creator>
+      <description/>
+      <pubDate>Sat, 05 Dec 2026 11:13:21 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MMZGIMRYMJRTAMLBGIZWMYRQME.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;전국이 대체로 흐리고 비가 내린 5일 서울 종로구 광화문광장 일대에서 시민들이 우산을 쓰고 발걸음을 재촉하고 있다./뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;겨울비가 세차게 내리며 수원, 파주, 동두천 등 수도권 곳곳에서 12월 일강수량 역대 최고 기록을 갈아치웠다. 서울에서도 많은 비가 내려 역대 3위를 기록했다.&lt;br&gt;&lt;br&gt;5일 기상청에 따르면 이날 오후 8시 기준 서울의 일강수량은 41.2㎜다. 서울의 평년(1991~2020년 평균) 12월 강수량은 22.6㎜인데, 예년 12월 한 달 동안 내리는 비의 약 2배가 하루 만에 내린 것이다. &lt;br&gt;&lt;br&gt;이는 서울에서 기상관측을 시작한 1907년 이후 12월 일강수량 역대 3위다. 역대 1위는 1936년 12월 17일의 56.9㎜, 2위는 1957년 12월 12일의 47.5㎜다. &lt;br&gt;&lt;br&gt;같은 시각 수도권 주요 지점의 일강수량은 파주 66.6㎜, 강화 64.6㎜, 동두천 64.6㎜, 수원 49.4㎜, 인천 46.7㎜, 이천 44.9㎜, 양평 44.7㎜, 백령도 37.7㎜다.&lt;br&gt;&lt;br&gt;종전 12월 일강수량 최고 기록은 파주 27.4㎜, 강화 33.0㎜, 동두천 29.5㎜였는데, 이 세 곳에선 기존 기록의 2배 안팎에 달하는 비가 내렸다. 수원(종전 최고 기록 32.6㎜), 이천(34.1㎜), 양평(35.5㎜), 백령도(30.2㎜) 역시 기존 기록을 넘겼다.&lt;br&gt;&lt;br&gt;12월 이례적으로 많은 비가 내린 건 강하게 발달한 엘니뇨의 영향이라는 분석이 나온다. 엘니뇨가 발생하면 예년보다 겨울 기온이 높고 강수량이 많은 경향이 있다.&lt;br&gt;&lt;br&gt;충남 서산(52.6㎜), 금산(50.4㎜), 천안(49.3㎜), 경북 상주(53.4㎜) 등에서도 많은 비가 내렸다. 일요일인 6일부터 수도권과 강원 내륙, 충청권, 전라권을 중심으로 소강상태를 보이는 곳이 있겠다. &lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>토스트 굽는 영상이 ‘천만뷰’… 알바생에게 500만원 쐈다</title>
+      <link>https://www.chosun.com/national/national_general/2026/12/05/W4JQFSDZRBHADBFYKC3CNF7MNU/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/12/05/W4JQFSDZRBHADBFYKC3CNF7MNU/</guid>
+      <dc:creator>김명진 기자</dc:creator>
+      <description/>
+      <pubDate>Sat, 05 Dec 2026 05:33:10 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/JKFMHPH3JZDXHHCMZTPHNQDDHM.png"&gt;&lt;figcaption&gt;&lt;small&gt;이삭토스트 아르바이트생 A씨가 지난달 25일 유튜브에 올린 ‘이삭토스트 1인칭 알바생 시점’ 영상의 한 장면. A씨가 비닐장갑을 낀 왼손으로 햄을 철판에 올리고, 오른손으로는 집게를 쥐고 있다. /유튜브 ‘이순채’&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;이삭토스트 아르바이트생 A씨가 토스트 만드는 모습을 1인칭으로 담은 유튜브 영상이 조회수 1000만회를 넘겼다. 이삭토스트 본사는 A씨에게 실수령액 기준 현금 500만원을 포상했다.&lt;br&gt;&lt;br&gt;5일 이삭토스트에 따르면, A씨는 지난달 25일 유튜브 채널 ‘이순채’에 ‘이삭토스트 1인칭 알바생 시점’ 영상을 올렸다. 14분 54초 분량의 영상에는 주문이 밀려드는 매장에서 빵과 달걀을 굽고 햄과 베이컨을 조리한 뒤, 토스트를 포장해 내보내는 과정이 담겼다. A씨는 비닐장갑을 낀 왼손으로 햄을 철판에 올리고 오른손에 든 집게로 뒤집었다. 목소리는 거의 나오지 않고 짧은 자막과 이모티콘이 간간이 등장한다.&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/FSXCLMMBXVB45HUZLG6CMIQ4YM.gif"&gt;&lt;figcaption&gt;&lt;small&gt;이삭토스트 1인칭 시점 /유튜브&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;영상은 5일 오후 기준 조회수 1166만회를 기록했다. 좋아요는 10만개, 댓글은 1만4000개를 넘었다. 영상이 처음 올라온 지 9일 만이다. 댓글에는 A씨의 손놀림에 감탄하는 반응과 영상을 보고 토스트를 사 먹었다는 후기가 이어졌다.&lt;br&gt;&lt;br&gt;이삭토스트 본사는 최근 A씨가 일하는 매장을 찾아 ‘일당백상’을 수여하고 포상금과 선물을 전달했다. 4일에는 공식 인스타그램에 A씨 인터뷰를 공개했다. A씨는 인터뷰에서 “크리에이터의 꿈을 열어두고 영상을 찍었다”며 “이 정도로 큰 관심을 받을 줄은 몰랐다”고 했다. 영상이 화제가 되는 동안에는 “토스트를 굽느라 조회수가 얼마나 올라갔는지도 몰랐다”고 말했다.&lt;br&gt;&lt;br&gt;그는 주문이 몰릴 때의 요령으로 “영수증에 적힌 첫 메뉴부터 차근차근 굽다 보면 실수하지 않는다”고 했다. 이어 “일을 하다 길을 잃었을 때는 한꺼번에 해결하려 하지 말고 한 가지만 해보라”고도 했다. 만들기 어려운 메뉴가 있느냐는 질문에는 “저한테 어려움이란 없다”고 답했다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/HNSXAPPALZHABDOOQV4K522GHE.png"&gt;&lt;figcaption&gt;&lt;small&gt;유튜브 ‘이삭토스트 1인칭 알바생 시점’ 영상으로 조회수 1000만회를 넘긴 아르바이트생 A씨가 이삭토스트 본사에서 받은 ‘일당백상’ 상장 옆에 앉아 있다. /이삭토스트 인스타그램&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;A씨는 같은 매장에서만 4년째 일하고 있다. 한 매장에서 오래 일할 수 있었던 비결을 묻자 그는 “점주님 덕이 99.9%”라고 했다. 그러면서 “일이 힘들어도 사람이 좋으면 남는다는 걸 보여주는 매장”이라며 “4년이 지나다 보니 서로 의지하는 사이가 됐고, 점주님을 보며 저도 자연스레 주인의식을 갖게 됐다”고 했다.&lt;br&gt;&lt;br&gt;</content:encoded>
+      <media:content url="https://www.chosun.com/resizer/v2/FSXCLMMBXVB45HUZLG6CMIQ4YM.gif?auth=3e385f81cb26a292a305122f0a54b481c7ba40f0c3abad6dc3389e33534d2076&amp;smart=true&amp;width=800&amp;height=450" type="image/jpeg" height="450" width="800">
+        <media:description type="plain">이삭토스트 1인칭 시점 /유튜브</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>증평 다가구주택서 가스 폭발… 2명 부상</title>
+      <link>https://www.chosun.com/national/national_general/2026/12/05/P2QU6KPP6ZGSDABWIZILSZAWIM/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/12/05/P2QU6KPP6ZGSDABWIZILSZAWIM/</guid>
+      <dc:creator>진창일 기자</dc:creator>
+      <description/>
+      <pubDate>Sat, 05 Dec 2026 06:36:43 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MUYDENZSME3WKYRUGJRTSYTGGQ.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;소방대원들이 5일 오후 1시 21분쯤 충북 증평군 증평읍의 4층짜리 다가구주택 3층에서 난 화재를 진압하고 있다. /뉴시스&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;충북 증평의 한 다가구주택에서 가스 폭발로 인한 화재가 발생해 2명이 다쳤다.&lt;br&gt;&lt;br&gt;5일 소방당국 등에 따르면 이날 오후 1시 21분쯤 충북 증평군 증평읍의 4층짜리 다가구주택 3층에서 가스 폭발 뒤 불이 났다.&lt;br&gt;&lt;br&gt;이 사고로 거주자인 50대 남성이 전신에 2도 화상을 입어 병원으로 이송됐다. 당시 사고가 난 3층이 아닌, 4층에서 도시가스 점검 중이던 검침원도 연기를 마셔 병원 치료를 받고 있다.&lt;br&gt;&lt;br&gt;경찰과 소방당국은 사고 경위를 조사 중이다.&lt;br&gt;&lt;br&gt;</content:encoded>
+      <media:content url="https://www.chosun.com/resizer/v2/MUYDENZSME3WKYRUGJRTSYTGGQ.jpg?auth=2d402fb78fe8b4718000c42eeafd1c8c251dc5a130625afff0018807a85a9ab0&amp;smart=true&amp;width=720&amp;height=462" type="image/jpeg" height="462" width="720">
+        <media:description type="plain">소방대원들이 5일 오후 1시 21분쯤 충북 증평군 증평읍의 4층짜리 다가구주택 3층에서 난 화재를 진압하고 있다. /뉴시스</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>[오늘의 운세] 12월 6일 일요일 (음력 10월 28일 甲寅)</title>
+      <link>https://www.chosun.com/national/national_general/2026/12/05/ZQLAYNG24FAYFDULEJBG5EQEFE/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/12/05/ZQLAYNG24FAYFDULEJBG5EQEFE/</guid>
+      <dc:creator>한소평</dc:creator>
+      <description/>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+      <content:encoded>&lt;img src="https://www.chosun.com/resizer/v2/5IGLZDMABVE3FH4TEHBX53HF5E.jpg?auth=67b64aeaf47c28fa02dc263af79116256eae079c70a8b66c21dc10712506b4af&amp;smart=true&amp;width=1232&amp;height=652" alt="" height="652" width="1232"/&gt;&lt;p&gt;조선일보의 ‘오늘의 운세’를 2017년부터 연재한 금오산방(金烏山房) 한소평 강주. 그가 풀어주는 띠별·나이별 운세를 매일 아침 전해드립니다.&lt;/p&gt;</content:encoded>
+      <media:content url="https://www.chosun.com/resizer/v2/5IGLZDMABVE3FH4TEHBX53HF5E.jpg?auth=67b64aeaf47c28fa02dc263af79116256eae079c70a8b66c21dc10712506b4af&amp;smart=true&amp;width=1232&amp;height=652" type="image/jpeg" height="652" width="1232">
+        <media:credit role="author" scheme="urn:ebu"/>
+      </media:content>
+    </item>
+    <item>
+      <title>초소형 카메라로 고교 내신 ‘AI 커닝’ 인증… 경찰, 작성자 추적 </title>
+      <link>https://www.chosun.com/national/2026/12/05/I5CXS5ELIVDGRAYFS45XE2O2IM/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/2026/12/05/I5CXS5ELIVDGRAYFS45XE2O2IM/</guid>
+      <dc:creator>윤진우 기자(조선비즈)</dc:creator>
+      <description/>
+      <pubDate>Sat, 05 Dec 2026 06:06:14 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/GA2WIN3BGZTDQODBHE2TCZBYHE.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;온라인 커뮤니티에 게재된 고교 내신시험 부정행위 인증 게시글. /온라인 캡처&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;고등학교 내신 시험에서 인공지능(AI)을 활용해 부정행위를 했다는 글과 구체적 수법이 온라인에 올라와 경찰이 수사에 나섰다.&lt;br&gt;&lt;br&gt;5일 충남경찰청 사이버수사대 등에 따르면 지난달 30일 온라인 커뮤니티에 자신을 ‘내신냥이’라고 밝힌 작성자는 AI를 이용해 내신 시험에서 수학을 제외한 전 과목 1등급을 받았다는 게시글을 올렸다.&lt;br&gt;&lt;br&gt;작성자는 AI로 수학을 제외한 전 과목 1등급을 받았다고 썼다. 수학은 AI가 풀이를 제대로 알려주지 않아 직접 풀었다고 했다. 교과서 옆에 놓인 초소형 카메라 사진도 올렸다.&lt;br&gt;&lt;br&gt;이틀 뒤 댓글로 수법도 공개했다. 머리카락에 초소형 카메라를 숨겨 시험지를 찍었다는 내용이다. 오랫동안 같은 수법을 썼다고 했다. 다른 AI 부정행위자도 있다고 주장했다.&lt;br&gt;&lt;br&gt;해당 학교는 경찰에 수사를 의뢰했다. 사진 속 교과서는 실제 학교 교재로 확인됐다. 다만 작성자 신원과 실제 부정행위 여부는 아직 파악되지 않았다. 경찰은 IP 추적 등으로 작성자를 쫓고 있다. 학교는 다음 주에 치뤄지는 기말고사 감독을 강화한다는 계획이다. 금속탐지기를 사용하고 감독 인력도 늘릴 방침이다.&lt;br&gt;&lt;br&gt;AI 부정행위 논란이 잇따르자 교육당국도 움직이고 있다. 교육부는 전자기기 수거와 2인 감독, 무선망 차단 지침을 내려보냈다. 교육청도 기말고사 ‘수능급 비상대응체제’를 주문했다. 일선 현장에선 인력과 시설 부족으로 지침 이행이 쉽지 않다는 우려가 나온다.&lt;br&gt;&lt;br&gt;</content:encoded>
+      <media:content url="https://www.chosun.com/resizer/v2/GA2WIN3BGZTDQODBHE2TCZBYHE.jpg?auth=cdcdf667791c00c96fc9fdd201692fe238f47ed65e1a12442e16e4ba486fc0dc&amp;smart=true&amp;width=802&amp;height=624" type="image/jpeg" height="624" width="802">
+        <media:description type="plain">온라인 커뮤니티에 게재된 고교 내신시험 부정행위 인증 게시글. /온라인 캡처</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>익산서 ‘배터리 열폭주’ 추정 전기차 불… 10시간 만에 완진</title>
+      <link>https://www.chosun.com/national/national_general/2026/12/05/KIJRU7OYIJA53DIGAPBE4U7FQQ/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/12/05/KIJRU7OYIJA53DIGAPBE4U7FQQ/</guid>
+      <dc:creator>진창일 기자</dc:creator>
+      <description/>
+      <pubDate>Sat, 05 Dec 2026 04:42:31 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MRRWEMLCMY2TSOJWMUZGCMRSGQ.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;소방대원들이 지난 4일 오후 11시 38분쯤 전북 익산시 신동 주택가에 주차된 2022년식 전기차에서 발생한 화재를 진압하고 있다. /뉴시스&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;전북 익산에서 발화 원인이 배터리 열 폭주로 추정되는 전기차 화재가 약 10시간 만에 완진됐다.&lt;br&gt;&lt;br&gt;5일 소방 당국 등에 따르면 이날 오전 10시쯤 전북 익산시 신동 주택가에 주차된 2022년식 전기차에서 발생한 화재를 완전히 진압했다. 불은 전날 오후 11시 38분쯤 시작됐다.&lt;br&gt;&lt;br&gt;화재로 인한 인명 피해는 발생하지 않았다. 차량이 모두 불에 타 소방서 추산 1980만원의 재산 피해가 났다.&lt;br&gt;&lt;br&gt;차량 소유자가 배터리 이상 감지 메시지를 받고 차량을 확인하던 중 운전석 하부에서 연기가 나는 것을 보고 119에 신고했다.&lt;br&gt;&lt;br&gt;소방 당국은 차량 하부에 설치된 배터리 모듈에서 화학적 요인에 의한 열 폭주 때문에 불이 난 것으로 추정하고 있다.&lt;br&gt;&lt;br&gt;</content:encoded>
+      <media:content url="https://www.chosun.com/resizer/v2/MRRWEMLCMY2TSOJWMUZGCMRSGQ.jpg?auth=6deae0b119e34b2c91807e5d59dce2810b64cf79a3cc904aac1581b6219c9994&amp;smart=true&amp;width=720&amp;height=587" type="image/jpeg" height="587" width="720">
+        <media:description type="plain">익산 전기차 화재</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>천연 버터는 무조건 좋다? 우리 아기에게 좋은 지방 고르는 법 [육아똑똑똑]</title>
+      <link>https://www.chosun.com/medical/2026/11/25/IKPJJVZZPFFQZJVPUJATQZ47DM/</link>
+      <guid isPermaLink="true">https://www.chosun.com/medical/2026/11/25/IKPJJVZZPFFQZJVPUJATQZ47DM/</guid>
+      <dc:creator>전현석 기자</dc:creator>
+      <description/>
+      <pubDate>Wed, 25 Nov 2026 08:46:37 +0000</pubDate>
+      <content:encoded>“우리 아이는 32주, 1.8㎏ 미숙아로 태어났습니다. 오늘 2차 영유아 검진을 갔더니 교정 연령으로 계산한 몸무게가 평균을 훌쩍 넘어 과체중이라고 하네요. 작게 낳았지만 크게 키웠다는 생각에 뿌듯했는데, 의사 선생님은 체중이 이렇게 빨리 느는 게 꼭 좋은 것만은 아니라고 합니다. 이유식 전에는 하루 수유량을 조절하고, 이유식 후에는 건강한 지방을 먹이려고 특별히 노력해야 한다고 하셨어요. 분유는 하루 960㏄를 넘기지 않으려고 애쓰면 되는데, 건강한 지방은 어떻게 먹이면 좋을까요?”&lt;br&gt;&lt;br&gt;‘지방’이라는 말을 들으면 살이 찔까 걱정이 앞섭니다. 그런데 아이에게 지방은 줄여야 할 영양소이기 전에 꼭 필요한 영양소라고 합니다. 문제는 ‘얼마나’ 그리고 ‘어떤’ 지방이냐 입니다. 조선일보 유튜브 ‘육아똑똑똑’ 이번 시간엔 우리아이들병원 소아청소년과 전문의 조기혜 튼튼센터장과 박은영 아나운서가 ‘아이에게 꼭 필요한 좋은 지방’을 주제로 이야기를 나눴습니다.&lt;br&gt;&lt;br&gt;&lt;b&gt;◇두 돌 전엔 지방이 중요합니다&lt;/b&gt;&lt;br&gt;&lt;br&gt;조 센터장은 두 돌 전 아이에게는 지방을 충분히 먹이는 것이 중요하다고 했습니다. 모유만 따져 봐도 지방이 칼로리의 45~55%를 차지한다고 합니다. &lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/Z6GXU6642NBWPCDPYA7IYK2OB4.png"&gt;&lt;figcaption&gt;&lt;small&gt;/조선일보 유튜브 '육아똑똑똑'&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;두 돌 전 아기는 지방을 통해 뇌 발달, 뼈 성장, 에너지에 필요한 영양소와 칼로리의 상당 부분을 얻습니다. 탄수화물과 단백질만으로는 이 시기에 필요한 영양과 에너지를 충분히 채우기 어렵습니다. 아직 어린 아기의 식단에서 지방을 일부러 덜어낼 필요는 없다는 뜻입니다.&lt;br&gt;&lt;br&gt;&lt;b&gt;◇두 돌 이후엔 양은 줄이되 좋은 지방 비율 높여야&lt;/b&gt;&lt;br&gt;&lt;br&gt;두 돌 이후에는 지방의 양을 조절하면서, 건강한 지방의 비율을 높여야 합니다. 세계보건기구(WHO)가 2023년 7월 개정한 지방·탄수화물 지침에 따르면, 성인은 총 지방 섭취를 전체 에너지 섭취량의 30% 이하로 제한하는 게 좋습니다. 또 만 2세 이상은 지방을 주로 불포화지방산으로 섭취하고, 포화지방산은 전체 에너지의 10% 이하, 트랜스지방산은 1% 이하로 먹어야 한다고 WHO는 권고했습니다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/2C4MWDRPNNG3LIVYSPOKJMYGIE.png"&gt;&lt;figcaption&gt;&lt;small&gt;/조선일보 유튜브 '육아똑똑똑'&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;◇포화지방은 ‘고체’, 불포화지방은 ‘액체’&lt;/b&gt;&lt;br&gt;&lt;br&gt;그렇다면 포화지방과 불포화지방은 어떻게 다를까요. 가장 쉬운 구분법은 상온에서의 모습입니다. 포화지방은 상온에서 고체 상태로 있는 지방입니다. 소고기·돼지고기·닭고기·햄 등 고기의 하얀 기름이 대표적입니다. 우유도 지방의 약 70%가 포화지방입니다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/RNA7EZZ7YJHPRKKMOPSTJROGRE.png"&gt;&lt;figcaption&gt;&lt;small&gt;/조선일보 유튜브 '육아똑똑똑'&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;“우유도 많이 마신다고 무조건 좋은 건 아니네요?” 박 아나운서의 질문에 조 센터장은 우유 고르는 기준을 알려 줬습니다. 두 돌까지는 일반 우유를 먹이고, 두 돌 이후에는 저지방·무지방 우유로 바꾸면 됩니다. 두 돌 이후에는 포화지방을 줄이고 건강한 지방으로 바꿔 주는 것이 핵심입니다.&lt;br&gt;&lt;br&gt;불포화지방은 상온에서 액체 상태로 있는 지방입니다. 콩기름 같은 식물성 기름이 대표적입니다. 불포화지방이 풍부한 식품은 콩기름, 들기름, 참기름, 견과류, 올리브, 아보카도, 등푸른생선, 콩, 두유, 두부 등입니다. &lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/RNWBDXCYSJDPZKGR3MWSWAEQHA.png"&gt;&lt;figcaption&gt;&lt;small&gt;/조선일보 유튜브 '육아똑똑똑'&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;◇어릴 때 입맛, 성인 혈관 건강으로 이어져&lt;/b&gt;&lt;br&gt;&lt;br&gt;포화지방을 줄여야 하는 이유는 혈관 때문입니다. 포화지방은 나쁜 콜레스테롤로 불리는 LDL 수치를 높입니다. LDL 콜레스테롤이 혈관에 쌓이면 동맥경화, 협심증, 심근경색 등 심혈관 질환 위험이 커집니다.&lt;br&gt;&lt;br&gt;아직 어린아이에게 먼 이야기 같지만, 조 센터장은 어릴 때의 식습관이 어른이 된 뒤 혈관 건강에도 영향을 준다고 했습니다. 어릴 때 좋아하던 삼겹살을 어른이 됐다고 갑자기 싫어하게 되지는 않으니까요. 건강한 음식을 고르는 습관은 어릴 때부터 가족이 함께 만들어 주세요.&lt;br&gt;&lt;br&gt;&lt;b&gt;◇트랜스지방은 ‘먹는 플라스틱’&lt;/b&gt;&lt;br&gt;&lt;br&gt;지방 가운데 가장 멀리해야 할 것은 트랜스지방입니다. 트랜스지방은 액체 상태인 식물성 기름을 단단하게 가공하는 과정에서 생길 수 있는 지방입니다. 대표적인 예가 마가린으로, 식물성 기름을 고체로 만드는 과정에서 트랜스지방이 생길 수 있습니다. 그래서 ‘먹는 플라스틱’이라는 별명도 붙었습니다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/24PWN2J35FBYZNNSOXCMJQQXMA.png"&gt;&lt;figcaption&gt;&lt;small&gt;/조선일보 유튜브 '육아똑똑똑'&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;트랜스지방은 혈중 콜레스테롤에 나쁜 영향을 줘 혈관 건강을 해칠 수 있습니다. 조 센터장은 포화지방과 트랜스지방의 차이를 이렇게 정리했습니다. 포화지방은 나쁜 콜레스테롤을 높이지만, 트랜스지방은 나쁜 콜레스테롤은 높이고 좋은 콜레스테롤은 낮춥니다.&lt;br&gt;&lt;br&gt;트랜스지방은 아이들이 좋아하는 음식에 많이 들어 있습니다. 빵, 과자, 도넛, 케이크, 튀김류, 냉동만두·냉동피자 등 가공식품들이죠. &lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/5NTQ5LCRS5EZTKOOUA5HQCTCFE.png"&gt;&lt;figcaption&gt;&lt;small&gt;/조선일보 유튜브 '육아똑똑똑'&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;◇‘트랜스지방 0g’도 다시 확인하세요&lt;/b&gt;&lt;br&gt;&lt;br&gt;아이 간식을 고를 때는 영양 정보에서 트랜스지방 함량을 꼭 확인해 주세요. ‘0g’이라는 표시도 믿어서는 안 됩니다. 트랜스지방이 0.2g 미만이면 ‘0g’으로 표시할 수 있기 때문입니다. &lt;br&gt;&lt;br&gt;함량과 함께 원재료명도 살펴봐야 합니다. 원재료에 ‘경화유’나 ‘부분경화유’가 적혀 있다면 트랜스지방이 들어 있을 수 있다는 신호입니다. 아이들이 자주 찾는 가공식품일수록 영양 성분표와 원재료명을 함께 확인하는 습관이 필요합니다. &lt;br&gt;&lt;br&gt;&lt;b&gt;◇버터 vs 마가린, 뭐가 좋을까&lt;/b&gt;&lt;br&gt;&lt;br&gt;버터는 우유 크림에서 유지방을 분리해 만듭니다. 비교적 가공을 적게 거친 식품입니다. 반면 마가린은 주로 식물성 기름을 가공해 만듭니다. &lt;br&gt;&lt;br&gt;마가린이라고 모두 같은 것은 아닙니다. 제조 기술이 바뀌면서 트랜스지방이 적거나 없는 마가린도 나왔습니다. 마가린을 고를 때도 영양 성분표의 트랜스지방 함량을 꼭 확인해 주세요.&lt;br&gt;&lt;br&gt;버터는 대체로 마가린보다 몸에 좋지만 포화지방 함량이 높은 식품입니다. 요리에 풍미를 더하는 정도로 조금 쓰는 것은 괜찮지만, 혈관 건강을 위해 양은 적게 지켜 주세요.&lt;br&gt;&lt;br&gt;&lt;b&gt;◇등푸른생선, 그중에서도 연어&lt;/b&gt;&lt;br&gt;&lt;br&gt;그렇다면 건강한 불포화지방은 어떻게 먹이면 좋을까요. 대표 식품은 등푸른생선입니다. 고등어·삼치·정어리·꽁치·연어·참치와 같은 등푸른생선에는 오메가3 지방산이 풍부합니다. 오메가3 지방산인 DHA와 EPA는 아이의 뇌와 망막, 혈관 건강에 도움을 줍니다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/QLS5ISHS2JBL5IQGZQDXI2CDVY.png"&gt;&lt;figcaption&gt;&lt;small&gt;/조선일보 유튜브 '육아똑똑똑'&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;조 센터장은 “특히 연어는 수은 함량도 낮다”고 했습니다. 영양이 풍부하면서 수은이 적어 일주일에 2~3회 먹여도 됩니다.&lt;br&gt;&lt;br&gt;다만 같은 등푸른생선이라도 종류에 따라 수은 함량이 다릅니다. 조 센터장은 삼치와 참다랑어·눈다랑어를 아이들이 피해야 할 생선으로 꼽았습니다. 참치 통조림이라면 수은이 적은 가다랑어로 만든 ‘라이트 참치’를 고르고, 연어처럼 수은이 적은 생선을 중심으로 여러 종류를 골고루 먹여 주세요.&lt;br&gt;&lt;br&gt;&lt;b&gt;◇올리브유는 ‘날것으로’, 카놀라유는 ‘불 요리에’&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/4DMJG5M3WVCAXKFYFLFNPNHDM4.png"&gt;&lt;figcaption&gt;&lt;small&gt;/조선일보 유튜브 '육아똑똑똑'&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;올리브유도 종류에 따라 조리법이 다릅니다. 조 센터장은 엑스트라버진 올리브유를 가열하면 영양적 가치가 떨어질 수 있다고 했습니다. 엑스트라버진 올리브유에는 올레산·폴리페놀·비타민E 등 항산화 성분이 풍부합니다. 이 성분을 살리려면 가열하지 말고 샐러드나 카프레제 등에 그대로 곁들이는 것이 좋습니다. 햇올리브유를 작은 병으로 사서 신선할 때 먹는 것도 방법입니다. 물론 칼로리가 높아 많이 먹으면 살이 찝니다. &lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/GB37AJFBJJHD7A2ZK6MCSMLX6Y.png"&gt;&lt;figcaption&gt;&lt;small&gt;/조선일보 유튜브 '육아똑똑똑'&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;카놀라유, 포도씨유, 해바라기씨유, 콩기름까지. 식물성 기름도 종류가 다양하죠. 조 센터장은 이같은 불포화지방산 중에서도 카놀라유를 추천했습니다. 오메가3가 풍부하기 때문입니다. 카놀라유는 개봉 후엔 냉장 보관하고 튀긴 기름은 한 번만 쓰는 게 좋습니다. 더 자세한 내용은 조선일보 유튜브 ‘육아똑똑똑’에서 확인할 수 있습니다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/RD7TSGVXZBHETPGRALDPSJPSN4.png"&gt;&lt;figcaption&gt;&lt;small&gt;/조선일보 유튜브 '육아똑똑똑'&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;&lt;i&gt;※이 글은 일반적인 정보 제공을 위한 글입니다. 이른둥이(미숙아)는 교정 연령에 따라 성장과 영양 관리 기준이 다를 수 있습니다. 아이의 체중 증가나 수유량, 이유식 식단이 걱정된다면 소아청소년과 전문의와 상담하시기 바랍니다.&lt;/i&gt;&lt;br&gt;&lt;br&gt;</content:encoded>
+      <media:content url="https://www.chosun.com/resizer/v2/4DMJG5M3WVCAXKFYFLFNPNHDM4.png?auth=2f6321ed2d3c704b4ddf53ab2e475ce14c0e6d21cfadb6d01acb78f451c86651&amp;smart=true&amp;width=1920&amp;height=1080" type="image/png" height="1080" width="1920">
+        <media:description type="plain">/조선일보 유튜브 '육아똑똑똑'</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>FIFA·AFC 실사단 “내년 2분기 내 축구협회장 선거”…축구협회 독립·자율성 거듭 강조</title>
+      <link>https://www.chosun.com/national/national_general/2026/12/05/STNILHIAWBECJJ22LUDIZ5EPP4/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/12/05/STNILHIAWBECJJ22LUDIZ5EPP4/</guid>
+      <dc:creator>이태동 기자</dc:creator>
+      <description/>
+      <pubDate>Sat, 05 Dec 2026 04:38:14 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/JG7EZKL7XNM5NEZQDIVES7OBZQ.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;&lt;YONHAP PHOTO-2785&gt; 취재진 질문 답하는 AFC 회원국 협회 사무부총장&#13;
+    (서울=연합뉴스) 이지은 기자 = 5일 서울 종로구 축구회관에서 열린 국제축구연맹(FIFA)·아시아축구연맹(AFC) 실사단의 종합 브리핑에서 바히드 카르다니 AFC 회원국 협회 사무부총장이 취재진 질문에 답하고 있다. 2026.12.5&#13;
+    jieunlee@yna.co.kr/2026-12-05 12:29:14/
+&lt;저작권자 ⓒ 1980-2026 ㈜연합뉴스. 무단 전재 재배포 금지, AI 학습 및 활용 금지&gt;&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;방한한 FIFA(국제축구연맹)·AFC(아시아축구연맹) 실사단이 5일 대한축구협회가 독립적이고 자율적으로 협회장을 뽑아야 한다고 강조했다. 이들은 내년 2분기 내에 선거를 치를 수 있을 것으로 예상했다. &lt;br&gt;&lt;br&gt;실사단은 대한축구협회장 선거 제도 문제를 점검하고 정부 개입 여부를 확인하기 위해 지난 3일 입국했다. &lt;br&gt;&lt;br&gt;실사단 대표인 바히드 카르다니 AFC 회원국 협회 사무부총장은 이날 서울 종로구 축구회관에서 기자회견을 열고 “내년 1분기까지 정관을 개정하고 축구협회가 회장 선거를 진행할 수 있기를 바란다”며 “선거가 2분기를 넘길 것으로 예상하지는 않는다”고 말했다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/4CNDXNJTO5KDJCU2BCX2YVAUBA.JPG"&gt;&lt;figcaption&gt;&lt;small&gt;(서울=뉴스1) = 박지성 K-축구혁신위원회 공동위원장이 5일 서울 종로구 축구회관에서 열린 국제축구연맹(FIFA)· 아시아축구연맹(AFC) 실사단 회의에서 발언하고 있다. 왼쪽은 이영표 위원. (대한축구협회 제공. 재판매 및 DB 금지) 2026.12.5/뉴스 2026.12.5/뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;전날 유승민 대한체육회장과 만나 축구협회 선거 제도 개선을 위한 공동 태스크포스(TF)를 꾸리기로 했던 실사단은 이날 오전 박지성 K-축구혁신위원회 공동위원장, 이영표 위원 등과 1시간 동안 면담을 진행했다. &lt;br&gt;&lt;br&gt;면담 후 카르다니 사무부총장은 “축구협회가 스스로 결정하기를 원한다. 독립적이고 자율적으로 의사 결정을 해야 한다”면서 축구협회가 주체적으로 회장 선거를 치러야 한다고 거듭 강조했다. &lt;br&gt;&lt;br&gt;카르다니 사무부총장은 “어제 만난 김대현 문화체육관광부 제2차관도 축구협회의 독립성을 강조하며 제3자 개입은 절대 없을 것이라고 약속했다”고 전했다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/JBJPIBLSSVKQPAT3C5KFZIR4FU.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;&lt;YONHAP PHOTO-2788&gt; FIFA/AFC 실사단 종합 브리핑&#13;
+    (서울=연합뉴스) 이지은 기자 = 5일 서울 종로구 축구회관에서 열린 국제축구연맹(FIFA)·아시아축구연맹(AFC) 실사단의 종합 브리핑에서 바히드 카르다니 AFC 회원국 협회 사무부총장이 취재진 질문에 답하고 있다. 2026.12.5&#13;
+    jieunlee@yna.co.kr/2026-12-05 12:29:30/
+&lt;저작권자 ⓒ 1980-2026 ㈜연합뉴스. 무단 전재 재배포 금지, AI 학습 및 활용 금지&gt;&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;다만 실사단은 “이해관계자들이 더 폭 넓게 대표성을 지니기를 바란다”고 밝혀, K-혁신위가 제안한 선거인단 확대 자체엔 동의한다고 밝혔다. &lt;br&gt;&lt;br&gt;앞서 K-혁신위는 협회장 선거인단을 기존 200명에서 2만명 수준으로 늘리고 모바일 전자 투표를 도입하기로 한 바 있다. &lt;br&gt;&lt;br&gt;그러나 FIFA·AFC가 비밀 투표 원칙 훼손과 협회 독립성 침해 우려를 이유로 제동을 걸면서 오는 18일로 예정됐던 회장 선거가 연기됐다.&lt;br&gt;&lt;br&gt;실사단은 선거인단 구성과 투표 방식 등 세부 사항을 공동 TF에서 논의하기로 했다.&lt;br&gt;&lt;br&gt;실사단은 이날 오후 축구협회 대의원 대표단과 면담한 뒤 6일 오전 출국할 예정이다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
       <title>‘원광보건대 학력 누락’ 한준호, 중수청에 고발당해…공무집행방해 혐의</title>
       <link>https://www.chosun.com/national/court_law/2026/12/05/FPWHWAZRR5AJPCPUKQ2V3N2SBY/</link>
       <guid isPermaLink="true">https://www.chosun.com/national/court_law/2026/12/05/FPWHWAZRR5AJPCPUKQ2V3N2SBY/</guid>
@@ -897,60 +993,6 @@
       <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MPG2L6CH2NC5JN2UVXROZC5XQM.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;한국세포주연구재단은 2026년 신선호한국세포주학술상에 남정석 광주과학기술원(GIST) 생명과학과 교수를 선정했다고 밝혔다. 남 교수는 대장암 세포가 자신의 내부를 보호하면서 주변을 산성으로 바꿔 암의 성장과 전이를 돕는 원리를 밝힌 공로를 인정받았다. &lt;br&gt;&lt;br&gt;올해 신선호젊은연구자상은 난소암 항암 치료의 단서를 암세포가 아닌 주변 섬유아세포에서 찾은 연구 결과를 발표한 임시온 서울대 의대 박사과정생에게 돌아갔다.&lt;br&gt;&lt;br&gt;한국세포주연구재단은 국내에서 수립된 세포주, 오가노이드 및 줄기세포주를 활용해 탁월한 연구 성과를 거둬 생명과학 발전에 기여한 과학자를 선정해 상을 주고 있다. 시상식은 4일 서울 서초구 JW메리어트 호텔 서울에서 열린다.&lt;br&gt;&lt;br&gt;</content:encoded>
     </item>
     <item>
-      <title>[부음] 김강민 별세 외</title>
-      <link>https://www.chosun.com/national/obituary-personnel/2026/12/04/JMTBVMGGTBAHRASOSFPKELJCSI/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/obituary-personnel/2026/12/04/JMTBVMGGTBAHRASOSFPKELJCSI/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Thu, 03 Dec 2026 15:39:00 +0000</pubDate>
-      <content:encoded>▲&lt;b&gt;김강민 &lt;/b&gt;별세,&lt;b&gt; 김경률&lt;/b&gt;·&lt;b&gt;김경미&lt;/b&gt; 부친상, &lt;b&gt;엄을용&lt;/b&gt; NH농협은행 기업금융부문 부행장&lt;b&gt; &lt;/b&gt;장인상=2일14시43분 경남 창원한마음병원, 발인 4일7시, (055)225-1200&lt;br&gt;&lt;br&gt;▲&lt;b&gt;민영란 &lt;/b&gt;별세,&lt;b&gt; 강성구&lt;/b&gt; 前 MBC 사장 아내상, &lt;b&gt;강나리&lt;/b&gt;·&lt;b&gt;강나라&lt;/b&gt;·&lt;b&gt;강기화&lt;/b&gt; 모친상, &lt;b&gt;이우진&lt;/b&gt;·&lt;b&gt;최성열 &lt;/b&gt;장모상=2일2시30분 경기 화성함백산장례식장, 발인 5일7시35분, (031)293-4244&lt;br&gt;&lt;br&gt;▲&lt;b&gt;백경아 &lt;/b&gt;별세,&lt;b&gt; 류동근&lt;/b&gt; 국립한국해양대 총장&lt;b&gt; &lt;/b&gt;장모상=2일12시 부산 해운대백병원, 발인 5일8시, (051)893-4444&lt;br&gt;&lt;br&gt;▲&lt;b&gt;성윤득 &lt;/b&gt;별세,&lt;b&gt; 양영득 &lt;/b&gt;아내상, &lt;b&gt;양창욱&lt;/b&gt;·&lt;b&gt;양미희&lt;/b&gt;·&lt;b&gt;양미경&lt;/b&gt;·&lt;b&gt;양경희&lt;/b&gt; 모친상, &lt;b&gt;김흥권&lt;/b&gt; 조선일보 CS장생포센터 대표·&lt;b&gt;김종열&lt;/b&gt; 장모상=3일2시50분 울산 보람세민에스장례식장, 발인 5일6시30분, (052)285-3905&lt;br&gt;&lt;br&gt;▲&lt;b&gt;정순 &lt;/b&gt;별세,&lt;b&gt; 장근자&lt;/b&gt;·&lt;b&gt;장병완&lt;/b&gt; 前 기획예산처 장관·&lt;b&gt;장병우&lt;/b&gt; 前 광주지법원장·&lt;b&gt;장근영 &lt;/b&gt;모친상=2일17시 전남광주 베스트장례문화원, 발인 5일7시30분, (062)454-1000&lt;br&gt;&lt;br&gt;▲&lt;b&gt;최원경 &lt;/b&gt;前&lt;b&gt; &lt;/b&gt;하이키한의원 원장 별세,&lt;b&gt; 최원석&lt;/b&gt; 前 조선일보 기자·&lt;b&gt;최원종&lt;/b&gt; 참조은의원 부장 형님상, &lt;b&gt;최원주 &lt;/b&gt;오빠상, 강석 前 마스터푸드 이사 처남상=2일8시 서울아산병원, 발인 4일6시10분, (02)3010-2000&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>이승규 ‘서재필 의학상’</title>
-      <link>https://www.chosun.com/medical/2026/12/04/FEWJ7OOIX5BLDKI26YTHG4BKCI/</link>
-      <guid isPermaLink="true">https://www.chosun.com/medical/2026/12/04/FEWJ7OOIX5BLDKI26YTHG4BKCI/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Thu, 03 Dec 2026 15:39:00 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/KG3XNZG5JZG4RHUPVFVS3CF3VU.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;세계적인 간이식 명의 이승규 울산대 의대 서울아산병원 석좌교수(외과 교수)가 제22회 서재필 의학상을 받았다. 제2회 서재필프런티어의사상은 서울대병원 완화의료·임상윤리센터 유신혜 교수가 받았다.&lt;br&gt;&lt;br&gt;재단법인 서재필기념회(이사장 이왕준)는 “이 교수가 국내 간이식 의학의 새로운 지평을 열었고 한국 의료를 세계적 수준으로 발전시킨 점을 높게 평가했다”고 밝혔다.&lt;br&gt;&lt;br&gt;서재필 의학상은 한민족 최초의 미국 의사이자 독립운동가인 송재 서재필 선생의 업적과 사상을 기리기 위해 제정한 의학상이다. 서재필 프런티어상은 젊은 의료인에게 수여되는 상이다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>[우리 아기가 태어났어요] 조은별·김지성 아들 도훈 외</title>
-      <link>https://www.chosun.com/national/welfare-medical/2026/12/04/3HLK3XUHMVAJ7LV6ZRRI64ZVNI/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/welfare-medical/2026/12/04/3HLK3XUHMVAJ7LV6ZRRI64ZVNI/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Thu, 03 Dec 2026 15:40:00 +0000</pubDate>
-      <content:encoded>좌측 배포 관리를 클릭해서 사용하실 섹션을 지정하세요&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/TEYX2S4CT5BY3KVNO3MZXIRISU.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>[알립니다] 우리 아이 출생  소식 액자에 담아 간직하세요</title>
-      <link>https://www.chosun.com/special/announcement/2026/12/04/XF7GRIAKPRGU7P3C5W2X5KIR7Y/</link>
-      <guid isPermaLink="true">https://www.chosun.com/special/announcement/2026/12/04/XF7GRIAKPRGU7P3C5W2X5KIR7Y/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Thu, 03 Dec 2026 15:40:00 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/AW3KISLIGZBN7OTWRLHGV6CLVQ.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;출산면_리프린트_26-12-4일자&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;조선일보에 실린 아기 출생 소식, 본인이나 지인의 인터뷰·사진 기사를 영원히 추억으로 간직하세요. 조선일보는 독자가 원하는 신문 지면을 그대로 고급 액자에 담아 드리는 ‘조선일보 리프린트’ 서비스를 합니다. 매주 ‘아이가 행복입니다’ 지면에 소개된 한 가족을 추첨해 리프린트를 선물로 드립니다. 지난달 27일 ‘우리 아기가 태어났어요’ 코너에 실린 김시아&amp;lt;사진&amp;gt;양이 이번 주 주인공입니다. 자세한 내용은 홈페이지(reprint.chosun.com)에서 확인할 수 있습니다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>‘동서평화도로, 평화경제특구…’ 인천·경기·강원, 접경지역 발전 “힘 모은다”</title>
-      <link>https://www.chosun.com/national/regional/2026/12/04/5FXXLTCZURAAHBFUOCB56C377E/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/regional/2026/12/04/5FXXLTCZURAAHBFUOCB56C377E/</guid>
-      <dc:creator>이현준 기자</dc:creator>
-      <description/>
-      <pubDate>Fri, 04 Dec 2026 01:59:37 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/LTHB23WBANJ5LIPUNG3J5J2T2A.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;4일 국회 의원회관에서 열린 '인천-경기-강원 평화지대 상생발전 업무 협약식'에 참석한 우상호 강원도지사, 추미애 경기도지사, 박찬대 인천시장, 정동영 통일부 장관(사진 왼쪽부터)이 기념촬영을 하고 있다. / 연합뉴스&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;인천과 경기, 강원 등 3개 시도가 접경지역 발전과 규제 개선을 위해 힘을 모으기로 했다. &lt;br&gt;&lt;br&gt;인천시와 경기도, 강원도는 4일 국회 의원회관에서 ‘평화지대 상생발전 업무협약’을 체결했다. &lt;br&gt;&lt;br&gt;3개 시도는 우선 ‘동서평화고속도로’ 건설을 위해 함께 노력하기로 했다. &lt;br&gt;&lt;br&gt;동서평화고속도로는 국가도로망 종합계획에 반영된 인천 강화~강원 고성 간 ‘동서 10축’ 고속도로(211㎞)의 출발점을 영종도 인천국제공항까지 연결해 총 249㎞의 도로를 조성하는 내용으로 추진된다. 인천 영종도와 강화, 경기 파주·연천, 강원 철원·화천·양구·인제 등을 거쳐 고성으로 이어진다. 접경지역과 항공 물류망을 연결해 지역 발전의 계기로 삼겠다는 구상이다. &lt;br&gt;&lt;br&gt;3개 시도는 정부가 추진하는 ‘평화경제특구’ 지정에도 공동 대응한다. 평화경제특구는 접경지역의 발전과 남북교류협력 산업 활성화를 위해 조세·부담금 감면, 규제특례 적용, 기반시설 지원이 이뤄지는 지역이다. 통일부는 내년까지 총 4개의 평화경제특구를 지정할 계획이다. &lt;br&gt;&lt;br&gt;3개 시도는 이 밖에 서해 접경 도서지역과 접경지를 연계한 광역 관광벨트 조성, 접경지 피해(소음 등) 국가지원과 정주여건 개선, 군사시설 보호구역 완화 등을 위해 협력한다. &lt;br&gt;&lt;br&gt;3개 시도는 ‘평화지대 상생발전 실무협의체’를 구성해 협약 이행 상황을 논의하고 점검할 예정이다. &lt;br&gt;&lt;br&gt;3개 시도는 이날 ‘평화지대 상상발전 공동건의문’도 채택해 통일부에 전달했다. 건의문에는 북한의 대남 확성기 소음으로 피해를 본 접경지역 주민에 대한 국가지원 확대, 접경지역 접근성 개선, 수도권·지방 규제 합리화를 요청하는 내용이 담겼다. &lt;br&gt;&lt;br&gt;박찬대 인천시장은 “대한민국 안보를 책임져 온 인천, 경기, 강원 접경지역의 특별한 희생에 대한 특별한 보상이 있어야 한다”며 “협약의 결실이 주민 살림살이로 이어질 수 있도록 함께 뛰겠다”고 강조했다. &lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>올해 가을, 역대 5번째로 더웠다</title>
-      <link>https://www.chosun.com/national/transport-environment/2026/12/04/24YSCGE2QVFQBBHBFZZNVLFZYI/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/transport-environment/2026/12/04/24YSCGE2QVFQBBHBFZZNVLFZYI/</guid>
-      <dc:creator>윤상진 기자</dc:creator>
-      <description/>
-      <pubDate>Thu, 03 Dec 2026 15:45:00 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/ZEIFBVWGOBANNH2NNLB4CZQNLE.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;비가 그치며 비교적 따뜻한 날씨가 이어진 3일, 경남 창원시 진해구 내수면생태공원 내 춘추벚나무에 꽃이 핀 모습을 시민이 스마트폰으로 촬영하고 있다. /김동환 기자&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;역대 가장 더웠던 가을로 다섯 손가락에 꼽히는 해 중 세 번이 최근 3년인 것으로 나타났다. 2024년이 가장 더웠고 지난해가 둘째, 올해가 다섯째였다. 12월 들어서도 제주에서는 낮 기온이 25도까지 치솟는 등 12월 최고기온 기록을 갈아치우고 있다. &lt;br&gt;&lt;br&gt;기상청이 3일 발표한 ‘2026년 가을철 기후 특성’에 따르면, 올가을(9~11월) 전국 평균기온은 15.1도였다. 2024년(16.8도)과 지난해(16.1도)보다는 낮았지만 평년(14.1도)을 1도 웃돌았다. 가을 기온이 평년보다 높은 건 올해로 6년째다. 전국 기상 관측망이 확충된 1973년부터 지난해까지 가을 평균기온은 10년마다 0.32도씩 오르는 추세를 보였다.&lt;br&gt;&lt;br&gt;겨울이 시작된 12월에도 기록적인 고온이 이어지고 있다. 1일 수도권의 낮 최고기온은 12.1~16.1도로 평년(6.3~8.6도)을 크게 웃돌았고, 제주 성산은 1일 최고 24.4도, 2일 최고 25.4도를 기록하며 이틀 연속 12월 최고기온 기록을 바꿨다. 1일 경북 경주의 최고기온은 21.6도로 종전 12월 기록(20.9도)을 넘어섰고, 2일 충남 보령에선 최고기온이 20.8도까지 올라 35년 만에 12월 최고기온(18.5도)을 갈아치웠다. &lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
       <title>‘심정지 생존율’ 서울 14.1%, 전남 4.8%… 지역 따라 3배 차이</title>
       <link>https://www.chosun.com/national/welfare-medical/2026/12/04/VJN3DMJGTJFP5EUOAOWWQZE66U/</link>
       <guid isPermaLink="true">https://www.chosun.com/national/welfare-medical/2026/12/04/VJN3DMJGTJFP5EUOAOWWQZE66U/</guid>
@@ -958,24 +1000,6 @@
       <description/>
       <pubDate>Thu, 03 Dec 2026 23:30:23 +0000</pubDate>
       <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/ECCWZVJIFJJNNOX7QRPHA752SY.JPG"&gt;&lt;figcaption&gt;&lt;small&gt;지난달 9일 경기 수원시 팔달구 경기아트센터에서 열린 '제64주년 소방의 날' 119안전체험한마당에서 어린이들이 심폐소생술 체험을 하고 있다. /뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;지난해 급성심장정지 환자의 생존율이 서울은 14.1%, 전남은 4.8%로 지역에 따라 3배 가까이 차이가 나는 것으로 나타났다. 전국의 심정지 환자 10명 중 9명 이상이 목숨을 잃었지만, 병원 도착 전 일반인에게 심폐소생술(CPR)을 받은 환자의 생존율은 그렇지 않은 환자의 2.5배에 달했다.&lt;br&gt;&lt;br&gt;질병관리청과 소방청은 3일 이 같은 내용의 ‘2025년 급성심장정지조사 통계’를 발표했다. 지난해 119구급대가 의료기관으로 이송한 급성심장정지 환자는 총 3만1764명으로 전년(3만3034명)보다 3.8% 줄었다. 2022년(3만5018명) 이후 3년 연속 감소했다. 남성 환자(약 65%)가 여성(35%)보다 많았고, 전체 환자의 절반 이상(52.9%)은 70세 이상이었다.&lt;br&gt;&lt;br&gt;지난해 급성심장정지 환자의 생존율은 9.5%, 일상생활이 가능할 정도로 뇌 기능을 회복한 상태로 퇴원한 환자의 비율(뇌 기능 회복률)은 6.4%였다. 전년보다 각각 0.3%포인트, 0.1%포인트 올라 2006년 관련 통계 집계 이래 최고치를 기록했지만, 여전히 10명 중 9명 이상은 생존하지 못했다는 뜻이다.&lt;br&gt;&lt;br&gt;특히 지역별 생존율 격차가 컸다. 서울이 14.1%로 가장 높았고, 전남은 4.8%로 가장 낮았다. 뇌 기능 회복률도 서울은 9.6%, 전남은 3.0%였다. 이는 지역별 일반인 심폐소생술 시행률, 고령화 정도와 독거노인 비율, 119구급대 접근성, 응급의료 인프라 격차 등이 복합적으로 작용한 결과로 해석된다. 독거노인의 경우 심정지가 발생해도 이를 발견하거나 심폐소생술을 해줄 사람이 없을 가능성이 크다. 지난해 병원 도착 전 일반인 심폐소생술 시행률은 세종(54.8%), 서울(53%) 등에서 높았고, 전남(14.9%), 광주(21%) 등에서 낮았다.&lt;br&gt;&lt;br&gt;전국의 일반인 심폐소생술 시행률은 2015년 14.1%에서 지난해 33.8%로 10년 새 두 배 이상으로 높아졌다. 병원 도착 전 일반인에게 심폐소생술을 받은 환자의 경우엔 생존율이 15%로, 받지 못한 환자(6.1%)의 2.5배였다. 뇌 기능 회복률도 11.2%로 받지 못한 환자(3.5%)의 3배 이상이었다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>김성태·이화영 ‘대북송금 뇌물 혐의’로도 1심 재판 받는다</title>
-      <link>https://www.chosun.com/national/court_law/2026/12/04/T7BRRC7DYFAWNK7KIU6OL277KQ/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/court_law/2026/12/04/T7BRRC7DYFAWNK7KIU6OL277KQ/</guid>
-      <dc:creator>김은경 기자</dc:creator>
-      <description/>
-      <pubDate>Thu, 03 Dec 2026 15:46:00 +0000</pubDate>
-      <content:encoded>대법원은 3일 ‘쌍방울 대북 송금’ 사건과 관련해 과거 검찰(현 공소청)이 김성태 전 쌍방울 회장을 외국환거래법 위반과 별도로 뇌물 공여 혐의로 추가 기소한 것은 적법하다고 판결했다. 이 사건과 관련해 1심 재판부는 ‘이중 기소’라며 공소 기각 판결을 했었다. 그러나 2심에 이어 대법원은 이중 기소가 아닌 적법한 기소라고 판단한 것이다. 이에 따라 김 전 회장이 북한에 보낸 800만달러가 뇌물인지 여부를 가리는 1심 재판이 다시 열리게 됐다. 김 전 회장에게 경기도 대북 사업 비용 등을 대납시킨 혐의를 받는 이화영 전 경기도 평화부지사와 사건 당시 경기지사였던 이재명 대통령의 뇌물 수수 사건 재판도 유효하다는 뜻도 있다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/7ECVFZJIEFHGXJINMKOWVHGB6E.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;김성태 전 쌍방울 회장&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;이 사건은 2024년 6월 김 전 회장과 함께 제3자 뇌물수수 혐의로 이 대통령과 이화영 전 부지사가 기소된 사건이다. 검찰은 김 전 회장이 2019년 경기도가 북한에 약속한 스마트팜 지원 사업비 500만달러, 당시 경기지사였던 이 대통령의 방북 비용 300만달러를 북한에 대신 보냈기 때문에 뇌물 공여에 해당한다고 보고 기소했다. 이 대통령과 이 전 부지사는 제3자 뇌물수수 혐의로 기소됐다. 김 전 회장이 이 전 부지사에게 대북 사업 우선권 등을 청탁하면서 그 대가로 돈을 보냈다는 게 검찰 시각이다.&lt;br&gt;&lt;br&gt;수원지법에서 진행된 이 사건 1심은 초기부터 파행을 거듭했다. 이 대통령 측이 재판부 재배당을 요구하고 재판부 기피 신청을 했다. 또 이 대통령 측이 사건 기록 검토를 미루면서 심리가 제대로 진행되지 못했다. 1심 재판부는 앞서 2023년 3월 대북 송금과 관련해 외국환거래법 위반 등 혐의로 기소된 이 전 부지사 사건 1심도 맡아 징역 9년 6개월을 선고했다. 이를 두고 이 대통령 측이 “(이 대통령에 대한) 유죄 예단을 곳곳에서 드러냈다”고 반발한 것이다. 재판은 1년 가까이 공전했다. 이후 작년 6월 이 대통령이 취임하면서 이 대통령 재판은 중지됐고 이화영·김성태 두 사람 재판만 심리가 진행됐다. 이마저도 이 전 부지사가 건강이 안 좋다며 불출석하거나 조작 기소 의혹을 제기해 재판이 늘어졌다.&lt;br&gt;&lt;br&gt;그러던 중 김 전 회장 측이 “이중 기소”라며 공소 기각을 요청했고, 지난 2월 1심 재판부는 “같은 대북 송금 행위를 혐의만 바꿔 두 번 기소한 것으로 보인다”며 공소 기각 판결을 내렸다. 이때부터 더불어민주당은 “검찰의 조작 기소가 밝혀졌다”며 이 대통령 사건과 관련해 공소취소를 주장했다. 이 전 부지사 측은 면소(免訴) 판결해 달라고 요구했다. &lt;br&gt;&lt;br&gt;형사소송법은 이미 같은 사안으로 재판 중인 사건을 또 기소할 경우 공소기각 판결을, 확정 판결이 있을 때는 면소 판결을 내리게 한다. 두 절차 모두 유무죄를 가리지 않고 재판을 끝내는 것이다. 대북 송금과 관련해 외국환거래법 위반 등 혐의로 먼저 기소된 이 전 부지사는 대법원에서 징역 7년 8개월이 이미 확정됐다. 김 전 회장은 1심에서 징역 3년 6개월(정치자금법 위반 징역 1년에 집행유예 2년 포함)이 선고돼 항소심이 진행 중이다. 이 때문에 공소기각과 면소 판결을 주장한 것이다.&lt;br&gt;&lt;br&gt;하지만 지난 7월 2심을 맡은 수원고법은 “외화를 허가 없이 보낸 것과 청탁 대가로 돈을 보낸 것은 따로 판단해야 한다”며 원심을 파기환송했다. 2심은 “뇌물을 주는 과정에 외국환거래법 위반이 수단으로 뒤따랐다고 보인다”고 했다. 이 판단을 대법원이 이날 확정한 것이다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>[오늘의 날씨] 2026년 12월 4일</title>
-      <link>https://www.chosun.com/national/national_general/2026/12/04/L7RNL5TT7REGJCJFAFZUNPSWNI/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/12/04/L7RNL5TT7REGJCJFAFZUNPSWNI/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Thu, 03 Dec 2026 15:50:00 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/2IXVIINIYBABZCGKDSDP4GANWY.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;</content:encoded>
     </item>
     <item>
       <title>‘반도체 기술 유출 가담’ 혐의 변호사 구속</title>
