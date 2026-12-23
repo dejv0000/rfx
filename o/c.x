@@ -13,6 +13,43 @@
       <link>https://www.chosun.com</link>
     </image>
     <item>
+      <title>강원대·한림대, 28일 학생총회 소집… 대법원장 탄핵 규탄</title>
+      <link>https://www.chosun.com/national/regional/2026/12/23/C4UANBKSLFGMNPMDN3RARO3LB4/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/regional/2026/12/23/C4UANBKSLFGMNPMDN3RARO3LB4/</guid>
+      <dc:creator>춘천=정성원 기자</dc:creator>
+      <description/>
+      <pubDate>Wed, 23 Dec 2026 00:49:29 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/S476PIERRZA4XF2RT4FNLBV6DM.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;강원대 춘천캠퍼스 전경. 강원대는 올해 3월 국립강릉원주대와 통합해 춘천·강릉·삼척·원주 4개 캠퍼스를 갖춘 국내 최초의 ‘1도 1국립대학’으로 새롭게 출범했다./강원대&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;조희대 대법원장 탄핵소추를 규탄하는 대학생들의 입장 표명이 이어지고 있는 가운데 오는 28일 강원도 내 대학가에서도 학생총회가 잇따라 열린다.&lt;br&gt;&lt;br&gt;강원대 비상대책위원회는 “강원대 총학생회칙 제2장 제17조에 의거해 오는 28일 오후 6시 강원대 대운동장에서 학생총회를 소집키로 했다”고 23일 밝혔다.&lt;br&gt;&lt;br&gt;강원대 춘천캠퍼스 재학생 중 1432명 이상이 출석해야 총회가 열리고 국회의 대법원장 탄핵소추안 가결 규탄 결의안과 결의 안건의 결과에 따른 후속 대응을 비상대책위원회에 맡기는 안건을 표결에 부칠 예정이다.&lt;br&gt;&lt;br&gt;지난 19일 강원대 춘천캠퍼스 재학생을 대상으로 학생총회 소집 요구 연서명이 진행됐고, 하루 전인 22일까지 735명이 참여해 요건(500명 이상)을 채웠다.&lt;br&gt;&lt;br&gt;학생총회가 열리면 2024년 12월 10일 ‘12·3 비상계엄 규탄 학생총회’ 이후 2년 만이다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/4AIU5ZKNZFFXVOIBZRS5H2IOVQ.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;대학 AI 공유 플랫폼 KELI를 개발한 한림대는 강원 지역 AI 교육의 거점으로 꼽힌다. 사진은 한림대 전경./한림대&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;한림대 총학생회도 22일 중앙운영위원회 긴급회의를 열고 전체학생총회 소집 요구안을 의결했다.&lt;br&gt;&lt;br&gt;총회는 오는 28일 오후 2시 한림대 대학본부 앞 잔디광장에서 열린다. 안건은 대법원장 탄핵소추안 가결 관련 한림대 학생 사회 규탄 결의 및 후속 대응 논의의 건이다.&lt;br&gt;&lt;br&gt;학생회칙에 따라 총회는 재학생의 10분의 1 이상인 688명 이상이 출석해야 개최가 가능하다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>서울시, 명동·이태원 등 10곳 연말연시 인파 집중 관리</title>
+      <link>https://www.chosun.com/national/national_general/2026/12/23/R6UIUKX2QBHJPDLFNLY6RTFWHY/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/12/23/R6UIUKX2QBHJPDLFNLY6RTFWHY/</guid>
+      <dc:creator>오유진 기자</dc:creator>
+      <description/>
+      <pubDate>Wed, 23 Dec 2026 00:34:08 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/QJZE4S5PKRB6VDWTU6KGICLUOY.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;지난해 크리스마스 이브 서울 중구 명동거리가 시민들로 붐비고 있다. 서울시는 오는 24일부터 내년 1월 3일까지 명동 등 10곳을 중점관리지역으로 정해 인파를 집중 관리한다. /김지호 기자&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;서울시가 성탄절과 연말연시에 인파가 몰릴 것으로 예상되는 10곳을 정해 집중 관리한다. 서울시는 24일부터 내년 1월 3일까지 11일간 인파 안전 특별 대책을 시행한다고 23일 밝혔다.&lt;br&gt;&lt;br&gt;서울시는 성탄절 인파가 몰릴 곳으로 명동(남대문시장 포함)·이태원·성수동 카페 거리·홍대·강남역 5곳을 꼽았다. 새해 카운트다운 행사장인 보신각·동대문디자인플라자(DDP)·롯데월드타워 3곳과, 해맞이 명소인 남산공원·아차산 2곳도 포함됐다.&lt;br&gt;&lt;br&gt;가장 붐빌 것으로 예상되는 성탄절 연휴(24일~26일 오전 3시)와 새해 첫날 전후(31일~1월 1일)엔 지역마다 현장 상황실을 운영한다. 시·구청·경찰·소방이 한곳에 모여 상황을 살핀다. 25개 자치구 96곳에 설치된 인파 감지 CCTV 1092대로 일정 면적 안에 사람이 얼마나 몰렸는지 실시간으로 확인한다. 인근 지하철역이 붐비면 출입구를 통제하거나 열차를 무정차 통과시킨다.&lt;br&gt;&lt;br&gt;경찰·소방 등 1만563명이 현장에 투입된다. 명동·이태원·성수동·홍대에는 안전 요원을 늘린다. 이를 위한 재난 관리 기금은 2억130만원으로 작년(1억2700만원)보다 59% 늘었다.&lt;br&gt;&lt;br&gt;김성보 서울시 행정2부시장은 “시민 여러분께서도 인파가 많은 곳에서는 안내 요원의 안내에 협조해 주시길 당부드린다”고 했다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>“대법원장 탄핵 규탄” 이화여대 2년 만의 학생총회… 밤샘 끝 가결</title>
+      <link>https://www.chosun.com/national/national_general/2026/12/23/CTLNQIDEKRC5PDV26D2PWPIQIA/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/12/23/CTLNQIDEKRC5PDV26D2PWPIQIA/</guid>
+      <dc:creator>강혜진 기자</dc:creator>
+      <description/>
+      <pubDate>Tue, 22 Dec 2026 22:27:23 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/VRKJUXNIQBFCLPH2CVV4IMYF74.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;22일 오후 이화여대 학생들이 조희대 대법원장 탄핵소추안 가결에 대한 학생사회의 입장과 앞으로의 대응 방향을 논의하는 학생총회에 참가하고 있다. /임지훈 기자&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;서울대, 서강대, 경희대, 단국대 학생총회에 이어 이화여대에서도 ‘대법원장 탄핵소추 규탄 결의안’이 가결됐다. &lt;br&gt;&lt;br&gt;앞서 이화여대는 지난 22일 오후 7시 서울 서대문구 이화여대 대강당에서 학생총회를 열었다. 총학생회칙에 따라 재학생의 10분의 1인 1485명이 모여야 학생총회 개회가 가능하다. &lt;br&gt;&lt;br&gt;이화여대는 22일 밤 12시쯤 학생 1490명이 모여 정족수를 채우고 학생총회를 열었다. 총회에서는 총회 제안 취지와 배경 설명을 듣고 토론을 거쳐 이화여대 학생사회 입장을 정하기로 했다.&lt;br&gt;&lt;br&gt;한때 참석 인원이 빠져나가면서 총회가 멈추기도 했지만, 오전 3시 44분쯤 다시 1500명을 넘기면서 총회가 재개됐다.&lt;br&gt;&lt;br&gt;‘조희대 대법원장 탄핵소추안 가결에 대한 이화여대 학생사회의 입장’ 안건에 대한 표결을 진행한 결과 참석 인원 1540명 중 1312명이 규탄을 결의하는 안건에 찬성해 최종 가결됐다. 반대는 111명, 기권은 117명이다.&lt;br&gt;&lt;br&gt;이번 학생총회는 이화여대 중앙운영위원회가 공식 입장 표명을 하지 않자, 재학생이 직접 총회 소집을 요구하는 공동 서명에 나서면서 성사됐다. 이화여대가 학생총회를 연 것은 2024년 12·3 비상계엄 이후 약 2년 만이다. &lt;br&gt;&lt;br&gt;서강대에서는 22일 밤 11시 43분쯤 ‘국회의 대법원장 탄핵소추에 대한 규탄 결의’ 안건이 통과됐다. 경희대는 23일 새벽 1시 28분쯤 1982명이 학생총회 표결에 참여한 가운데 대법원장 탄핵소추 규탄 결의를 채택했다.&lt;br&gt;&lt;br&gt;단국대 죽전·천안캠퍼스도 이날 새벽 경기 용인시 죽전캠퍼스 범정관 분수대에서 열린 공동 학생총회에서 조 대법원장 탄핵소추 규탄 결의안을 가결했다. 표결에 참여한 3120명 가운데 3105명이 안건에 찬성했다.&lt;br&gt;&lt;br&gt;한편 이날도 서울시립대, 한국외대, 성균관대 등 대학 학생총회가 예정돼 있다.&lt;br&gt;&lt;br&gt;전국 20여 대학 총학생회가 모인 ‘민주 헌정질서 수호를 위한 전국 대학 총학생회 공동행동’은 이날 오후 5시 신촌에서 집회를 열고 서강대교를 통해 국회까지 행진한다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[굿모닝 멤버십] 피클은 왜 서울이 아닌 샌프란시스코에서 태어났을까 </title>
+      <link>https://www.chosun.com/national/2026/12/23/V4XQNA4OIFEZFNFJRXUXCVGSTM/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/2026/12/23/V4XQNA4OIFEZFNFJRXUXCVGSTM/</guid>
+      <dc:creator>조선일보 멤버십</dc:creator>
+      <description/>
+      <pubDate>Tue, 22 Dec 2026 20:52:25 +0000</pubDate>
+      <content:encoded>12월 23일 수요일 아침입니다. 1941년 오늘은 한국 현대문학의 문체를 바꾼 소설가 김승옥이 일본 오사카에서 태어난 날입니다. 광복 후 전남 순천에서 자란 그는 서울대 불문과 재학 시절인 1962년 ‘생명연습’으로 등단하며 문단에 이름을 알렸습니다. 대표작 ‘무진기행’과 ‘서울, 1964년 겨울’을 통해 1960년대 급격한 도시화 속에서 개인이 겪는 소외와 감수성을 섬세한 문장으로 그려내며 ‘감수성의 혁명’이라는 평가를 받았습니다. 소설가 김승옥의 탄생일을 맞아, 시대의 공기를 자신만의 언어로 담아낸 그의 작품 세계를 다시 떠올려 봅시다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/UVIDTRG3UGJKSVJJQ7JIJM7WPQ.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;소설가 김승옥씨&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;김승옥 소설 ‘무진기행’ 도입부에는 한국문학사에서 손꼽히는 명 문장이 등장합니다.&lt;br&gt;&lt;br&gt;&lt;i&gt;“무진에 명산물이 없는 게 아니다. 나는 그것이 무엇인지 알고 있다. 그것은 안개다. 아침에 잠자리에서 일어나서 밖으로 나오면, 밤사이에 진주해 온 적군들처럼 안개가 무진을 삥 둘러싸고 있는 것이었다. 무진을 둘러싸고 있던 산들도 안개에 의하여 보이지 않는 먼곳으로 유배당해 버리고 없었다. 안개는 마치 이승에 한(恨)이 있어서 매일 밤 찾아오는 여귀(女鬼)가 뿜어 내놓은 입김과 같았다. 해가 떠오르고, 바람이 바다 쪽에서 방향을 바꾸어 불어오기 전에는 사람들의 힘으로써는 그것을 헤쳐 버릴 수가 없었다. 손으로 잡을 수 없으면서도 그것은 뚜렷이 존재했고 사람들을 둘러쌌고 먼 곳에 있는 것으로부터 사람들을 떼어 놓았다. 안개, 무진의 안개, 무진의 아침에 사람들이 만나는 안개, 사람들로 하여금 해를 바람을 간절히 부르게 하는 무진의 안개, 그것이 무진의 명산물이 아닐 수 있을까!”&lt;/i&gt;&lt;br&gt;&lt;br&gt;대법원장 탄핵소추에 반발한 학생총회가 9개 대학에서 열려 2만여 명이 모인 가운데 결론보다 그 과정이 더 눈길을 끕니다. 고려대·연세대 등은 90%대 찬성으로 규탄안을 채택하기까지 평균 6시간 동안 찬반 양쪽에 고루 발언 기회를 줬습니다. 범여 5당이 법사위 조사나 찬반 토론 없이 본회의 개의 47분 만에 탄핵소추안을 가결한 것과 대비됩니다. 고려대에선 계엄 때 침묵한 대법원장을 탄핵해야 한다는 발언에도 박수가 나왔습니다. 연세대에선 찬성 발언에 야유가 나오자 한 학생이 “같은 과 후배 의견에는 동의하지 않지만 야유는 하지 말아달라”며 “민주주의는 원래 어려운 것이고, 오래 걸리는 것”이라고 했습니다.&lt;br&gt;&lt;br&gt;2022년 전투기 추락 사고 당시 민가 추락을 막으려 끝까지 조종간을 놓지 않고 순직한 고(故) 심정민 공군 소령이 고액 기부자 모임 ‘아너 소사이어티’ 회원이 됐습니다. 고3 담임이었던 송선용 대구 능인고 교감이 사비와 지인의 도움으로 4년간 추모식마다 장학금 100만원씩을 전해 온 데 이어 올해 대구 시민 25명이 두 달 만에 1억원을 모아 심 소령 이름으로 기부했습니다. 모금을 이끈 고교 선배와 대구 첫 여성 아너 소사이어티 회원, 10년간 10억원 이상을 익명 기부한 ‘대구 키다리 아저씨’까지 뜻을 보탰습니다. 고된 훈련을 힘들어할 때 ’10년만 복무하고 민간 항공사로 옮기라’고 달랜 스승에게 “저는 공군으로 살고 싶어요”라고 답했던 제자의 이름은 내년부터 모교 장학 사업으로 이어집니다.&lt;br&gt;&lt;br&gt;1999년 1차 연평해전에서 북한 경비정 뒤쪽에 올라타 3분간 붙잡아 둔 고속정 ‘참수리 338호’가 올해 말 퇴역과 함께 폐기될 위기에 놓였습니다. 서해 2함대 사령부엔 침몰한 참수리 357호와 천안함이 전시돼 있지만 북한 도발을 꺾은 승리의 함정은 단 한 척도 없습니다. 국방부가 북한 눈치를 보는 게 아니라면 레이더에 그날의 총탄 자국이 남은 338호만큼은 지켜야 한다는 겁니다. 338호가 버틴 그 3분 사이 북 경비정 옆구리를 들이받은 단짝 ‘참수리 325호’는 지금 어디에 있을까요?&lt;br&gt;&lt;br&gt;국내에서 예약 전화와 쇼핑을 대신 처리해 주며 인기를 끄는 AI 비서 ‘피클’은 한국인 창업자들이 세웠지만 본사는 미국 샌프란시스코에 있습니다. 같은 시기 중국 베이징에서는 바이트댄스의 ‘더우바오’ 월간 이용자가 4억1900만명을 넘어섰고, 3㎢ 남짓한 동네에 400곳 이상의 AI 기업이 모여들어 대학과 기업, 정부가 연결된 창업 기반을 다지고 있습니다. 우리도 세계적인 대학과 IT 대기업을 갖고 있지만 유독 AI 창업 생태계는 좀처럼 속도를 내지 못하는 상황입니다. 베이징은 도대체 어떤 방식으로 인재와 기술, 돈을 한데 묶어 키우고 있는 걸까요?&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/ZRPHWODYMBHFHDUQQWZE5KTSGY.png"&gt;&lt;figcaption&gt;&lt;small&gt;베이징 하이뎬구 우다오커우(五道口)에 있는 인공지능 창업 거리의 핵심 건물. /게티이미지코리아&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;추운 겨울에는 야외 활동이 줄어드는 반면 군고구마, 붕어빵, 귤처럼 겨울 간식에 자꾸 손이 갑니다. 실제로 밥까지 줄여 가며 과자 대신 몸에 좋다는 고구마나 밤을 챙겨 먹었는데도 혈당과 체중 관리에 어려움을 겪는 중년 환자도 적지 않습니다. 흔히 나이가 들어 대사가 느려졌다고 생각하지만, 하루 에너지 소비량은 20세부터 60세까지 대체로 일정하다는 연구 결과도 있습니다. 건강 간식을 골랐는데도 겨울만 지나면 허리둘레와 혈당 수치가 달라지는 진짜 이유와 올바른 조절법을 짚어봤습니다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/NPXE372S6RBT7IZDMH3KUMWSTM.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;/필자 제공&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;주식시장을 오래 보다 보면 ‘외국인이 사흘 연속 사면 주가가 더 오른다’거나 ‘특정 가격대에선 꼭 반등한다’는 나만의 경험칙이 생기기 마련입니다. 처음엔 단순한 관찰이지만 두세 번 맞아떨어져 수익까지 나면, 그럴듯한 이유를 덧붙여 굳건한 ‘시장의 법칙’으로 믿게 됩니다. 정작 투자에서 가장 위험한 순간은 내 법칙이 계속 틀릴 때가 아니라, 어쩌다 몇 번 맞아떨어졌을 때 찾아옵니다. 단순한 관찰을 실제 투자 전략으로 활용하려면 무엇을 검증해야 할까요? 그리고 확신이 커질수록 반드시 점검해야 할 기준은 무엇인지 짚어봤습니다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/O3TRG25E3VFDNDOYTPISTUOFN4.png"&gt;&lt;figcaption&gt;&lt;small&gt;&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;</content:encoded>
+      <media:content url="https://www.chosun.com/resizer/v2/XUBOUIMKPVH5VP2NF3FDPLVN2E.png?auth=147ab3e4f09f06fd9ec6024520cd71c206dd32387778af3b96a3abd68a688d05&amp;smart=true&amp;width=1600&amp;height=1200" type="image/png" height="1200" width="1600"/>
+    </item>
+    <item>
       <title>[단독] “인문학 본질은 인간만의 다양한 해석… AI 없는 글쓰기 공간 만들 것”</title>
       <link>https://www.chosun.com/national/education/2026/12/23/WYVNPAIR5ZD75IMZSFVIFBL4YM/</link>
       <guid isPermaLink="true">https://www.chosun.com/national/education/2026/12/23/WYVNPAIR5ZD75IMZSFVIFBL4YM/</guid>
@@ -896,24 +933,6 @@
       </media:content>
     </item>
     <item>
-      <title>“사회에 나가서도 우리 이 웃음 잃지 말자”</title>
-      <link>https://www.chosun.com/national/national_general/2026/12/22/BLYXOQ34SZHPXNYDW4TWRA6IRQ/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/12/22/BLYXOQ34SZHPXNYDW4TWRA6IRQ/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Mon, 21 Dec 2026 15:42:00 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/TKIS6N6T7FCVHB4CM3RRKOJANU.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;/뉴시스&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;21일 경기 수원시 망포고등학교에서 열린 제17회 졸업식에서 여고생들이 선물 받은 꽃을 들고 기념사진을 찍고 있다. 망포고 졸업식에선 재학생들이 밴드, 댄스 공연 등을 하며 졸업하는 선배를 응원했다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>오늘 동지… 팥죽에 넣을 새알심 ‘몽글몽글’</title>
-      <link>https://www.chosun.com/national/national_general/2026/12/22/LAPZJDRBSZCMLEACUBSCD75MFE/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/12/22/LAPZJDRBSZCMLEACUBSCD75MFE/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Mon, 21 Dec 2026 15:42:00 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/SK43IOOTBNBKFJ2KVPWUPI3VI4.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;/김동환 기자 &lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;일 년 중 밤이 가장 긴 동지(冬至)를 하루 앞둔 21일, 부산광역시 삼광사에서 신도들이 팥죽에 넣기 위해 동그랗게 빚은 새알심을 건조하고 있다. 예로부터 동짓날에는 붉은 팥으로 액운을 쫓고, 나이만큼 새알심을 먹으며 한 살을 더 먹는다는 의미로 팥죽을 먹었다.&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
       <title>백운규 前 산업장관, 한양대 총장 지원</title>
       <link>https://www.chosun.com/national/education/2026/12/22/ZI3R4B4WSFDEFKEAE2MJDV2WSA/</link>
       <guid isPermaLink="true">https://www.chosun.com/national/education/2026/12/22/ZI3R4B4WSFDEFKEAE2MJDV2WSA/</guid>
@@ -930,24 +949,6 @@
       <description/>
       <pubDate>Mon, 21 Dec 2026 15:42:00 +0000</pubDate>
       <content:encoded>서울 중구청이 위성사진을 근거로 신라호텔이 7년 넘게 써온 주차장을 ‘빈 땅’으로 판단하고 세금 3200여 만원을 더 물렸다가 소송에서 패했다. 서울행정법원 행정5부(재판장 이정원)는 호텔신라가 중구청장을 상대로 낸 재산세 부과 처분 취소 소송 1심에서 원고 승소 판결했다고 21일 밝혔다.&lt;br&gt;&lt;br&gt;호텔신라는 2010년부터 면세점과 호텔 사업을 확장하며 서울 중구 장충동 서울신라호텔 인근 건물 6동을 빌려 사옥으로 썼다. 이후 주차 공간이 부족하자 2014년 호텔 창고로 쓰던 땅 2175㎡(약 658평)에 차량 60대를 댈 수 있는 주차장을 만들었다.&lt;br&gt;&lt;br&gt;애초 중구청은 이 주차장을 사옥에 부속된 토지로 보고 재산세를 부과했는데, 2024년 위성사진 조사 과정에서 “주차장이 아니라 나대지(건물 없는 빈 땅)로 확인됐다”며 2019~2021년 3년 치 재산세와 지방교육세 약 3219만원을 추가로 부과했다. 지방세법상 나대지는 건축물 부속 토지보다 높은 세율이 적용되기 때문이다.&lt;br&gt;&lt;br&gt;이에 호텔신라는 “건물 주차장으로 쓰고 있기 때문에 건축물 부속 토지로 봐야 한다”며 작년 7월 소송을 냈다. 재판 과정에서 중구청은 “주차장과 사옥 부지는 소유주가 다르고, 이면도로를 사이에 두고 떨어져 있어 사옥 부속 토지로 볼 수 없다”고 주장한 것으로 전해졌다.&lt;br&gt;&lt;br&gt;하지만 재판부는 “건축물 부속 토지에 해당하는지는 실질적인 이용 현황을 중심으로 판단해야 한다”며 호텔신라 측 손을 들어줬다. 위성사진 등으로 확인되는 모습이나 서류상 소유권만 따질 게 아니라, 실제 땅이 어떤 용도로 쓰이고 있는지를 종합적으로 고려해야 한다는 것이다.&lt;br&gt;&lt;br&gt;재판부는 “사옥과 주차장 사이 이면도로가 있긴 하지만 폭이 좁고 거리도 가까워 직원과 고객들이 쉽게 오갈 수 있고, 실제 고객과 직원들 주차장으로 쓰여 효용과 편익을 제공해왔다”고 했다. 중구청은 이 판결에 불복해 항소했다.&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>[부음] 김경숙 별세 외</title>
-      <link>https://www.chosun.com/national/obituary-personnel/2026/12/22/WHO56OKMS5A6ZNO47EFRQ5LJSE/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/obituary-personnel/2026/12/22/WHO56OKMS5A6ZNO47EFRQ5LJSE/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Mon, 21 Dec 2026 15:41:00 +0000</pubDate>
-      <content:encoded>▲&lt;b&gt;김경숙 &lt;/b&gt;별세, &lt;b&gt;조철환&lt;/b&gt;·&lt;b&gt;조영환 &lt;/b&gt;현대경제신문 회장·&lt;b&gt;조봉환 &lt;/b&gt;토요경제신문 대표 모친상, &lt;b&gt;김미향&lt;/b&gt;·&lt;b&gt;김영숙&lt;/b&gt;·&lt;b&gt;김윤화 &lt;/b&gt;시모상=20일20시 원자력병원, 발인 22일9시, (02)970-1546&lt;br&gt;&lt;br&gt;▲&lt;b&gt;김용복 &lt;/b&gt;별세, &lt;b&gt;최성규 &lt;/b&gt;아이디에이 대표·&lt;b&gt;최은상 &lt;/b&gt;요진건설산업 회장·&lt;b&gt;최지원 &lt;/b&gt;와이씨앤티 대표 모친상=20일10시 신촌세브란스병원, 발인 23일9시, (02)2227-7500&lt;br&gt;&lt;br&gt;▲&lt;b&gt;김춘식 &lt;/b&gt;매일일보 부사장 별세, &lt;b&gt;최윤정 &lt;/b&gt;남편상, &lt;b&gt;김아라 &lt;/b&gt;뉴스인사이드 산업부 기자·&lt;b&gt;김소연 &lt;/b&gt;부친상, &lt;b&gt;이병학&lt;/b&gt;·&lt;b&gt;이호준 &lt;/b&gt;장인상=21일6시37분 경기 부천장례식장, 발인 23일8시30분, (032)651-0444&lt;br&gt;&lt;br&gt;▲&lt;b&gt;윤동윤 &lt;/b&gt;前 체신부 장관 별세, &lt;b&gt;이상영 &lt;/b&gt;남편상, &lt;b&gt;윤경원&lt;/b&gt;·&lt;b&gt;윤성원&lt;/b&gt;·&lt;b&gt;윤지환 &lt;/b&gt;부친상, &lt;b&gt;신동준 &lt;/b&gt;장인상, &lt;b&gt;박유정 &lt;/b&gt;시부상=21일3시 서울성모병원, 발인 23일9시, (02)2258-5922&lt;br&gt;&lt;br&gt;▲&lt;b&gt;장중호 &lt;/b&gt;퓨처게이트 대표 별세, &lt;b&gt;손사라 &lt;/b&gt;남편상, &lt;b&gt;장예위 &lt;/b&gt;부친상=19일19시 분당서울대병원, 발인 22일9시, (031)787-1510&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>本紙 최기웅·박성원 기자 ‘이달의 보도사진상’ 수상</title>
-      <link>https://www.chosun.com/national/people/2026/12/22/J33UPGOICNA6FNS7FMU3WDTT6Y/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/people/2026/12/22/J33UPGOICNA6FNS7FMU3WDTT6Y/</guid>
-      <dc:creator>이태경 기자</dc:creator>
-      <description/>
-      <pubDate>Mon, 21 Dec 2026 15:41:00 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/7LN5B2H3Z5G6VE2PYYJWUCWV3E.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;박상일 수류산방 방장이 전시장에서 책을 품에 안고 자유분방한 포즈를 취하고 있다. 2003년 설립된 수류산방은 건축·예술·디자인·인문학 등 다양한 분야를 넘나들며 기존의 틀을 벗어난 독창적인 책을 만들어 온 출판사다. / 최기웅 기자&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;한국사진기자협회는 2026년 4분기 이달의 보도사진상 수상작을 18일 발표했다. 본지 최기웅 기자가 ‘틀 밖으로 한 발짝’과 ‘얼굴을 지키는 얼굴’로 포트레이트 부문 11월 최우수상과 10월 우수상을 각각 수상했다. 박성원 기자가 ‘구룡마을에 나앉은 소방과 이재민’으로 10월 피처 부문 우수상을 수상했다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/FHVKAFNJ4ZCR5GETA76EYZGFCM.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;이정훈 스틸컷 대표가 핸드폰에 촬영된 자신의 흑백 사진을 얼굴에 대고 있다. 이씨는 딥페이크 성범죄에 대응하기 위해 사진 속 미세한 노이즈를 삽입해 인공지능(AI)이 얼굴을 제대로 인식하지 못하도록 하는 방지 기술을 개발했다. 서울대 동문인 이씨는 후배들의 졸업 앨범 사진 5800여 장에 해당 기술을 무상으로 제공하기로 했다. / 최기웅 기자&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/XMDNDZK2FJHKNCNFHPTW2HHLXU.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;28일 오후 서울 강남구 구룡마을이 잿더미가 된 가운데 소방 관계자가 화재 진압 후 잠시 쉬고 있다. 그 뒤로는 집을 잃은 한 노인이 생각에 잠겨 있다.&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;</content:encoded>
     </item>
     <item>
       <title>[오늘의 날씨] 2026년 12월 22일</title>
