@@ -13,6 +13,96 @@
       <link>https://www.chosun.com</link>
     </image>
     <item>
+      <title>새벽 버스에서 쓰러진 승객 구한 버스 기사 “심폐소생술 교육받은 덕”</title>
+      <link>https://www.chosun.com/national/national_general/2026/12/30/DX2YXOZEVRAT5AHFW3ZFEIF7SI/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/12/30/DX2YXOZEVRAT5AHFW3ZFEIF7SI/</guid>
+      <dc:creator>이미지 기자</dc:creator>
+      <description/>
+      <pubDate>Wed, 30 Dec 2026 01:31:09 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/LYH2VH3SXVFUJIAFZNJUBKL2UI.png"&gt;&lt;figcaption&gt;&lt;small&gt;서울 시내 버스 421번을 운행하는 기사 김용철(57)씨가 쓰러진 승객에게 심폐소새술을 하고 있다. /서울버스운송조합&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;서울 시내버스 기사가 추운 겨울 새벽 출근길에 쓰러진 승객을 구했다.&lt;br&gt;&lt;br&gt;30일 서울시버스운송사업조합에 따르면 서울 시내버스 기사 김용철(57)씨가 지난 29일 오전 5시 30분, 버스 계단에서 쓰러진 50대 후반 승객을 심폐 소생술로 구했다.&lt;br&gt;&lt;br&gt;김씨는 서울 서초구 염곡동과 성동구 옥수동을 지나는 삼성여객 소속 421번 버스를 운행하고 있다. 서울 중구 흥인동 중구보건소·충무아트센터 정류장에서 버스에 오르던 남자 승객이 계단 중간에서 쓰러지자 김씨는 곧바로 버스를 세우고, 심폐 소생술을 시작했다. 당일 새벽은 영하 5도까지 기온이 떨어진 상태였다.&lt;br&gt;&lt;br&gt;김씨는 “평소 회사에서 마네킹으로 심폐 소생술 실습 교육을 해왔던 것이 유효했던 것 같다”며 “쓰러진 승객을 바닥에 눕히는 과정과 119 신고 등을 맡아준 승객분들에게도 감사하다”고 말했다. &lt;br&gt;&lt;br&gt;김씨가 소속된 삼성여객은 “해당 기사에게 감사의 마음을 담은 상패를 전달하기로 했다”며 “앞으로도 시민 생명을 지킬 수 있는 심폐 소생술 교육을 꾸준히 해 나가겠다”고 말했다. &lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>부산 동서대, 학생 총회서 대법원장 탄핵 규탄 결의... 찬성률 99.6%</title>
+      <link>https://www.chosun.com/national/regional/2026/12/30/OLKQWFQO5BG7NJLUY3M7Q2BMXI/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/regional/2026/12/30/OLKQWFQO5BG7NJLUY3M7Q2BMXI/</guid>
+      <dc:creator>부산=김미희 기자 </dc:creator>
+      <description/>
+      <pubDate>Wed, 30 Dec 2026 01:13:57 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MEZTIMZUGRRTQM3CHA3GGZBVGY.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;부산 동서대 학생총회 현장 모습. /학생회 유튜브 중계 캡처&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;조희대 대법원장 탄핵소추안을 규탄하는 학생 총회가 전국 대학가에서 잇따라 열리는 가운데 동서대 학생들도 규탄 결의안을 채택했다.&lt;br&gt;&lt;br&gt;30일 동서대 총학생회는 이날 오전 2시 교내 산학협력관 대강당에서 열린 학생 총회에서 제1호 안건인 ‘대법원장 탄핵소추안 가결에 대한 규탄 결의에 관한 건’을 가결했다.&lt;br&gt;&lt;br&gt;무기명 현장 투표로 진행된 표결에서 총회 참가 학생 830명 중 99.6%에 해당하는 827명이 찬성했다. 반대는 없었다. 기권은 3표로 집계됐다.&lt;br&gt;&lt;br&gt;전날 오후 6시 학생 총회를 소집한 지 8시간여 만인 이날 오전 2시 개의 정족수인 767명을 웃도는 815명이 출석하면서 총회가 열렸다.&lt;br&gt;&lt;br&gt;이로써 부산 지역에서 대법원장 탄핵소추안 가결을 규탄하는 결의안을 채택한 대학은 부산대, 동아대, 국립부경대, 경성대, 동서대 등 5곳으로 늘었다.&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>내일 전국에 눈비...밤사이 기온 급락하며 새해 첫날 -15도 한파</title>
+      <link>https://www.chosun.com/national/transport-environment/2026/12/30/2F7MTEM5VVGHVO6YDB5O5C6CAQ/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/transport-environment/2026/12/30/2F7MTEM5VVGHVO6YDB5O5C6CAQ/</guid>
+      <dc:creator>박상현 기자</dc:creator>
+      <description/>
+      <pubDate>Wed, 30 Dec 2026 00:59:24 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/GQ2WMNBQGRQWGNTEGU2WCZBUGI.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;전남광주 곳곳에 20㎝ 이상의 폭설이 내린 지난 27일 광산구 수완동 한 아파트에 시민이 조심스럽게 눈길을 걷고 있다. /뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;올해 마지막 날인 31일 전국 대부분 지역에 눈과 비가 예보됐다. 밤사이 북쪽 찬 공기가 내려오며 기온이 10도 가까이 급락, 새해 첫날에는 영하권 한파가 찾아오겠다.&lt;br&gt;&lt;br&gt;30일 기상청에 따르면, 서해상에서 동쪽으로 이동하는 기압골의 영향으로 이날 늦은 오후 제주를 시작으로 31일 새벽 전남 서해안, 오후부터는 전국 대부분 지역에 눈이나 비가 내리겠다.&lt;br&gt;&lt;br&gt;31일 예상 적설량은 수도권·충청 1~5㎝, 강원도 2~7㎝, 호남·경북 1~3㎝ 등으로 예보됐다. 강원 내륙과 산지에는 오후 3~9시 사이에 시간당 1~3㎝의 강한 눈이 쏟아질 것으로 예상된다. 일부 지역에선 낮동안 눈이 비로 바뀌어 내리겠다.&lt;br&gt;&lt;br&gt;31일 아침 최저기온은 영하 4도~영상 5도, 낮 최고기온은 2~11도로 평년과 비슷하거나 조금 높겠다. 그러나 이날 밤부터 중국 북부 지방의 찬 대륙고기압이 확장하면서 북서쪽에서 찬 공기가 몰려오겠다. 영하 40도 내외의 ‘얼음 공기’가 우리나라 상공 5.5㎞로 유입되며 수은주를 크게 떨어뜨릴 전망이다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/GAYDONJYGQ2DGZDGHFTGEYRXGA.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;수도권 일대에 한파주의보가 발효된 지난 26일 서울 종로구 광화문 광장에서 한 시민이 아이에게 털모자를 씌우고 있다. /뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;새해 첫날인 1월 1일 아침 최저기온은 영하 15~영하 3도, 낮 최고기온은 영하 9~0도로 예보됐다. 전국 내륙의 아침 기온이 영하 10도 안팎, 강원 내륙·산지는 영하 15도 안팎까지 떨어지겠다. 전국 대부분 지역에서 순간풍속 초속 15m 안팎의 강풍까지 불어 체감온도는 더욱 낮겠다.&lt;br&gt;&lt;br&gt;새해 첫날에는 충남·호남·제주를 중심으로 많은 눈도 내리겠다. 제주 산지에는 최대 20㎝ 이상, 호남 일부 지역에는 10㎝ 이상, 충남 서해안에는 3~8㎝의 눈이 예보됐다. 특히 호남과 제주 산지에는 새벽 시간당 3~5㎝의 폭설이 쏟아질 것으로 예상된다.&lt;br&gt;&lt;br&gt;새해 첫날 전국이 대체로 맑아 충청·호남·제주를 제외한 상당수 지역에서 해돋이를 볼 수 있을 전망이다. 기상청은 “전날 내린 눈비가 밤사이 얼어붙어 해맞이객들의 교통안전에 각별한 주의가 필요하다”고 했다.&lt;br&gt;&lt;br&gt;2일에도 아침 최저기온이 영하 12도~영상 2도에 머물며 추위가 이어지겠다. 충청과 호남, 제주 등에는 이날까지 눈비가 내릴 것으로 보인다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>추위 속 7시간 기다린 충북대생들…  새벽에 ‘조희대 탄핵 규탄’ 97.6% 찬성</title>
+      <link>https://www.chosun.com/national/regional/chungcheong/2026/12/30/RFG62ZDZ4ZDPFN4EOKK7LZF2RI/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/regional/chungcheong/2026/12/30/RFG62ZDZ4ZDPFN4EOKK7LZF2RI/</guid>
+      <dc:creator>신정훈 기자</dc:creator>
+      <description/>
+      <pubDate>Wed, 30 Dec 2026 00:35:18 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/F7CVRBK6IJPPXLS4OTXGP6R6JA.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;29일 청주 충북대 개신캠퍼스 대운동장에서 열린 학생총회에 참석한 재학생들이 개의를 기다리고 있다./연합뉴스&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;충북대 학생들이 국회의 조희대 대법원장 탄핵소추를 규탄하는 결의안을 채택했다.&lt;br&gt;&lt;br&gt;충북대 총학생회는 30일 오전 1시 7분쯤 충북 청주시 서원구 개신캠퍼스 대운동장에서 열린 학생총회에서 ‘대법원장 탄핵소추안 가결에 대한 규탄 결의안’을 가결했다. 참석자 2220명 중 2166명(97.6%)이 찬성했다. 반대는 12명, 기권은 42명이었다. 학생총회 소집 9시간 7분 만이다.&lt;br&gt;&lt;br&gt;전날 오후 4시 학생총회를 소집한 총학생회는 6시간 52분 만인 오후 10시 52분쯤 개회 정족수인 1779명을 채웠다. 학생들은 영하의 추위 속에서 핫팩과 은박 담요로 몸을 녹이며 자리를 지켰다.&lt;br&gt;&lt;br&gt;총학생회는 당초 겨울방학 중 학생 참여가 저조할 것을 우려해 총회를 열지 않으려다 지난 22일 단과대 학생회장들과 논의 끝에 개최하기로 했다. 졸업생들도 고향에 돌아간 후배들의 교통비와 간식비를 지원했다.&lt;br&gt;&lt;br&gt;정족수를 채우기 위해 기다리는 동안 자유발언에 나선 사학과 학생은 학생운동을 하다 고문을 당한 아버지의 이야기를 꺼냈다. 그는 민주화 운동 출신 정치인들을 향해 “여러분이 젊은 시절 꿈꾸던 나라가 됐느냐”며 “서로에게 소리를 지르고 수십 번의 탄핵을 반복하는 동안 나라는 올바른 방향으로 나아갔느냐”고 했다.&lt;br&gt;&lt;br&gt;표결에 앞서 열린 찬반 토론에서 규탄 결의안에 찬성한 학생은 “법관이 판결을 내리기 전 자신의 자리를 걱정하게 된다면 법관 앞에 선 국민은 공정한 재판을 기대할 수 없을 것”이라고 했다.&lt;br&gt;&lt;br&gt;반면 규탄 결의안에 반대한 학생은 “탄핵안이 묻는 것은 판결의 옳고 그름이 아니라 대법원장이 자신의 권한과 책무를 어떻게 행사했느냐는 것”이라며 “대법원장은 비상계엄으로 인해 국민의 기본권이 침해되고 국회와 지방의회의 활동이 금지되는 상황 속에서 아무런 행동을 하지 않았다”고 주장했다.&lt;br&gt;&lt;br&gt;충북에서 조 대법원장 탄핵소추 규탄 결의안을 채택한 대학은 지난 27일 한국교통대, 28일 한국교원대에 이어 충북대가 세 번째다. 지난 28일 충주 건국대 글로컬캠퍼스에서도 학생총회가 소집됐지만 정족수 미달로 무산됐다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>경찰, 연세대 편입시험 ‘AI 부정행위’ 남성 구속영장</title>
+      <link>https://www.chosun.com/national/national_general/2026/12/30/MJR73JXS6NHBVEL7P5WKUU6GE4/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/12/30/MJR73JXS6NHBVEL7P5WKUU6GE4/</guid>
+      <dc:creator>강혜진 기자</dc:creator>
+      <description/>
+      <pubDate>Wed, 30 Dec 2026 00:32:26 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MI4DAODGMVTGKYTBMY4TIMDBMQ.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;서울 서대문구 연세대학교 신촌캠퍼스 정문./뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;경찰이 연세대 편입 시험에서 인공지능(AI)을 활용해 부정행위를 한 혐의를 받는 남성에 대해 구속영장을 신청했다.&lt;br&gt;&lt;br&gt;경찰에 따르면, 서울 서대문경찰서는 지난 24일 위계에 의한 업무방해 혐의를 받는 남성 A씨에 대한 구속영장을 신청했다.&lt;br&gt;&lt;br&gt;A씨는 지난 19일 서울 서대문구 연세대에서 치러진 2027학년도 편입학 시험에서 AI를 이용한 부정행위를 저지른 혐의를 받고 있다. &lt;br&gt;&lt;br&gt;당시 A씨는 겉옷에 숨겨둔 휴대전화로 시험지를 촬영해 생성형 AI가 문제를 풀게 하고, 휴대전화를 다리 사이에 둔 채 화면을 보며 답안지를 작성한 것으로 전해졌다.&lt;br&gt;&lt;br&gt;남성은 오는 31일 서울서부지방공소청에서 구속영장 청구 전 면담을 받을 예정이다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>대법원장 탄핵 ‘규탄’ 빼더니... 제주대 총학생회장 결국 탄핵됐다</title>
+      <link>https://www.chosun.com/national/regional/2026/12/30/ODPY7ETIB5HJREOGUR6VZSFIYE/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/regional/2026/12/30/ODPY7ETIB5HJREOGUR6VZSFIYE/</guid>
+      <dc:creator>제주=오재용 기자</dc:creator>
+      <description/>
+      <pubDate>Tue, 29 Dec 2026 23:12:23 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/TOKUUPHR7ZCURGXPIM7VLJ7ZLQ.jpg"&gt;&lt;figcaption&gt;&lt;small&gt; 23일 저녁 제주대 학생총회에서 학생들이 손팻말을 들어 찬성 표시를 하고 있다./뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;조희대 대법원장 탄핵소추 규탄 결의안 채택 과정에서 ‘규탄’ 표현을 빼는 등 일방적으로 학생총회를 진행한 양모 제주대 총학생회장이 탄핵됐다.&lt;br&gt;&lt;br&gt;제주대 전체학생총회는 30일 오전 1시 37분 제주대 체육관에서 ‘총학생회장 탄핵안에 관한 건’을 출석 579명 중 찬성 441명(76.2%), 반대 118명(20.4%), 무효 20명(3.5%)으로 가결했다. 제주대 총학생회 회칙에 따르면, 양 회장 탄핵안은 재학생 20분의 1 이상(430명)이 출석해 출석자 3분의 2 이상이 찬성하면 가결된다. 이 같은 표결 결과에 따라 양 회장은 임기(2026년 12월31일)를 단 이틀 남기고 자리에서 물러나게 됐다.&lt;br&gt;&lt;br&gt;이번 표결은 지난 24일 제주대 재학생 499명의 연서명에 따른 탄핵안 발의와 지난 26일 제주대 전체학생대표자회의의 전체학생총회 부의 의결에 따라 이뤄졌다.&lt;br&gt;&lt;br&gt;양 회장 탄핵에는 지난 23일 첫 전체 학생총회에서 불거진 석연찮은 안건 처리와 회의 진행이 결정적으로 작용했다.&lt;br&gt;&lt;br&gt;당시 양 회장은 조희대 대법원장 탄핵소추에 대한 입장을 논의하는 과정에서 최초 제안문에 ‘규탄’ 등의 명확한 표현을 넣지 않아 학생들의 반발을 샀다. 이후 긴급 안건 상정으로 규탄 결의가 이뤄지기는 했지만, 양 회장이 총회 취지와 무관한 정부의 제2차 공공기관 지방이전 계획(174곳 중 제주 1곳 배정)을 규탄하는 안건을 기습 상정하려 하자 반발이 커졌다. 양 회장은 정족수 미달로 안건 처리가 불발됐지만, 이견이 충분히 해소되지 않은 상태에서 폐회를 선언하고 자리를 떠 논란을 키웠다.&lt;br&gt;&lt;br&gt;학생들이 탄핵에 나선 것은 그가 정치적 목적을 갖고 학생 총의를 왜곡하려 했다고 의심하기 때문이다.&lt;br&gt;&lt;br&gt;양 회장은 제주대 총학생회장 출신 모임인 ‘용암회’ 회원이다. 조 대법원장 탄핵소추를 주도한 더불어민주당 소속 위성곤 제주지사와 전임 지사인 오영훈 전 의원도 용암회 회원이다. 이런 정치적 배경 때문에 양 회장이 ‘규탄’이란 표현이 빠진 안건을 학생 총회에 상정한 것 아니냐는 의구심을 학생들이 제기하는 것이다.&lt;br&gt;&lt;br&gt;양 회장이 대법원장 탄핵소추 사태와 관련 없는 공공기관 지방 이전 관련 안건을 기습 상정한 배경도 학생들은 의심한다. 제주 지역 정치권의 ‘민원’을 제주대 학생 목소리로 포장하려 한 것 아니냐는 것이다. 양 회장은 제주특별자치도가 구성한 ‘제주 제2공항 갈등조정협의회’에서 청년 위원으로도 활동 중이다. 제주대 한 학생은 학생총회 때 양 회장을 향해 “졸업 후에 민주당 제주도당에서 일해야 하는데 대법원장 탄핵소추안을 규탄하면 스카우트 안 되고 일 못 할 것 같아서 회피하는 거냐”라고 했다. &lt;br&gt;&lt;br&gt;실제 탄핵 소추 사유서에는 “일련의 회의 운영 과정에서 총학생회장으로서 회원들의 의사를 수렴하고 민주적으로 업무를 수행해야 할 책임과 의무를 다하지 않았다”는 내용이 명시됐다.&lt;br&gt;&lt;br&gt;양 회장은 표결 전 소명 발언에서 “가벼운 판단으로 회의 진행의 신뢰를 떨어뜨린 데 대해 깊이 사과드린다”면서 “(‘규탄’ 표현을 뺀 이유는) 특정 정당·개인을 편들지 않고 원칙·균형의 언어로 결의문을 만들려 했던 것이고, 누군가의 지시가 있었던 것은 절대 아니다”라고 해명했다.&lt;br&gt;&lt;br&gt;이번 사태를 계기로 양 회장이 이끈 제주대 총학생회 회계 부정 의혹도 제기되고 있다. 이에 일부 제주대 학생들은 “현 제주대 총학생회가 지난 6개월간 집행한 대학 회계 중 88.99%인 2031만원은 세부 집행 내역이 없는 항목”이라고 주장하며 상세 집행 내역과 관련 증빙 자료를 공개하라고 요구했다. 또 4·3 기념비 모금액 결산 누락과 통합체전 상금에 대한 업무상 횡령 의혹, 글로컬대학 사업 예산 지원금 사용 투명성 결여, 대학 회계에서 받은 예산으로 구매한 체전 경품을 학생회비를 낸 사람에게만 편성했다는 의혹이 제기되고 있는 상황이다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>한밭대 학생들, ‘대법원장 탄핵소추 규탄’ 결의안 가결</title>
+      <link>https://www.chosun.com/national/regional/2026/12/30/ZCONDY56NBG5XK3TFWO4WGYQDI/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/regional/2026/12/30/ZCONDY56NBG5XK3TFWO4WGYQDI/</guid>
+      <dc:creator>대전=우정식 기자</dc:creator>
+      <description/>
+      <pubDate>Tue, 29 Dec 2026 23:38:18 +0000</pubDate>
+      <content:encoded>&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/Z3G2CKN6VFG37OVGUQLB6UQR5E.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;한밭대는 29일 학생총회를 열고 '대법원장 탄핵소추 규탄' 결의안 가결했다. 한밭대 방송국(HNUBS) 유튜브 캡처. /연합뉴스&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;대전 국립한밭대 학생들이 학생 총회를 열고 국회의 조희대 대법원장 탄핵소추를 규탄하는 결의안을 가결했다.&lt;br&gt;&lt;br&gt;30일 국립한밭대 총학생회에 따르면, 전날 오후 6시 대전 유성구 교내 혜윰광장에서 소집된 학생 총회에서 안건으로 올라온 ‘대법원장 탄핵소추 규탄 결의안’을 이날 오전 1시 47분쯤 가결했다.&lt;br&gt;&lt;br&gt;표결에 참여한 906명 가운데 896명(98.9%)이 찬성했다. 기권은 10명이었고, 반대는 없었다.&lt;br&gt;&lt;br&gt;후속 대응을 중앙운영위원회에 위임하는 안건도 찬성 881명, 반대 2명, 기권 4명으로 통과됐다.&lt;br&gt;&lt;br&gt;총회는 소집 6시간 30여 분 만인 이날 0시 32분쯤 개회 정족수(794명)를 채워 0시 46분 개회했다. 참석자는 한때 911명까지 늘었다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>33시간 만에 총회 연 강원대 강릉캠퍼스… ‘조희대 탄핵소추 규탄’ 결의</title>
+      <link>https://www.chosun.com/national/regional/2026/12/30/OI4ZMBMA6ZE5NODT2VPIHDUT6M/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/regional/2026/12/30/OI4ZMBMA6ZE5NODT2VPIHDUT6M/</guid>
+      <dc:creator>강릉=정성원 기자</dc:creator>
+      <description/>
+      <pubDate>Wed, 30 Dec 2026 00:00:04 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/FQALU3EEOVJAFNN7MURTOFLZWU.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;지난 28일 강원 강릉시 강원대학교 강릉캠퍼스 내 체육관에 학생들이 학생 총회를 위해 모여 있다./연합뉴스&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;강원대 강릉캠퍼스 학생들이 소집 33시간여 만에 학생 총회를 열고 국회의 조희대 대법원장 탄핵소추를 규탄하는 결의안을 채택했다.&lt;br&gt;&lt;br&gt;지난 28일 오후 1시 교내 체육관에서 학생 총회를 소집한 강원대 강릉캠퍼스 총학생회는 좀처럼 개회 정족수(477명)를 채우지 못하자 온라인 참여를 독려했다.&lt;br&gt;&lt;br&gt;총회는 이튿날인 29일 오후 10시 31분쯤 542명이 참석한 가운데 열렸다.&lt;br&gt;&lt;br&gt;규탄 결의안엔 투표에 참여한 학생 528명 중 492명(93.2%)이 찬성했다. 반대는 12표, 기권은 13표, 무효는 11표였다. 후속 대응을 중앙운영위원회에 위임하는 안건도 찬성 444표로 가결됐다. 반대 13표, 기권 22표, 무효 16표였다. 총회는 30일 오전 2시 15분 끝났다.&lt;br&gt;&lt;br&gt;강릉캠퍼스에선 이번 학생 총회를 소집하기 위해 학생회칙까지 고쳤다. 지난 3월 강원대와 통합하기 전 국립강릉원주대 시절부터 학생 총회 관련 규정이 없었기 때문이다. &lt;br&gt;&lt;br&gt;앞서 강원도에선 강원대 춘천·삼척캠퍼스와 한림대가 각각 학생 총회를 열고 조 대법원장 탄핵소추 규탄 결의안을 채택했다. 찬성률은 강원대 춘천캠퍼스가 96.5%, 한림대 88.9%, 강원대 삼척캠퍼스 84.5%였다.&lt;br&gt;&lt;br&gt;반면 강원대 원주캠퍼스와 연세대 미래캠퍼스는 각각 26시간, 29시간을 기다리고도 정족수를 채우지 못해 학생 총회가 무산됐다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>국민대 학생총회, 새벽 한파 속 2147명 모여 ‘曺 탄핵소추 규탄’ 결의안 가결</title>
+      <link>https://www.chosun.com/national/national_general/2026/12/30/V5XZA66MTFCYTH5MM4I5MXKNFA/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/12/30/V5XZA66MTFCYTH5MM4I5MXKNFA/</guid>
+      <dc:creator>정동하 기자</dc:creator>
+      <description/>
+      <pubDate>Tue, 29 Dec 2026 23:50:42 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MFSTMZBYMM4TMMZWHBSTEYLCGQ.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;29일 서울 성북구 국민대 대운동장에서 열리는 국회의 조희대 대법원장 탄핵소추 규탄 여부에 관한 학생총회를 앞두고 학생들이 집결하고 있다. /뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;국민대 학생총회가 30일 새벽 겨울방학과 한파 속에 성사돼 ‘조희대 대법원장 탄핵소추 통과에 대한 규탄 결의안’을 2147명 중 2115명 찬성(98.5%)으로 가결했다. &lt;br&gt;&lt;br&gt;국민대 총학생회 비상대책위원회는 29일 오후 6시부터 서울 성북구 국민대 대운동장에서 총회 소집을 시작했다. 방학 기간인 데다 추운 날씨가 겹쳐 오후 8시 기준 570명, 오후 9시 기준 776명으로 개회 여부가 불투명했으나, 밤늦게 학생들의 발길이 급격히 늘었다. 결국 소집 5시간 20여 분 만인 오후 11시 20분 개회 정족수(1891명)를 채웠고, 오후 11시 24분쯤 참석 인원 2027명으로 정식 개회했다.&lt;br&gt;&lt;br&gt;국민대 총학 비대위는 당초 한파를 우려해 실내로 장소를 변경하는 방안도 검토했으나, 대규모 인원을 수용하기 어렵다고 판단해 야외 대운동장 개최를 결정했다. 대신 한파 속 안전사고 등 만일의 사태에 대비해 행사장에 응급 의료 부스를 설치·운영했다.&lt;br&gt;&lt;br&gt;찬반 토론을 거쳐 30일 새벽 2시 30분 진행된 최종 표결에서는 2147명 중 2115명(98.5%)이 찬성했고, 반대 2명, 기권 30명으로 ‘대법원장 탄핵소추 통과에 대한 규탄 결의안’ 안건이 가결됐다. 소집을 시작한 지 8시간 30분 만이었다. 총회는 표결 결과 선포와 함께 폐회했다.&lt;br&gt;&lt;br&gt;총회 폐회를 선언한 손준재 국민대 총학생회 비상대책위원장 권한대행은 “양심에 따른 행동은 느리고 사필귀정을 보기엔 인간의 수명이 너무나 짧아, 양심은 항상 바보라고 불리기도 한다”며 “우리의 발걸음은 북악을 흔들고 세월을 지나 반드시 파렴치한 자들에게 닿을 것”이라고 했다. 또 “우리가 정녕 바보입니까. 양심에 따를 줄 알고, 모든 일이 결국 이치에 수렴할 것이라는 사실을 아는 여러분이 진정한 지성인”이라고 말해 학생들의 환호를 받았다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>인하대 학생들, ‘曺 대법원장 탄핵소추 규탄 결의안’ 채택</title>
+      <link>https://www.chosun.com/national/regional/2026/12/30/SAHX2LAG7BEQLOWOPYBGTQUL5I/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/regional/2026/12/30/SAHX2LAG7BEQLOWOPYBGTQUL5I/</guid>
+      <dc:creator>인천=이현준 기자</dc:creator>
+      <description/>
+      <pubDate>Tue, 29 Dec 2026 23:06:13 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/SNJBFZSTOBMTPMI5H2TV32P6RM.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;29일 인천시 미추홀구 인하대학교 용현캠퍼스 대운동장에서 열린 학생총회에 참여한 학생들이 자유발언을 듣고 있다. /뉴시스 &lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;인하대 학생들이 국회의 조희대 대법원장 탄핵소추안 가결 규탄 결의안을 채택했다. &lt;br&gt;&lt;br&gt;인하대 총학생회는 30일 오전 교내 대운동장에서 학생총회를 열고 현장 투표와 서면 의결을 합친 총인원 6618명 중 6335명(95.7%)의 찬성으로 이번 결의안을 가결했다. 반대는 143명, 기권은 122명, 무효는 18명이었다. &lt;br&gt;&lt;br&gt;결의안 채택에 따른 후속 대응을 총학생회에 위임하는 안건은 총인원 5333명 중 5073명(95.1%)의 찬성으로, 인하대 학생 일동 명의의 규탄 시국선언 채택안은 5381명 중 5192명(96.5%)의 찬성으로 각각 통과됐다. &lt;br&gt;&lt;br&gt;인하대 학생총회는 전날 오후 9시 25분쯤 현장 인원 2784명과 서면 의결 참여자 3228명 등 모두 6012명의 참여로 개회했다. 인하대에서 학생총회가 성사된 건 2011년 반값 등록금 문제를 논의하기 위한 총회 이후 15년 만이다. &lt;br&gt;&lt;br&gt;인하대 학생총회는 재학생과 휴학생 등 전체 회원 2만4071명의 10분의 1인 2408명 이상이 출석해야 개회할 수 있고, 안건 의결은 전체 회원 5분의 1인 4815명 이상이 출석해야 가능하다. &lt;br&gt;&lt;br&gt;총학생회는 정족수 확보를 위해 온라인으로 받은 사전 서면 의결을 받아 개회·의결 정족수에 포함했다. &lt;br&gt;&lt;br&gt;자유토론과 안건 찬반토론 등에선 국회의 대법원장 탄핵소추가 권한을 남용해 사법부를 통제하려는 것이라는 취지의 주장이 많았다. 반면 대법원장 개인에 대한 탄핵소추를 사법부에 대한 도전으로 봐선 안 된다는 주장도 있었다. &lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
       <title>“추모는 없고 육개장만 있는 장례식… 빈소 대신 고인 기억하는 1시간 갖자”</title>
       <link>https://www.chosun.com/national/welfare-medical/2026/12/30/K2KSTCISZNDHPHAWBAXQ3N27EE/</link>
       <guid isPermaLink="true">https://www.chosun.com/national/welfare-medical/2026/12/30/K2KSTCISZNDHPHAWBAXQ3N27EE/</guid>
@@ -866,25 +956,6 @@
       <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MQ2TIZRQMFTGMYTCHFSTMMBRGE.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;서울대 정문./뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;2027학년도 서울대 수시모집 합격생 중 269명이 등록을 포기한 것으로 나타났다. 최근 10년 새 가장 많은 규모다. 올해 지역의사제 도입 등으로 지방 상위권 학생들이 서울대에 합격하고도 의대를 선택한 사례가 늘어난 것으로 분석된다.&lt;br&gt;&lt;br&gt;29일 종로학원이 서울대 수시모집 최종 충원 합격 현황을 분석한 결과, 등록 포기 인원은 전년도(188명)보다 81명(43.1%) 증가했다. 서울대 수시 등록 포기 인원은 2022학년도 211명, 2023학년도 194명, 2024학년도 228명, 2025학년도 204명 등이었다.&lt;br&gt;&lt;br&gt;계열별로는 자연계열이 226명(84.0%)으로 가장 많았다. 인문계열은 29명, 인문·자연 통합계열은 13명, 예체능계열은 1명이었다. 등록 포기자가 발생한 모집 단위도 지난해 47곳에서 올해 53곳으로 늘었다.&lt;br&gt;&lt;br&gt;자연계열에서는 첨단융합학부(37명), 약학계열(15명), 산림과학부(11명), 생명과학부·간호대학(각 10명) 등의 등록 포기자가 많았다. 모집 인원 대비 등록 포기 인원 비율은 화학교육과(57.1%), 생물교육과(53.8%), 산림과학부(42.3%), 스마트시스템과학과(40.0%) 순으로 높았다. 반면 의학과에서는 등록 포기자가 한 명도 나오지 않았다.&lt;br&gt;&lt;br&gt;인문계열에서도 경영대학 5명, 경제학부와 정치외교학부 각 2명 등이 등록을 포기했다. 자유전공학부에서는 13명이 등록하지 않았다. 종로학원은 인문계열 등록 포기자 상당수가 문과생을 선발하는 한의대 등에 진학했을 것으로 추정했다.&lt;br&gt;&lt;br&gt;종로학원은 “지역의사제 도입과 지역인재전형 확대 등으로 지방 상위권 학생들의 의대 진학 기회가 늘면서 정시 모집에서도 서울대보다 의대를 선호하는 현상이 두드러질 것”이라고 전망했다.&lt;br&gt;&lt;br&gt;</content:encoded>
     </item>
     <item>
-      <title>[사람들] 가수 김진표 9월 결혼</title>
-      <link>https://www.chosun.com/site/data/html_dir/2003/07/15/2003071570330.html</link>
-      <guid isPermaLink="true">https://www.chosun.com/site/data/html_dir/2003/07/15/2003071570330.html</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description>가수 김진표(26)가 9월 26일 배성은(26)씨와 결혼한다. 예비 신부 배씨는 한국외대 루마니아어과를 졸업했으며 현재 모 홈쇼핑 쇼호스트로 일하고 있다.두 사람은 지난 2001년 말 소개로 만나 사귀어왔으며, 결혼 뒤 신혼여행으로 두 달간 배낭여행을 다녀올 예정이다. 김진표는 자신의 홈페이지(www.jphole.com)에 결혼 소식을 직접 발표했다.</description>
-      <pubDate>Tue, 15 Jul 2003 09:24:08 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/4O7KUD5V2IYSZYQYOML5ZBLZDA.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;가수 김진표(26)가 9월 26일 배모씨(26)와 결혼한다.&lt;br&gt;&lt;br&gt;두 사람은 지난 2001년 말 소개로 만나 사귀어왔으며, 결혼 뒤 신혼여행으로 두 달간 배낭여행을 다녀올 예정이다. 김진표는 자신의 홈페이지(www.jphole.com)에 결혼 소식을 직접 발표했다.&lt;br&gt;&lt;br&gt;</content:encoded>
-      <media:content url="https://www.chosun.com/resizer/v2/4O7KUD5V2IYSZYQYOML5ZBLZDA.jpg?auth=287aee494237ad9ef0b774503e5f150c1f6dc56f27183aab08d1a9ad9d41232e&amp;smart=true&amp;width=200&amp;height=308" type="image/jpeg" height="308" width="200"/>
-    </item>
-    <item>
-      <title>경찰, ‘AI 부정행위’ 세무사 수석 합격자 여자친구 압수수색</title>
-      <link>https://www.chosun.com/national/national_general/2026/12/29/2XRN3L5UDRBM3IO7SI4NOCNKSQ/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/12/29/2XRN3L5UDRBM3IO7SI4NOCNKSQ/</guid>
-      <dc:creator>이나윤 기자</dc:creator>
-      <description/>
-      <pubDate>Tue, 29 Dec 2026 01:48:33 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/GIYDGYJQMFRDOYZYMVTDAMTDG4.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;인공지능(AI) 부정행위로 세무사 시험에 수석 합격한 후 자수한 한 모 씨가 지난 3일 서울 서초구 서울중앙지방법원에서 열린 구속 전 피의자 심문(영장실질심사)에 출석하고 있다./뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;인공지능(AI)을 활용해 세무사 자격시험에 부정 합격한 혐의를 받는 한모씨를 수사 중인 경찰이 한씨의 여자 친구가 범행에 관여한 정황을 포착하고 강제 수사에 나섰다.&lt;br&gt;&lt;br&gt;서울경찰청 광역수사단 공공범죄수사대는 29일 오전부터 한씨의 여자 친구인 40대 여성 A씨의 서울 중랑구 주거지 등을 압수수색하고 있다. 압수수색 영장에는 A씨가 한씨의 위계에 의한 공무집행방해 등 혐의의 공범으로 적시된 것으로 파악됐다.&lt;br&gt;&lt;br&gt;한씨는 그동안 경찰 조사에서 공범 없이 혼자 범행했다는 취지로 진술해 왔다. 그러나 경찰은 A씨가 한씨의 시험 부정행위 계획을 사전에 알고도 방조하거나 범행을 도운 것으로 의심하고 있다.&lt;br&gt;&lt;br&gt;앞서 경찰은 지난 14일 한씨를 국립과학수사연구원으로 불러 부정행위 수법을 재현하는 검증을 진행했다. 경찰은 이 과정에서 한씨가 외부 조력자 없이 범행 전 과정을 수행할 수 있는지를 중점적으로 살펴본 것으로 전해졌다.&lt;br&gt;&lt;br&gt;경찰은 압수물 분석을 통해 A씨의 구체적인 범행 관여 경위와 또 다른 공범이 있는지 등을 확인할 방침이다.&lt;br&gt;&lt;br&gt;한씨는 올해 치러진 제63회 세무사 1·2차 시험에서 부정행위를 한 혐의(위계공무집행방해)를 받는다. 한씨는 수정 테이프에 숨긴 초소형 카메라로 시험 문제를 촬영하고 스마트폰과 자택에 있는 노트북에 설치된 생성형 AI로 문제를 푼 것으로 드러났다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
       <title>경찰, ‘관세사 수석’ 남편 수사... AI 부정행위 의혹</title>
       <link>https://www.chosun.com/national/national_general/2026/12/29/GO33MYPCKZB2JHXCSNMFBNK6VM/</link>
       <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/12/29/GO33MYPCKZB2JHXCSNMFBNK6VM/</guid>
@@ -927,84 +998,6 @@
         <media:description type="plain">'홈플러스 사태' 관련 자본시장법 위반 등의 혐의를 받는 김병주 MBK파트너스 회장. (공동취재) ⓒ 뉴스1.</media:description>
         <media:credit role="author" scheme="urn:ebu">HA SANG YUN</media:credit>
       </media:content>
-    </item>
-    <item>
-      <title>초3부터 등급으로 성적 통지… 수업땐 정치적 논쟁 다룬다</title>
-      <link>https://www.chosun.com/national/education/2026/12/29/GYFKLK4ZUJCBXHQ53VKMABTMCI/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/education/2026/12/29/GYFKLK4ZUJCBXHQ53VKMABTMCI/</guid>
-      <dc:creator>장윤 기자</dc:creator>
-      <description/>
-      <pubDate>Mon, 28 Dec 2026 15:46:00 +0000</pubDate>
-      <content:encoded>대통령 직속 국가교육위원회(국교위)가 출범 4년 3개월 만에 2028년부터 2037년까지 10년간 국가 교육 정책의 방향을 담은 ‘중장기 국가 교육 발전 계획’ 시안을 내놨다. 초등학생의 정확한 학업 성취 수준이 드러나도록 성적 표기 방식을 바꾸고, 교사가 논쟁적 사회 현안을 수업에서 다룰 수 있게 하는 내용 등이 담겼다. 하지만 인공지능(AI)으로 교육 정책의 대대적 혁신이 요구되는 시기에 대입 등 핵심 정책은 다루지도 않았고, 이미 논의됐거나 시행 중인 정책들만 백화점식으로 나열했다는 비판이 나온다. &lt;br&gt;&lt;br&gt;국교위는 28일 ‘2028~2037 중장기 국가교육발전계획’ 시안을 공개했다. 국교위는 정권에 따라 바뀌지 않는 중장기 국가 교육 정책 방향을 세우기 위해 2022년 9월 출범했다. 그런데 위원 간 이견 등으로 지금까지 발전 계획 시안 발표를 다섯 차례나 미루다가 이번에 처음 발표한 것이다. &lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/SLAWATXQWFEHBN3KATLEPXQROI.png"&gt;&lt;figcaption&gt;&lt;small&gt;그래픽=김의균&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;이번 시안은 ‘창의적 학습 국가’를 목표로 유·초·중등, 대학, 인공지능(AI) 등 7개 영역, 70개 세부 추진 과제로 구성됐다. 내년 3월 최종안이 확정되면 교육부와 시도교육청이 구체적 시행 계획을 만든다.&lt;br&gt;&lt;br&gt;&lt;b&gt;◇초등생, 정확한 학력 표기한다&lt;/b&gt;&lt;br&gt;&lt;br&gt;국교위는 초등학생의 성적 표기 방식을 개선한다. 지금 초등학교는 학생의 과목별 성취 수준을 학교생활기록부에 문장으로 서술한다. 예를 들어, ‘문장의 짜임을 이해하고 자신의 생각을 문장으로 표현하려는 태도가 성실함’ 같은 식이다. ‘수우미양가’로 성적을 매기는 방식이 1998년 폐지되면서, 현재 시스템으로 바뀌었다. 그런데 교사들이 부정적 내용을 안 쓰려는 경우가 많아 학생의 실제 학력을 파악하기 어렵다는 비판이 꾸준히 제기됐다. 학력 진단이 안되어 기초 학력도 떨어졌다. 이에 국교위는 3학년 이상은 정확한 성취 수준이 드러나도록 성적 표기 방식을 개선하기로 했다. 구체적으로 어떻게 표기할지는 추후 정한다.&lt;br&gt;&lt;br&gt;지난 8월 국교위가 수립한 ‘학교시민교육 기본원칙’ 내용도 시안에 담겼다. 교사가 정치, 사회 등 분야에서 벌어지고 있는 시의성 있는 사안을 수업에서 적극적으로 다룰 수 있게 한 것이 핵심이다. 논쟁적인 사안도 가르치자고 했다. 해당 내용 발표 당시 교육계에서 “가뜩이나 심각한 교사의 정치 편향 수업이 더 늘어날 것”이라는 비판이 거셌는데도 이날 중장기 교육 발전 계획에 그대로 넣은 것이다. &lt;br&gt;&lt;br&gt;&lt;b&gt;◇대입 정책도 빠져&lt;/b&gt;&lt;br&gt;&lt;br&gt;교육계 최대 관심사인 대입 제도 개편안은 이번 시안에서 빠졌다. 국교위는 수능에 서·논술형 평가를 도입하고 절대평가로 전환하는 안을 논의했지만, 의견 수렴이 더 필요하다는 이유로 이날 시안에는 넣지 않았다. 국교위 측은 “대입 개편안은 내년 1월 국민 숙의 공론을 거쳐 3월 중장기 국가교육발전계획 최종안에 담을 예정”이라고 말했다. &lt;br&gt;&lt;br&gt;국교위는 그동안 검토해왔던 초등 저학년 오후 3시 하교, 초등 교과서 한자 병기, 교원의 정치 기본권 확대 등도 시안에 넣지 않았다.&lt;br&gt;&lt;br&gt;이날 시안에 대해 “맹탕 대책”이라는 비판이 쏟아졌다. 출범 4년여 만에 계획을 내놓으면서, 국가 교육이 나아갈 새로운 방향을 제시하지도 못했고 기존 문제점만 나열했다는 것이다. 한국교총은 “국교위는 (시안) 발표를 다섯 차례나 미루고도 10년 뒤 우리 교실이 어떻게 달라질지 구체적인 청사진을 제시하지 못했다”면서 “이는 대한민국 교육의 백년대계를 설계해야 할 국교위의 한계를 여실히 드러낸다”고 지적했다. &lt;br&gt;&lt;br&gt;박남기 광주교대 명예교수는 “국교위가 여야 추천 위원들 간 논쟁에 매몰되면서 정작 국민이 가장 궁금해하는 사안은 다루지 않았다”면서 “이런 중장기 계획으로는 교육 현장의 변화를 기대하기 어렵다”고 말했다. &lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>한라산은 겨울왕국</title>
-      <link>https://www.chosun.com/national/national_general/2026/12/29/VBOUENG7ERFOBCZZ6TNMNZO4H4/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/12/29/VBOUENG7ERFOBCZZ6TNMNZO4H4/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Mon, 28 Dec 2026 15:47:00 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/B7UMRVFWSRHHBCZ7S3NB5QDJFA.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;뉴시스
-&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;28일 제주도 한라산 1100고지 일대가 성탄절 연휴 동안 내린 눈으로 하얗게 뒤덮여 있다. 도로 한쪽에 차량들이 길게 늘어서 있다. 눈 구경을 나온 사람도 많았다. 지난 25일부터 28일 아침까지 중부 지방과 호남, 제주를 중심으로 많은 눈이 내렸다. &lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>“엄마, 나는 어디에 앉아?”</title>
-      <link>https://www.chosun.com/national/welfare-medical/2026/12/29/CGW3Q2MH4BCOXFMD5ZD7ABD5PI/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/welfare-medical/2026/12/29/CGW3Q2MH4BCOXFMD5ZD7ABD5PI/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Mon, 28 Dec 2026 15:46:00 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/F77N4V5ODVF2HL43KGEPIYKIVU.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;뉴스1
-&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;28일 대전 서구 성룡초등학교에서 2027학년도 신입생 예비 소집을 마친 아이가 가족과 함께 1학년 교실을 들여다보며 활짝 웃고 있다.&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>[인사] 과학기술정보통신부 외</title>
-      <link>https://www.chosun.com/national/people/2026/12/29/QLPALU5Z7ZD73LMPYHNLRXILQY/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/people/2026/12/29/QLPALU5Z7ZD73LMPYHNLRXILQY/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Mon, 28 Dec 2026 15:43:00 +0000</pubDate>
-      <content:encoded>▲&lt;b&gt;과학기술정보통신부&lt;/b&gt;◇국장급 전보▷성과평가정책국장 서경춘&lt;br&gt;&lt;br&gt;▲&lt;b&gt;국립현대미술관&lt;/b&gt;▷학예연구실장 류지연&lt;br&gt;&lt;br&gt;▲&lt;b&gt;동아일보&lt;/b&gt;◇마케팅본부▷본부장 정양환◇논설위원실▷논설위원 이정은 유성열 강경석◇편집국▷편집부장 하승희▷국제부장 장원재▷문화부장 홍수영▷디지털랩장 조은아▷오피니언팀장 임우선 ▷심의연구팀장 박재덕▷뉴스디자인팀장 김충민◇출판국▷주간동아팀장 신광영▷여성동아팀장 강현숙▷mmm팀장 김유림◇AD본부▷AD3팀장 이대우▷룩스기획팀장 지민구◇경영전략실▷경영총괄팀장 이세형&lt;br&gt;&lt;br&gt;▲&lt;b&gt;채널A&lt;/b&gt;▷심의실장 임도현(미러클랩장 겸직)▷경영협력본부장 곽민영▷재경본부장 나은주◇콘텐츠전략본부▷편성기획팀장 임선영◇스튜디오 넥스트▷1CP 김군래◇스튜디오 온▷4CP 임정규◇보도본부▷부본부장　동정민▷정치부장 손영일▷사회부장 이윤상▷뉴스넥스트팀장 우정렬&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>[부음] 김형배 고려대 법학전문대학원 명예교수 별세 외</title>
-      <link>https://www.chosun.com/national/obituary-personnel/2026/12/29/NKMAUR3LZVH5JCDUMB3UOYA5RM/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/obituary-personnel/2026/12/29/NKMAUR3LZVH5JCDUMB3UOYA5RM/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Mon, 28 Dec 2026 15:43:00 +0000</pubDate>
-      <content:encoded>▲&lt;b&gt;김형배&lt;/b&gt; 고려대 법학전문대학원 명예교수 별세,&lt;b&gt; 김정혜&lt;/b&gt; 남편상, &lt;b&gt;김혜경&lt;/b&gt; 서울 휴내과 원장·&lt;b&gt;김성표&lt;/b&gt; 고려대 환경시스템공학과 교수 부친상, &lt;b&gt;한재식&lt;/b&gt; 재시아 성형외과 원장 장인상, &lt;b&gt;변성희&lt;/b&gt; 시부상=27일18시33분 고려대 안암병원, 발인 29일7시, (070)7816-0233&lt;br&gt;&lt;br&gt;▲&lt;b&gt;이연신&lt;/b&gt; 前 경민대 총장 별세, &lt;b&gt;홍문종&lt;/b&gt; 前 국회의원·&lt;b&gt;홍인종&lt;/b&gt; 장로회신학대 명예교수·&lt;b&gt;홍지연&lt;/b&gt; 경민대 총장 모친상,&lt;b&gt; 박명우&lt;/b&gt; 경민대 교수 장모상, &lt;b&gt;이소영 &lt;/b&gt;경민대 이사장·&lt;b&gt;박은주&lt;/b&gt; 경민대 명예교수 시모상=24일0시18분 경기 의정부을지대병원, 발인 30일9시, (031)951-7401&lt;br&gt;&lt;br&gt;▲&lt;b&gt;이행열 &lt;/b&gt;별세, &lt;b&gt;손정식 &lt;/b&gt;남편상, &lt;b&gt;이후창&lt;/b&gt;·&lt;b&gt;이후금&lt;/b&gt; 부친상=27일10시30분 서울성모병원, 발인 29일5시30분, (02)2258-5967&lt;br&gt;&lt;br&gt;▲&lt;b&gt;최춘희&lt;/b&gt; 별세, &lt;b&gt;정창준&lt;/b&gt;·&lt;b&gt;정혜주&lt;/b&gt; 강남구청 근무 모친상, &lt;b&gt;홍대선&lt;/b&gt; 엠투데이 대표 장모상=28일11시45분 대구 구병원, 발인 30일11시30분, (053)524-4444&lt;br&gt;&lt;br&gt;▲&lt;b&gt;홍석표&lt;/b&gt; 前 전북대 화학공학과 교수 별세, &lt;b&gt;심원숙 &lt;/b&gt;남편상, &lt;b&gt;홍연경&lt;/b&gt;·&lt;b&gt;홍성혁&lt;/b&gt; YTN 해설위원·&lt;b&gt;홍연진&lt;/b&gt; 부친상, &lt;b&gt;이우형&lt;/b&gt; IBM 엔지니어·&lt;b&gt;김상태&lt;/b&gt; KTOA 경영기획실장 장인상, &lt;b&gt;윤혜령&lt;/b&gt; 시부상=28일10시 전북대병원, 발인 30일7시, (063)250-2452&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>30년간 어르신들 진료… 6·25 용사엔 매달 식사 대접</title>
-      <link>https://www.chosun.com/national/welfare-medical/2026/12/29/UVYEXEE4CBGS5DTQIID6QVKMFE/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/welfare-medical/2026/12/29/UVYEXEE4CBGS5DTQIID6QVKMFE/</guid>
-      <dc:creator>평택=조백건 기자</dc:creator>
-      <description/>
-      <pubDate>Mon, 28 Dec 2026 15:43:00 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/FJL5B26FVBHDZA7QFUFGPCCTIY.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;22일 경기도 평택시 송탄로 하나의원에서 허성옥 원장이 환자들을 돌보고 있다. 허원장은 본인과 아내 명의로 2억원을 사랑의 열매에 기부했다. /이태경 기자&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;“오늘은 ○○○ 할머니 김치입니다.”&lt;br&gt;&lt;br&gt;지난 22일 오후 1시 경기 평택시 하나의원. 오전 진료를 마친 허성옥(62) 원장이 양손에 보자기를 들고 병원 3층 탕비실로 들어왔다. 진료를 온 한 환자가 가져다준 김장김치였다. 여기에 다른 환자가 준 깍두기, 고추부각도 놓고 병원 직원들과 점심 식사를 했다. 15년 전 이곳을 개원할 때부터 입었던 그의 분홍색 진료복은 소매와 팔꿈치가 해져 있었다. 허 원장은 지난해와 올해 “힘든 노인들한테 써달라”며 본인과 아내 명의로 1억원씩 총 2억원을 기부해 고액 기부자 모임인 ‘아너 소사이어티’ 회원이 됐다.&lt;br&gt;&lt;br&gt;1996년 경기 안산에서 처음 개원한 허 원장은 30년간 주로 노인 만성질환 환자들을 진료해 왔다. 하루 평균 환자 250명 중 150명(60%)이 65세 이상이다. 2011년 평택으로 옮겨와 개원했을 때부터 다닌 80~90대 노인 환자들도 많다. 이 때문에 동네 사람들은 하나의원을 “할매 병원”이라고 부른다.&lt;br&gt;&lt;br&gt;&lt;b&gt;◇“힘든 노인 너무 많다”&lt;/b&gt;&lt;br&gt;&lt;br&gt;기부 이유를 묻자 허 원장은 “노인 진료를 해보면 안다. 힘들고 어려운 노인 환자들이 너무 많다”며 “돈이 없어 병원에 안 가고 버티다가 뒤늦게 제게 왔던 60대 남성 환자가 아직도 기억이 난다”고 했다. 그 환자는 이미 혈관이 많이 망가진 상태였다고 한다. 당뇨 합병증으로 약과 인슐린 치료를 이어갔지만 발가락부터 시작해 발목, 무릎까지 차례로 절단해야 했다. 그는 “얼마 전에 팔까지 절단했다는 소식을 들었다”고 했다. &lt;br&gt;&lt;br&gt;돈이 없어 내시경 검사 한 번 받아보지 못한 노인 환자도 있었다. 허 원장이 체중이 급격히 줄어드는 이 환자의 몸에서 혹을 발견해 조직 검사를 했는데 암세포가 나왔다. 대학병원 정밀 검사 결과, 식도암 4기였다. 허 원장은 “열심히 살아보겠다고 전화까지 왔는데 두 달쯤 뒤에 세상을 떠났다”고 했다. 허 원장은 지난해 7월 인근 약국 등과 협약을 맺고 의료 급여 수급자로 선정되기까지 2~3개월간 의료 사각지대에 놓인 저소득층에게 무료로 진료와 검사, 투약 등을 해주고 있다.&lt;br&gt;&lt;br&gt;&lt;b&gt;◇“기부 고민 자체가 기쁨”&lt;/b&gt;&lt;br&gt;&lt;br&gt;그는 평택에 병원 개원 후 매년 설과 추석에 쌀을 기부하고, 6·25 참전 용사 40~50명에게 매달 갈비탕과 소주를 대접해 왔다. 요즘은 월남전 참전 용사도 후원한다. 매달 조금씩 모은 돈 1억원을 지난해 9월 사랑의열매에 보냈다. 허 원장은 “기부를 결심하기 전 한두 달간 고민하던 시간조차 즐겁더라”며 “아내에게도 이 기쁨을 느끼게 해주고 싶어서 올 10월 아내 명의로 또 1억원을 기부했다”고 했다. &lt;br&gt;&lt;br&gt;허 원장은 지금도 이발소에 가지 않고 집에서 아내에게 머리를 깎아 달라고 한다. 운동화와 실내화도 몇 년 전 신발 가게를 운영하는 환자가 가져다 준 것을 신고 있다. 점심도 식당에 가서 사 먹지 않고 병원 안에서 해결한다. 그는 “한 사람이 사는 데 필요한 돈은 얼마 되지 않는다”며 “나머지 돈은 있어도 그만, 없어도 그만인데 그런 돈은 나누는 게 맞는 것 같다”고 했다. &lt;br&gt;&lt;br&gt;허 원장은 “요즘은 사우나에 가서도 돈을 모아 또 어디에 기부할까 궁리한다”며 “그런 생각을 하면 신이 나서 진료도 즐겁고 피곤함도 사라진다”고 했다. &lt;br&gt;&lt;br&gt;▲공동 기획: 조선일보사·사랑의열매&lt;br&gt;&lt;br&gt;▲문의: 080-890-1212&lt;br&gt;&lt;br&gt;</content:encoded>
-      <media:content url="https://www.chosun.com/resizer/v2/FJL5B26FVBHDZA7QFUFGPCCTIY.jpg?auth=55aeb53c673bf99f3931e36e7a53bba20f1e4bd4352bbb350a6f85da3232993e&amp;smart=true&amp;width=6000&amp;height=4000" type="image/jpeg" height="4000" width="6000">
-        <media:description type="plain">22일 경기도 평택시 송탄로 하나의원에서 허성욱 원장이 환자들을 돌보고 있다. 허원장은 본인과 아내 명의로 2억원을 사랑의 열매에 기부했다./이태경 기자</media:description>
-        <media:credit role="author" scheme="urn:ebu">이태경 기자</media:credit>
-      </media:content>
-    </item>
-    <item>
-      <title>박준영 을지대 총장</title>
-      <link>https://www.chosun.com/national/people/2026/12/29/YPZFNUL7EZFYXMXZ7GWBYTYRCA/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/people/2026/12/29/YPZFNUL7EZFYXMXZ7GWBYTYRCA/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Mon, 28 Dec 2026 15:43:00 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/LTAP2B656JHQZJCMWGX7SJNUDQ.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;학교법인 을지학원은 24일 이사회에서 제14대 을지대 총장으로 박준영 을지학원 이사장을 선임했다. 임기는 내년 1월 1일부터 4년이다. &lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>[오늘의 날씨] 2026년 12월 29일</title>
-      <link>https://www.chosun.com/national/welfare-medical/2026/12/29/QZB6C6CTZFBHRLJE4MSNQGMZU4/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/welfare-medical/2026/12/29/QZB6C6CTZFBHRLJE4MSNQGMZU4/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Mon, 28 Dec 2026 15:40:00 +0000</pubDate>
-      <content:encoded>전국 대체로 맑아&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/NEOCAOGNMJGPNCUBWG7BR7GF5Q.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;</content:encoded>
     </item>
     <item>
       <title>“월급 오르고 야근 사라지길”… 전광판에 시민 소원 뜬다</title>
