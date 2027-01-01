@@ -13,6 +13,46 @@
       <link>https://www.chosun.com</link>
     </image>
     <item>
+      <title>‘결별 요구’에 여자친구 살해한 30대, 긴급체포</title>
+      <link>https://www.chosun.com/national/national_general/2027/01/01/HIP4JQEFQJDHVJXAXRIPKP5X6Y/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2027/01/01/HIP4JQEFQJDHVJXAXRIPKP5X6Y/</guid>
+      <dc:creator>고양=김은진 기자</dc:creator>
+      <description/>
+      <pubDate>Fri, 01 Jan 2027 01:43:53 +0000</pubDate>
+      <content:encoded>&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MM3TQMJTGRTGEYTEMRRDAZJXHA.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;일산동부경찰서 전경./뉴시스&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;헤어지자는 요구에 동거하던 여자친구를 살해한 30대 남성이 경찰에 붙잡혔다.&lt;br&gt;&lt;br&gt;경기 일산동부경찰서는 살인 혐의로 30대 남성 A씨를 붙잡아 조사하고 있다고 1일 밝혔다.&lt;br&gt;&lt;br&gt;A씨는 12월 30일 오전 6시쯤 고양시 일산동구 장항동의 자택에서 여자친구인 30대 여성 B씨를 흉기로 살해한 혐의를 받고 있다. A씨는 함께 살던 B씨가 결별을 요구하자 다투던 중 범행한 것으로 확인됐다.&lt;br&gt;&lt;br&gt;경찰은 31일 오후 10시 36분쯤 B씨의 언니로부터 “남자친구와 동거하는 여동생이 이틀째 연락되지 않는다”는 신고를 접수했다. 이후 경찰은 오후 11시 6분쯤 소방 당국의 도움을 받아 A씨의 집 현관문을 강제로 열고 들어가 집 안에서 숨진 B씨와 함께 있던 A씨를 발견했다. 발견 당시 B씨는 이미 사후 강직이 진행된 상태였다. 경찰은 현장에서 A씨를 긴급체포했다.&lt;br&gt;&lt;br&gt;경찰은 A씨를 대상으로 구체적인 범행 동기 등을 조사 중이다. 또한 A씨에 대해 구속영장을 신청할 계획이다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>삼척 일가족 3명, 숯불 고기 구워 먹고 잠들었다 일산화탄소 중독 의심</title>
+      <link>https://www.chosun.com/national/regional/2027/01/01/TSYJFKP3SNBN3I3UVMWJ4DYJD4/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/regional/2027/01/01/TSYJFKP3SNBN3I3UVMWJ4DYJD4/</guid>
+      <dc:creator>삼척=정성원 기자</dc:creator>
+      <description/>
+      <pubDate>Fri, 01 Jan 2027 01:36:44 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/N7HAQT6GONEHJIFM5RW4PCYYQ4.png"&gt;&lt;figcaption&gt;&lt;small&gt;경찰 로고./조선 DB&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;일가족 3명이 일산화탄소 중독 의심 증세를 보여 병원으로 옮겨졌다.&lt;br&gt;&lt;br&gt;1일 강원소방본부 등에 따르면, 이날 오전 3시 9분쯤 강원 삼척시 하장면 한 주택에서 일가족 3명이 쓰러졌다는 119 신고가 접수됐다.&lt;br&gt;&lt;br&gt;출동한 소방대원들은 의식 저하 증세를 보이는 A(53)씨와 10대 자녀 2명을 병원으로 이송했다.&lt;br&gt;&lt;br&gt;경찰은 집 거실에서 숯불로 고기를 구워 먹은 뒤 방에서 잠든 가족들이 일산화탄소에 중독된 것으로 보고 정확한 사건 경위를 조사 중이다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>폭설·한파 찾아온 전남광주 새해 첫날… 일부 지역은 신년 행사 취소</title>
+      <link>https://www.chosun.com/national/national_general/2027/01/01/VKUV6H2SWRGV3OZWRDZTISND2I/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2027/01/01/VKUV6H2SWRGV3OZWRDZTISND2I/</guid>
+      <dc:creator>전남광주=진창일 기자</dc:creator>
+      <description/>
+      <pubDate>Fri, 01 Jan 2027 01:33:17 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/QWVBEOKGQBPBDBWRCAZGMA6Q7M.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;2027년 정미년(丁未年) 새해 첫 날인 1일 오전 전남광주 서구 풍암동 금당산 헬기장에서 시민들이 해돋이를 휴대전화로 촬영하고 있다. /뉴시스&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;정미년(丁未年) 새해 첫날 전남광주에 폭설과 한파가 찾아왔다. 일부 지역은 해맞이 등 신년 행사도 취소했다.&lt;br&gt;&lt;br&gt;1일 전남광주시에 따르면 이날 오전 7시 기준 주요 지점 적설량은 광주 11.3㎝, 함평 7.5㎝, 장성 6.2㎝, 담양 5.4㎝, 곡성 4.9㎝ 등을 기록했다. 전남광주 영암, 함평, 신안(흑산면 제외), 영광(낙월면 제외), 나주 서북부, 무안 북부, 무안 남부 지역에는 대설주의보도 내려졌다.&lt;br&gt;&lt;br&gt;최저기온은 화순 영하 6.7도, 광주·담양·곡성 영하 6.3도, 장성 영하 6.1도, 보성 영하 5.4도 등이다. 전남광주 모든 지역이 영하권에 머물렀다.&lt;br&gt;&lt;br&gt;전남광주시는 폭설과 한파에 따라 무등산 탐방로 60개 구간의 출입을 통제했다. 또 490개 노선에 인력 696명, 장비 331대를 투입해 제설제 1682t을 살포했다. 전남광주소방본부는 1일 눈길 미끄러움과 하산 요청, 낙상 환자 등 9건 안전 조치를 했다.&lt;br&gt;&lt;br&gt;눈은 오는 3일까지 이어질 전망이다. 1일 오전까지 전남광주 서해안·중부 내륙에 시간당 3~5㎝, 오는 3일까지는 3~10㎝의 눈이 내리겠다. 많은 곳은 15㎝ 이상 내릴 것으로 예상된다.&lt;br&gt;&lt;br&gt;기상 악화로 해맞이·해넘이 행사도 일부 취소됐다. 전남광주 해남군은 전날 밤 강풍 영향으로 땅끝마을 불꽃놀이를 취소했다. 해맞이 행사도 열지 않기로 했다. &lt;br&gt;&lt;br&gt;나주시는 한파와 등산로 결빙에 따른 안전사고를 우려해 금성산 정상에서 열려던 해맞이 행사를 취소했다. 동구도 너릿재 옛길 정상에서 열려던 해맞이 행사를 취소했다.&lt;br&gt;&lt;br&gt;</content:encoded>
+      <media:content url="https://www.chosun.com/resizer/v2/QWVBEOKGQBPBDBWRCAZGMA6Q7M.jpg?auth=989faaab2b50e6b2de2d239b4487d2e049cd6588ad45e43ab808264ef6298cb7&amp;smart=true&amp;width=1500&amp;height=900" type="image/jpeg" height="900" width="1500">
+        <media:description type="plain">2027년 정미년(丁未年) 새해 첫 날인 1일 오전 전남광주 서구 풍암동 금당산 헬기장에서 시민들이 해돋이를 휴대전화로 촬영하고 있다. /뉴시스</media:description>
+        <media:credit role="author" scheme="urn:ebu">goodwrite97</media:credit>
+      </media:content>
+    </item>
+    <item>
+      <title>익산 원룸서 20대 인도 여성 피살… 우간다 국적 용의자도 숨져</title>
+      <link>https://www.chosun.com/national/incident/2027/01/01/6CMEJVLWHNC75HBAB3CSB7EK6M/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/incident/2027/01/01/6CMEJVLWHNC75HBAB3CSB7EK6M/</guid>
+      <dc:creator>익산=김정엽 기자</dc:creator>
+      <description/>
+      <pubDate>Fri, 01 Jan 2027 00:03:58 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/HFRDMYJSHBRGMZRYGBTDSOLCHE.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;경찰 로고./뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;전북 익산의 한 원룸에서 외국인 여성 2명이 둔기에 맞아 1명이 숨지고 1명이 다쳤다. 유력한 용의자로 지목된 우간다 국적의 40대 남성도 자신의 집에서 의식을 잃은 채 발견돼 병원으로 옮겨졌으나 숨졌다.&lt;br&gt;&lt;br&gt;1일 전북경찰청에 따르면, 우간다 국적의 40대 남성 A씨는 전날 오후 10시 40분쯤 익산시 신동의 한 원룸에서 인도 국적의 20대 여성 B씨를 둔기로 때려 숨지게 하고, 네팔 국적의 20대 여성 C씨의 얼굴 등을 다치게 한 혐의를 받고 있다.&lt;br&gt;&lt;br&gt;사건이 발생한 원룸은 C씨가 살던 곳으로, 다친 C씨가 직접 112에 신고했다. C씨는 병원에서 치료를 받고 있으며 생명에는 지장이 없는 것으로 알려졌다.&lt;br&gt;&lt;br&gt;경찰은 주변인 진술 등을 토대로 피해 여성들과 알고 지내던 A씨를 유력한 용의자로 특정하고 추적에 나섰다. 주변 탐문을 통해 A씨의 거주지를 파악한 경찰은 신고 접수 약 2시간 20분 만인 이날 오전 1시쯤 자택에서 의식을 잃고 쓰러져 있는 A씨를 발견했다. A씨는 병원으로 옮겨졌으나 숨졌다.&lt;br&gt;&lt;br&gt;경찰은 A씨가 범행 후 자신의 집으로 돌아가 극단적 선택을 한 것으로 보고 있다. A씨의 집에선 A4 용지에 외국어로 쓴 메모도 발견됐다. 경찰은 메모를 번역해 범행 동기와 관련된 내용이 있는지 확인할 예정이다.&lt;br&gt;&lt;br&gt;A씨는 2013년쯤 국내에 입국해 2021년 체류 기간이 만료된 것으로 조사됐다. 경찰은 A씨가 국내에서 어떤 일을 하며 지냈는지는 파악하고 있다. &lt;br&gt;&lt;br&gt;범행에 사용된 둔기는 C씨의 집에 있던 물건으로 알려졌다. 다만 세 사람이 어떻게 알게 됐고 사건 당일 무슨 이유로 한자리에 모였는지는 확인되지 않았다. 사건 현장에 있던 세 사람 가운데 2명이 숨지고 C씨도 부상으로 진술하기 어려운 상태여서 경찰이 사건 경위를 파악하는 데 어려움을 겪고 있다.&lt;br&gt;&lt;br&gt;경찰은 범행 현장과 A씨의 자택을 감식하고 주변 방범 카메라(CCTV) 영상과 지인들의 진술 등을 토대로 정확한 사건 경위와 범행 동기를 조사하고 있다. &lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
       <title>[단독] 경찰, 빗썸 ‘코인 불법대여’ 수사</title>
       <link>https://www.chosun.com/national/national_general/2027/01/01/G6GKMPPP3NDFRFP3SRRPF4V4RI/</link>
       <guid isPermaLink="true">https://www.chosun.com/national/national_general/2027/01/01/G6GKMPPP3NDFRFP3SRRPF4V4RI/</guid>
@@ -936,33 +976,6 @@
       <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/QOGPW6QMXREQ7K6TAWVKFJXUQU.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;</content:encoded>
     </item>
     <item>
-      <title>[두근두근 뇌 운동] [3021] 바꿔 부르기</title>
-      <link>https://www.chosun.com/national/nie/2026/12/31/OVYD4LE2A5BGTCLLEHUECQHQJ4/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/nie/2026/12/31/OVYD4LE2A5BGTCLLEHUECQHQJ4/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Wed, 30 Dec 2026 15:34:00 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MTOEE6T7PZDAZIVS3SDLE5GWPA.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>[매일매일 중국어 한마디] 위시 리스트</title>
-      <link>https://www.chosun.com/national/nie/chinese/2026/12/31/WWPDHYE7JBAHJPRHLCUMTN5LMI/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/nie/chinese/2026/12/31/WWPDHYE7JBAHJPRHLCUMTN5LMI/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Wed, 30 Dec 2026 15:34:00 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/O7E73AD4OVGXNPQX3IPJG4WEUY.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>[신문으로 배우는 실용한자] 미인계(美人計)</title>
-      <link>https://www.chosun.com/national/nie/chinese_character/2026/12/31/2ZW4RH6RNNETRDLT5G46O4KI7Q/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/nie/chinese_character/2026/12/31/2ZW4RH6RNNETRDLT5G46O4KI7Q/</guid>
-      <dc:creator>조선일보</dc:creator>
-      <description/>
-      <pubDate>Wed, 30 Dec 2026 15:34:00 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/XFI6UYDCLFDRDAM5B3TMFZPQGY.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
       <title>[입에 착착 붙는 일본어] 좋은 새해를 맞이하세요</title>
       <link>https://www.chosun.com/national/nie/japanese/2026/12/31/EMLGXRMWANE3THCFWQB24SJXAA/</link>
       <guid isPermaLink="true">https://www.chosun.com/national/nie/japanese/2026/12/31/EMLGXRMWANE3THCFWQB24SJXAA/</guid>
@@ -970,15 +983,6 @@
       <description/>
       <pubDate>Wed, 30 Dec 2026 15:34:00 +0000</pubDate>
       <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/4GKZAIFY2VHPVBRTI55QDHQ5VE.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>내일 전국에 눈비...밤사이 기온 급락하며 새해 첫날 -15도 한파</title>
-      <link>https://www.chosun.com/national/transport-environment/2026/12/30/2F7MTEM5VVGHVO6YDB5O5C6CAQ/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/transport-environment/2026/12/30/2F7MTEM5VVGHVO6YDB5O5C6CAQ/</guid>
-      <dc:creator>박상현 기자</dc:creator>
-      <description/>
-      <pubDate>Wed, 30 Dec 2026 00:59:24 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/GQ2WMNBQGRQWGNTEGU2WCZBUGI.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;전남광주 곳곳에 20㎝ 이상의 폭설이 내린 지난 27일 광산구 수완동 한 아파트에 시민이 조심스럽게 눈길을 걷고 있다. /뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;올해 마지막 날인 31일 전국 대부분 지역에 눈과 비가 예보됐다. 밤사이 북쪽 찬 공기가 내려오며 기온이 10도 가까이 급락, 새해 첫날에는 영하권 한파가 찾아오겠다.&lt;br&gt;&lt;br&gt;30일 기상청에 따르면, 서해상에서 동쪽으로 이동하는 기압골의 영향으로 이날 늦은 오후 제주를 시작으로 31일 새벽 전남 서해안, 오후부터는 전국 대부분 지역에 눈이나 비가 내리겠다.&lt;br&gt;&lt;br&gt;31일 예상 적설량은 수도권·충청 1~5㎝, 강원도 2~7㎝, 호남·경북 1~3㎝ 등으로 예보됐다. 강원 내륙과 산지에는 오후 3~9시 사이에 시간당 1~3㎝의 강한 눈이 쏟아질 것으로 예상된다. 일부 지역에선 낮동안 눈이 비로 바뀌어 내리겠다.&lt;br&gt;&lt;br&gt;31일 아침 최저기온은 영하 4도~영상 5도, 낮 최고기온은 2~11도로 평년과 비슷하거나 조금 높겠다. 그러나 이날 밤부터 중국 북부 지방의 찬 대륙고기압이 확장하면서 북서쪽에서 찬 공기가 몰려오겠다. 영하 40도 내외의 ‘얼음 공기’가 우리나라 상공 5.5㎞로 유입되며 수은주를 크게 떨어뜨릴 전망이다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/GAYDONJYGQ2DGZDGHFTGEYRXGA.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;수도권 일대에 한파주의보가 발효된 지난 26일 서울 종로구 광화문 광장에서 한 시민이 아이에게 털모자를 씌우고 있다. /뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;새해 첫날인 1월 1일 아침 최저기온은 영하 15~영하 3도, 낮 최고기온은 영하 9~0도로 예보됐다. 전국 내륙의 아침 기온이 영하 10도 안팎, 강원 내륙·산지는 영하 15도 안팎까지 떨어지겠다. 전국 대부분 지역에서 순간풍속 초속 15m 안팎의 강풍까지 불어 체감온도는 더욱 낮겠다.&lt;br&gt;&lt;br&gt;새해 첫날에는 충남·호남·제주를 중심으로 많은 눈도 내리겠다. 제주 산지에는 최대 20㎝ 이상, 호남 일부 지역에는 10㎝ 이상, 충남 서해안에는 3~8㎝의 눈이 예보됐다. 특히 호남과 제주 산지에는 새벽 시간당 3~5㎝의 폭설이 쏟아질 것으로 예상된다.&lt;br&gt;&lt;br&gt;새해 첫날 전국이 대체로 맑아 충청·호남·제주를 제외한 상당수 지역에서 해돋이를 볼 수 있을 전망이다. 기상청은 “전날 내린 눈비가 밤사이 얼어붙어 해맞이객들의 교통안전에 각별한 주의가 필요하다”고 했다.&lt;br&gt;&lt;br&gt;2일에도 아침 최저기온이 영하 12도~영상 2도에 머물며 추위가 이어지겠다. 충청과 호남, 제주 등에는 이날까지 눈비가 내릴 것으로 보인다.&lt;br&gt;&lt;br&gt;</content:encoded>
     </item>
   </channel>
 </rss>
