@@ -13,6 +13,94 @@
       <link>https://www.chosun.com</link>
     </image>
     <item>
+      <title>서울역 선로 뛰어든 20대 남성 ‘기차교통방해 혐의’ 검토</title>
+      <link>https://www.chosun.com/national/transport-environment/2027/01/02/PSDQOUYQTBB7TEFBA5NFYO7YOE/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/transport-environment/2027/01/02/PSDQOUYQTBB7TEFBA5NFYO7YOE/</guid>
+      <dc:creator>장윤 기자</dc:creator>
+      <description/>
+      <pubDate>Sat, 02 Jan 2027 08:27:42 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/SOMLT5EDVRCG5ABZPXEZPYOSF4.png"&gt;&lt;figcaption&gt;&lt;small&gt;지난 1일 오후 20대 남성이 서울역 선로에 무단 진입했다가 KTX-청룡 열차에 치이는 사고가 발생하자 긴급 안내문이 게시된 모습. /스레드&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;새해 첫날 서울역 선로에 무단으로 들어갔다가 KTX 열차에 치인 20대 남성에 대해 철도경찰이 입건 전 조사(내사)에 착수한다. &lt;br&gt;&lt;br&gt;2일 국토교통부 철도특별사법경찰대는 전날 서울역 선로에 무단 진입한 20대 남성 A씨의 행위가 기차교통방해죄에 해당하는지 조사할 예정이라고 밝혔다.&lt;br&gt;&lt;br&gt;A씨는 지난 1일 오후 9시 26분쯤 서울역 9번 승강장 선로에 무단으로 들어갔다가 승강장으로 진입하던 부산발 행신행 KTX-청룡 열차에 치였다.&lt;br&gt;&lt;br&gt;신고를 받고 출동한 소방 당국은 오른쪽 다리가 절단된 A씨를 발견해 오후 10시 33분쯤 구조한 뒤 병원으로 이송했다. A씨는 현재 의식이 있는 상태로 치료받고 있는 것으로 알려졌다. &lt;br&gt;&lt;br&gt;당시 열차에 타고 있던 승객 800여 명 중 부상자는 없었으나, 사고 수습 과정에서 승객들이 1시간 넘게 열차 안에서 대기하는 등 불편을 겪었다.&lt;br&gt;&lt;br&gt;철도경찰은 A씨가 선로에 무단 진입한 경위 등을 조사하고 있다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>양양군수는 분통 터졌지만... 100만명 빵 터진 새해 영상</title>
+      <link>https://www.chosun.com/national/national_general/2027/01/02/26V35CCNOBBW3BUSPFBOWLND3U/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2027/01/02/26V35CCNOBBW3BUSPFBOWLND3U/</guid>
+      <dc:creator>이승규 기자</dc:creator>
+      <description/>
+      <pubDate>Sat, 02 Jan 2027 08:17:41 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/VEDACTOSJBDKPDOENBFYKMTHBQ.gif"&gt;&lt;figcaption&gt;&lt;small&gt;김정중 양양군수가 새해인사 영상 제작에 직접 출연하는데 드론으로 전경 샷을 찍거나 역광으로 얼굴이 잘 안 나오자 책상을 치는 웃기는 영상이 화제다./ 양양군&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;강원 양양군이 새해 인사 영상에서 군수의 모습은 최소화하고 지역 명소를 강조한 이색 영상을 선보였다. 2일 기준 이 영상은 양양군 공식 인스타그램과 유튜브 등을 합쳐 조회 수 100만회를 넘어섰다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/UICN4DPJEZFDFBT76WCSTLDGOA.png"&gt;&lt;figcaption&gt;&lt;small&gt;/양양군 유튜브&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;2일 본지 취재를 종합하면 양양군은 지난달 30일 공식 유튜브·인스타그램 등 소셜미디어 계정에 57초 분량의 새해 인사 영상을 올렸다. 영상은 김정중 양양군수와 최상균 양양군 기획예산과장이 새해 인사 영상 편집본을 함께 검토하는 형식으로 짜였다.&lt;br&gt;&lt;br&gt;영상 도입부에는 양양군의 낙산해수욕장 앞에서 김 군수가 군민들에게 인사를 건네는 장면이 2초 정도 나온다. 하지만 카메라 초점이 순식간에 멀어지면서 김 군수가 아닌 낙산해수욕장을 비추자, 김 군수가 못마땅한 표정으로 “내가 여기 보이지도 않을 거면 이 추운 날 여기서 왜 촬영을 한 거냐”고 최 과장에게 따진다. 최 과장은 “무슨 말씀이시냐, 요(다음) 장면에선 군수님이 핵심이다”라고 김 군수를 달랜다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/GQZDGNLCHAZDQNDDGA4DCYRRMU.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;양양의 설산에서 굴러떨어지는 군수./양양군 인스타그램&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;이후 영상에는 김 군수가 설산을 오르다 미끄러져 구르는 모습을 비롯해 낙산사 해수관음상, 해안 전망대 등 양양군의 명소가 부감(俯瞰) 형태로 담긴다. 명소 내에 있는 김 군수는 점처럼 작게 보인다. 마지막 부분에선 일출을 배경으로 김 군수가 덕담을 전하지만 태양빛이 얼굴을 가린다. 영상은 이 같은 편집본을 보던 김 군수가 화를 참지 못하고 책상을 내리치며 최 과장을 향해 달려드는 모습으로 끝난다. &lt;br&gt;&lt;br&gt;기존의 지자체 새해 인사 영상은 단체장의 얼굴과 메시지를 중심으로 구성된 반면, 양양군은 군수를 작게 표현하는 대신 지역의 명소를 자연스럽게 담아내면서 차별성을 뒀다. 군수가 등산하다 넘어지는 장면 등에는 생성형 인공지능(AI) 기술이 적용됐다.&lt;br&gt;&lt;br&gt;이 영상은 2일 오후 5시 기준 양양군 공식 인스타그램에서 조회 수 84만7000회를 넘어섰고, 유튜브에선 25만여 회를 넘었다. 네티즌들은 “그 와중에 양양군수 연기력 좋은 거 실화냐” “기획이랑 편집자 세뱃돈 2배로 줘라” “지자체 새해 인사 릴스 중 제일 마음에 든다” 등 댓글을 남겼다.&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;</content:encoded>
+      <media:content url="https://www.chosun.com/resizer/v2/VEDACTOSJBDKPDOENBFYKMTHBQ.gif?auth=f97205e392d8c665abf7379b5664a41efdc786455657b1c64a6c05114f623654&amp;smart=true&amp;width=576&amp;height=320" type="image/jpeg" height="320" width="576">
+        <media:description type="plain">김정중 양양군수가 웃기는 새해인사 영상을 직접 찍으며 드론으로 전경샷을 찍거나 역광으로 얼굴이 잘 안나오자 책상을 치는 영상이 화제다./ 양양군</media:description>
+      </media:content>
+    </item>
+    <item>
+      <title>‘나의 아저씨’ OST 작곡가, 표절 손해배상 소송 1·2심서 모두 패소</title>
+      <link>https://www.chosun.com/national/court_law/2027/01/02/NJIARRXCBFCYVCL2XIBE46JZU4/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/court_law/2027/01/02/NJIARRXCBFCYVCL2XIBE46JZU4/</guid>
+      <dc:creator>강지은 기자</dc:creator>
+      <description/>
+      <pubDate>Sat, 02 Jan 2027 06:33:18 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/Z55ELGTXGRGX5ALRDLK6ZTDFCY.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;2018년 방영한 드라마 '나의 아저씨'./ tvN&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;드라마 ‘나의 아저씨(2018)’ OST를 작곡한 박성일씨가 자신의 곡이 표절됐다며 낸 손해배상 소송에서 1심에 이어 2심에서도 패소한 사실이 2일 뒤늦게 알려졌다.&lt;br&gt;&lt;br&gt;서울고법 민사5-1부(재판장 송혜정)는 박씨가 작곡가 윤성준씨 등을 상대로 5000만원을 청구한 손해배상 소송에서 작년 10월 원고 패소 판결을 내렸다. 박씨는 윤씨가 작곡한 ‘어린 날’이라는 곡이 자신이 작곡한 ‘어른’이라는 곡을 표절했다고 주장했다. ‘어른’은 2018년 방영한 드라마 ‘나의 아저씨’에, ‘어린 날’은 2022년 방영한 드라마 ‘당신이 소원을 말하면’에 삽입됐던 곡이다.&lt;br&gt;&lt;br&gt;2심 재판부는 두 곡의 유사성을 인정하기 어렵다는 1심 법원 판단을 유지했다. 앞서 1심은 “멜로디가 실질적으로 유사하다고 인정되지 않는다”며 “화성과 리듬 일부가 유사하다고 하더라도, (그러한 유사성이) 박씨의 창작적 표현으로 인정되지 않는다”고 했다. &lt;br&gt;&lt;br&gt;1심은 또 “멜로디의 동일성을 판단하기 위해서는 시작음, 진행 방향, 도약 양상 등 선율의 구체적 흐름을 종합적으로 고려해야 한다”며 “(두 곡은) 멜로디가 상이하고, 음악적 형식도 가요에서 자주 사용되는 전형적인 가요 음악의 형식을 취하고 있다”고 했다. 두 곡 사이에 일부 유사한 부분이 있더라도 이는 보편적으로 사용되는 멜로디나 형식에 따른 것일 뿐, 윤씨가 박씨 곡을 의도적으로 베낀 것이 아니란 취지다.&lt;br&gt;&lt;br&gt;이 사건 표절 의혹은 2022년 ‘어린 날’이 발매됐을 당시 일부 청취자 사이에서 제기됐다. 이에 박씨가 음원 제작사 측에 문제를 제기해 ‘어린 날’의 음원 발매 서비스는 하루 만에 중단됐다. 이후 박씨는 손해배상 소송과는 별개로 윤씨 등을 저작권법 위반 혐의 등으로 경찰에 고소했다. &lt;br&gt;&lt;br&gt;그러나 경찰 의뢰로 두 곡을 감정한 한국저작권위원회는 “두 곡 사이에 실질적 유사성이 인정되지 않는다”고 판단했고, 사건을 맡았던 서울 수서경찰서도 2023년 5월 이 사건을 불송치했다. 경찰에 이어 법원에서도 윤씨가 박씨 곡을 표절했다고 보긴 어렵다고 판단한 것이다. 박씨는 항소심 판결에 불복해 상고했고, 대법원 판결을 앞두고 있다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>가석방 안간힘 쓰는 이화영... 조작기소 특검에 수사 요청 사항 전달키로</title>
+      <link>https://www.chosun.com/national/court_law/2027/01/02/DFM3SGZNMJH5NFWBBG34ENZ5TU/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/court_law/2027/01/02/DFM3SGZNMJH5NFWBBG34ENZ5TU/</guid>
+      <dc:creator>강지은 기자</dc:creator>
+      <description/>
+      <pubDate>Sat, 02 Jan 2027 09:11:02 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/GBTGCMRWMY2DGNLDMRRGEYZQGM.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;이화영 전 경기도 평화부지사./뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;쌍방울 불법 대북 송금 사건으로 유죄가 확정돼 복역 중인 이화영 전 경기도 평화부지사가 ‘조작기소 특검(특별검사 이임성)’에 수사 요청 사항을 담은 진술 요지서를 제출할 예정인 것으로 2일 알려졌다. 이임성 특검팀은 윤석열 정권 검찰의 조작 수사·기소를 밝혀내겠다며 지난달 더불어민주당 주도로 발족했다. 쌍방울 불법 대북 송금 사건도 특검팀 수사 대상 중 하나다. 법조계에선 이 전 부지사가 이 사건 공소취소 압박전에 가세함으로써 자기 석방 문제를 해결하려는 것이란 해석이 나온다.&lt;br&gt;&lt;br&gt;이날 본지가 확보한 26쪽짜리 진술 요지서에서 이 전 부지사는 “이 사건 핵심은 수사기관이 결론을 먼저 정하고 그 결론에 맞는 진술을 만들었다는 데 있다”며 “(검찰이 수사 과정에서) 공범들을 한자리에 모아 진술을 맞추게 하고, 공범들에게 편의를 제공했으며 변호인을 통해 형량 거래를 했다”고 했다. 이 전 부지사는 또 검찰이 수사 과정에서 조사 내용 대부분을 기록으로 남기지 않았고, 별건 수사와 기소를 피의자 압박 수단으로 사용했다고 주장했다.&lt;br&gt;&lt;br&gt;그러면서 이 전 부지사는 특검팀에 9가지 수사 요청 사항을 내걸었다. 이 사건 수사를 담당했던 박상용 검사와 자신의 변호인이었던 서민석 변호사 간 통화 녹음 원본을 감정하고, 외부 음식 반입 내역과 구치소 출정 일지, 검사실·영상 녹화실 사용 기록을 확보하라는 것 등이었다. 이 전 부지사는 또 공범인 김성태·방용철·안부수의 접견 및 전화 녹음 원본과 박 검사 징계위원회 결정문 등을 확인할 것도 제안했다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/RQ2L6FUSJ5DDBJNEU6GBWNPCEQ.JPG"&gt;&lt;figcaption&gt;&lt;small&gt;이임성 특별검사팀./뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;그간 이 전 부지사는 검찰 수사 과정에서 진술 회유를 당했다고 주장해왔다. 앞서 2024년 이 전 부지사는 이 사건 재판을 받던 도중 “검찰이 피고인 등에게 술과 연어회를 제공하며 진술을 회유하고 압박했다”고 했다. 또 이 전 부지사 측 서민석 변호사는 작년 3월 박 검사와의 통화 녹취 일부를 공개하며 “‘이 전 부지사가 이 대통령을 주범으로 지목하면 보석으로 풀려날 수 있다’고 박 검사가 회유했다”고 주장했다.&lt;br&gt;&lt;br&gt;그러나 대법원은 2025년 6월 이 사건으로 이 전 부지사에게 징역 7년 8개월형을 확정하면서 ‘연어 술 파티’ 의혹을 인정하지 않았다. ‘연어 술 파티’ 의혹을 제기한 것과 관련해 이 전 부지사는 위증 혐의로 별도 기소됐고, 작년 6월 1심 법원에서 징역 8개월을 선고받았다. 또 작년 5월 대검찰청(현 공소청)이 자백 강요 등의 이유로 박 검사 징계를 청구하는 과정에서도 ‘연어 술 파티’ 의혹은 징계 청구 대상에서 빠졌다.&lt;br&gt;&lt;br&gt;박 검사의 자백 강요 의혹과 관련해서도 최근 서 변호사가 박 검사에게 형이 가벼운 방조 혐의로 기소해 달라고 먼저 요청한 내용이 담긴 통화 녹취록이 공개됐다. 박 검사가 이 전 부지사 측에 자백을 강요한 것이 아니란 정황 증거가 나온 것이다. 그러나 박 검사는 결국 작년 12월 면직(免職) 징계를 받았다.&lt;br&gt;&lt;br&gt;법조계에선 “이 전 부지사가 이 사건 공소취소를 통해 자신의 재심 청구나 사면의 길을 열려는 것 같다”는 해석이 나온다. 이 전 부지사 측은 이 사건 공범으로 기소된 이재명 대통령 등에게 공개적으로 가석방을 요구하고 있다. 이 전 부지사는 지난달 27일 형 집행과 관련해 헌법재판소에 헌법소원을 냈고, 이튿날에는 수원고법에 형기 해석을 구하는 의의신청(疑義申請)을 냈다. &lt;br&gt;&lt;br&gt;앞서 작년 11월 이 전 부지사는 대법원 판결에 불복해 수원고법에 재심도 청구해 둔 상태다. 재심은 확정된 유죄 판결을 다시 심리하는 절차다. 법원은 제출된 증거가 재심 사유에 해당하는지 등을 심리해 재심 개시 여부를 결정하게 된다. 이와 관련, 이 전 부지사는 “특검의 수사를 통해 사실이 밝혀지면 그 결과는 재심 사유를 증명하는 자료가 된다”고 했다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>새해 첫날 한랭질환자 53명…체감 영하 32도 설악산서 동상 환자 잇따라 </title>
+      <link>https://www.chosun.com/national/welfare-medical/2027/01/02/RI7IYXN44ZEA7AZ5LJ5JFKTTYA/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/welfare-medical/2027/01/02/RI7IYXN44ZEA7AZ5LJ5JFKTTYA/</guid>
+      <dc:creator>장윤 기자</dc:creator>
+      <description/>
+      <pubDate>Sat, 02 Jan 2027 08:15:40 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/ME2WEYRYMNRDEZJZGJTGCNJWGE.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;2일 국립공원공단이 설악산에서 동상 환자를 헬기로 이송하고 있다./설악산국립공원사무소&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;새해 첫날 전국에 강추위가 몰아치면서 저체온증 등 한랭질환자가 하루에만 53명 발생했다. 올겨울 들어 하루 기준 가장 많은 수치다. 새해 첫 주말인 2일에는 체감온도가 영하 32.3도까지 떨어진 설악산에서 동상 환자 3명이 발생해 국립공원공단이 대형 헬기를 긴급 투입해 구조했다.&lt;br&gt;&lt;br&gt;2일 질병관리청에 따르면 지난 1일 전국 510개 의료기관 응급실을 찾은 한랭질환자는 총 53명(잠정)이었다. 지난해 12월 1일 올겨울 한랭질환 응급실 감시체계 운영을 시작한 이후 하루 발생 환자가 가장 많았다. 종전 하루 최다 환자는 지난달 27일의 15명이었다.&lt;br&gt;&lt;br&gt;지역별로는 강원도에서 전체 환자의 절반 이상인 31명이 발생했다. 특히 강원 태백시에서는 전국 시·군·구 중 가장 많은 10명이 발생해 서울 전체 환자(6명)보다 많았다.&lt;br&gt;&lt;br&gt;올겨울 누적 한랭질환자는 지난 1일까지 사망자 3명을 포함해 총 177명으로 전년 동기(137명) 대비 29.2% 증가했다. 전체 환자 중 65세 이상 고령층이 45.2%를 차지했다. 질환별로는 심부체온이 35도 미만으로 떨어지는 저체온증이 115명(65.0%)으로 가장 많았다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/IZ4VOFUNMRAFJLF6DHO46IHZFU.png"&gt;&lt;figcaption&gt;&lt;small&gt;/그래픽=조선디자인랩 오어진&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;◇설악산 체감온도 영하 32.3도…강풍에 119 헬기도 회항&lt;br&gt;&lt;br&gt;설악산에서는 동상과 낙상 사고가 잇따랐다. 국립공원공단과 소방 당국 등에 따르면 전날 설악산 등반에 나섰던 고교생 2명과 50대 남성 등 3명이 손에 물집이 생기는 2도 동상을 입어 중청대피소에서 응급처치를 받았다.&lt;br&gt;&lt;br&gt;소방 당국은 2일 이들을 구조하기 위해 119 구조 헬기를 투입했으나 강풍으로 회항했다. 당시 중청대피소 일대 기온은 영하 15도, 순간풍속은 초속 20m(시속 72㎞)에 달했다. 이에 국립공원공단은 이날 오후 3시 40분쯤 대형 헬기를 긴급 투입해 동상 환자 3명을 구조하고 병원으로 이송했다.&lt;br&gt;&lt;br&gt;전날 설악산을 오르다 넘어져 갈비뼈 골절이 의심된 60대 등산객도 중청대피소에서 하룻밤을 보낸 뒤 이날 119 구조팀의 도움을 받아 하산했다.&lt;br&gt;&lt;br&gt;이날 설악산의 최저기온은 영하 21.1도, 최저 체감온도는 영하 32.3도를 기록했다. 설악산국립공원사무소는 소셜미디어를 통해 “3일까지 매서운 한파와 강풍이 이어질 예정으로 안전사고가 매우 우려되는 상황”이라며 주말 산행을 연기해 달라고 당부했다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>[오늘의 운세] 1월 3일 일요일 (음력 11월 26일 壬午)</title>
+      <link>https://www.chosun.com/national/national_general/2027/01/02/HC7NENNPUBDHBKPSEMSV23NQPI/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2027/01/02/HC7NENNPUBDHBKPSEMSV23NQPI/</guid>
+      <dc:creator>한소평</dc:creator>
+      <description/>
+      <pubDate>Sat, 02 Jan 2027 08:00:00 +0000</pubDate>
+      <content:encoded>&lt;img src="https://www.chosun.com/resizer/v2/5IGLZDMABVE3FH4TEHBX53HF5E.jpg?auth=67b64aeaf47c28fa02dc263af79116256eae079c70a8b66c21dc10712506b4af&amp;smart=true&amp;width=1232&amp;height=652" alt="" height="652" width="1232"/&gt;&lt;p&gt;조선일보의 ‘오늘의 운세’를 2017년부터 연재한 금오산방(金烏山房) 한소평 강주. 그가 풀어주는 띠별·나이별 운세를 매일 아침 전해드립니다.&lt;/p&gt;</content:encoded>
+      <media:content url="https://www.chosun.com/resizer/v2/5IGLZDMABVE3FH4TEHBX53HF5E.jpg?auth=67b64aeaf47c28fa02dc263af79116256eae079c70a8b66c21dc10712506b4af&amp;smart=true&amp;width=1232&amp;height=652" type="image/jpeg" height="652" width="1232">
+        <media:credit role="author" scheme="urn:ebu"/>
+      </media:content>
+    </item>
+    <item>
+      <title>한파 몰아친 새해 첫 주말, 서울 도심 곳곳서 ‘대법원장 탄핵’ 찬반 집회</title>
+      <link>https://www.chosun.com/national/national_general/2027/01/02/WJ6WGLMSC5A4PBENFQPLXODHTM/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2027/01/02/WJ6WGLMSC5A4PBENFQPLXODHTM/</guid>
+      <dc:creator>김도연 기자</dc:creator>
+      <description/>
+      <pubDate>Sat, 02 Jan 2027 07:56:05 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/E7VROCX53ROBHBH56R6QG6ZMBQ.JPG"&gt;&lt;figcaption&gt;&lt;small&gt;(서울=뉴스1) 김재이 기자 = 2일 오후 서울 종로구 안국역 인근에서 열린 촛불행동 조희대 대법원장 탄핵 촉구 집회에서 참가자들이 손피켓을 들고 조 대법원장의 파면을 촉구하고 있다. 2027.1.2/뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;영하권 한파가 몰아친 새해 첫 주말인 2일 서울 도심 곳곳에서 조희대 대법원장 탄핵소추를 둘러싼 찬반 집회가 잇따라 열렸다.&lt;br&gt;&lt;br&gt;이날 오후 서울 종로구 광화문 일대에서는 자유통일당 주최로 조 대법원장 탄핵에 반대하는 집회가 열렸다. 기온이 영하 5도까지 내려가고 강풍이 불어 체감 온도가 영하 7도를 기록했지만 경찰 비공식 추산 1500여 명이 모였다. 이들은 태극기와 성조기를 흔들며 “대법원장 탄핵 반대” “이재명은 물러가라” 등의 구호를 외쳤다.&lt;br&gt;&lt;br&gt;영등포구 여의도 국회 인근에서도 탄핵 반대 집회가 이어졌다. 연단에 오른 한 참석자는 “독재는 말로 멈추지 않는다. 자유를 빼앗고 국민 주권을 무너뜨린다”며 “민주주의는 침묵하는 사람을 지켜주지 않는다. 우리가 직접 행동해야 한다”고 주장했다.&lt;br&gt;&lt;br&gt;국민의힘 역시 이날 오후 6시부터 종로구 송현공원 앞에서 탄핵 반대 집회를 예고했다. 경찰에 신고된 집회 인원은 1만명이다.&lt;br&gt;&lt;br&gt;반면 종로구 헌법재판소 인근에서는 촛불행동이 조 대법원장 파면을 요구하는 맞불 집회를 열었다. 경찰 비공식 추산 600여 명이 모인 자리에서는 “내란 공범 조희대를 파면하라” “공문서 조작 혈세 도둑 조희대를 수사하라”는 구호가 나왔다.&lt;br&gt;&lt;br&gt;한 참가자는 발언에서 “(조 대법원장 측이) 본안 심리 전에 탄핵소추로도 불가능하고 어림도 없는 소리다”라며 “헌법재판소 본안 심리를 앞두고 증거 인멸을 시도할 것이 명백하다”고 말했다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>음주운전 압수차량 연 1000대 넘어⋯ 재범률 여전히 40%대</title>
+      <link>https://www.chosun.com/national/national_general/2027/01/02/J52HDMNY7VCQ7AWRVLXUCHYPXQ/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2027/01/02/J52HDMNY7VCQ7AWRVLXUCHYPXQ/</guid>
+      <dc:creator>김도연 기자</dc:creator>
+      <description/>
+      <pubDate>Sat, 02 Jan 2027 05:51:40 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/5SZEZGGL5ZGH7FHXEDLWDOV6VY.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;/일러스트=정다운&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;음주운전으로 사망사고 등 중대범죄를 저질러 압수된 차량이 연간 1000대를 넘어섰다.&lt;br&gt;&lt;br&gt;경찰청이 더불어민주당 황희 의원실에 제출한 자료를 보면, 음주운전으로 압수된 차량은 2023년 173대에서 2024년 365대, 지난해 1173대로 집계됐다. 매년 2배 이상 늘어난 셈이다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/PCNMAYPR7BHKZLA7EXIY5VCANA.png"&gt;&lt;figcaption&gt;&lt;small&gt;/그래픽=조선디자인랩 오어진&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;지역별로는 경기남부경찰청이 343대로 가장 많았다. 이어 서울경찰청 183대, 경기북부경찰청 114대, 경남경찰청 71대, 부산경찰청 68대 등이 뒤를 이었다. 수도권 압수 차량은 679대로 전체의 57.9%를 차지했다.&lt;br&gt;&lt;br&gt;현행 기준상 경찰은 음주·약물운전 사망사고나 상습 음주·약물운전 사고 등의 경우 차량을 압수할 수 있다. 압수 차량은 검찰 송치 뒤 법원에서 몰수 판결이 확정되면 공매 등을 거쳐 국고로 귀속된다.&lt;br&gt;&lt;br&gt;경찰은 2023년 7월 ‘음주운전 근절을 위한 경·검 합동 대책’으로 상습 음주운전자 차량 압수 기준을 도입한 뒤 요건을 강화해 왔다.&lt;br&gt;&lt;br&gt;하지만 음주운전 재범은 여전히 끊이질 않고 있다. 지난해 4월 삼성화재 교통안전문화연구소가 발표한 자료를 보면, 2024년 음주운전 재범률은 43.1%였다. 음주운전 단속·처벌을 강화한 ‘윤창호법’ 시행 전인 2018년(44.7%)과 비슷한 수준이다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>새벽 3시, 보여준 민주주의... 쓰레기 한점 남기지 않았다</title>
+      <link>https://www.chosun.com/national/national_general/2026/12/19/IA2QXX4C4JF7JI5JCF2JZ4WNIA/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/12/19/IA2QXX4C4JF7JI5JCF2JZ4WNIA/</guid>
+      <dc:creator>오유진 기자</dc:creator>
+      <description/>
+      <pubDate>Sat, 19 Dec 2026 05:00:10 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/L2LBCHI7VNAMPPITLY2UAD6CY4.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;고려대 학생총회가 끝난 지 6시간 뒤인 18일 오전 서울 성북구 고려대 중앙광장. 학생 2000여 명이 밤새 머문 자리지만 쓰레기가 보이지 않는다. 고려대 학내 커뮤니티 '고파스'에 올라온 사진이다. /고파스 캡처&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;조희대 대법원장 탄핵소추 규탄 결의안을 채택한 고려대 학생총회가 끝난 뒤 학생들이 광장을 직접 치우고 떠난 사실이 알려지며 화제가 되고 있다.&lt;br&gt;&lt;br&gt;19일 대학가에 따르면, 지난 18일 고려대 학내 커뮤니티 ‘고파스’ 자유게시판에 ‘어제 2000명이 남기고 간 쓰레기’라는 제목의 글이 올라왔다. 첨부된 사진 속 서울 성북구 안암캠퍼스 중앙광장엔 종이컵 하나, 비닐봉지 하나 보이지 않았다. 학생 2000여 명이 17일 오후 6시 30분부터 다음 날 새벽 3시 30분까지 9시간 동안 머문 자리였다. 이 글은 이날 오후까지 조회 수 5000여 회를 기록했다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/XRSOY4YRNJABJEPTDTDVS7FP5U.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;지난 18일 오전 고려대 학내 커뮤니티 '고파스'에 '어제 2000명이 남기고간 쓰레기'라는 제목으로 올라온 글. 학생총회가 열렸던 중앙광장 사진과 함께 "없음 ㄷㄷ"이라고 적혀 있다. /고파스 캡처&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/BKNBXOIB7JCGZEMKGZF7WN6KXE.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;18일 새벽 서울 성북구 고려대 중앙광장에서 학생총회가 열렸다. 학생들이 종이를 들어 찬성 의사를 표시하고 있다. 이날 총회에 참석한 학생 2201명 중 2166명이 조희대 대법원장 탄핵소추 규탄 결의안에 찬성했다. /더팩트&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;총회에 참석했다는 한 학생은 “어제 (학생총회가) 끝났을 때 비대위 분들이 중광(중앙광장) 대관이 어렵게 된 것이니 다음 후배들을 위해 깔끔하게 청소하고 가 주실 것을 말씀해 주셨다”며 “그래서 선배님들께 누가 되지 않게 깔끔히 치우고 갔다”는 댓글을 달았다.&lt;br&gt;&lt;br&gt;졸업생들의 댓글도 이어졌다. “진짜 우리 후배들 너무 멋있네”라는 댓글이 가장 많은 공감을 받았다. “자꾸 학교 졸업했는데 학교 가고 싶게 하지 마”라는 반응도 나왔다. 한 졸업생은 “눈앞에 ‘고잠’(고려대 잠바) 입고 식당에서 나타나기만 해봐라 밥값 술값 다 결제해준다”고 했다. 고잠은 고려대 학생들이 입는 단체 점퍼를 말한다.&lt;br&gt;&lt;br&gt;</content:encoded>
+      <media:content url="https://www.chosun.com/resizer/v2/RQFGA4I4YBDZDHQE3BQWK66N24.jpg?auth=8ea5ef4bcb42f32a250cbdbf5fc532cae331e9ac77af896e361e71e9c2f6a7e9&amp;smart=true&amp;width=4800&amp;height=2700" type="image/jpeg" height="2700" width="4800"/>
+    </item>
+    <item>
       <title>청년 정규직 3년 새 38만명 줄어…청년 비정규직 비중 46% </title>
       <link>https://www.chosun.com/national/labor/2027/01/02/NI7VVEWRPRENLCK6W52N5L6FSE/</link>
       <guid isPermaLink="true">https://www.chosun.com/national/labor/2027/01/02/NI7VVEWRPRENLCK6W52N5L6FSE/</guid>
@@ -873,36 +961,6 @@
       <content:encoded>&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/GBSWGOBSG5SDMOBTGIYDQNBVME.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;공소청/뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;결혼을 약속한 남자친구에게 수면제를 먹인 뒤 흉기로 살해한 혐의로 구속 기소된 30대 여성의 신상이 공개된다.&lt;br&gt;&lt;br&gt;청주지방공소청 제천지청은 살인과 절도, 마약류 관리법 위반 혐의로 구속 기소한 30대 여성 A씨의 신상 정보를 공개하기로 결정했다고 31일 밝혔다. 범행의 잔혹성과 재범 방지 필요성 등을 고려한 조치다. A씨의 이름과 나이, 얼굴 사진(머그샷)은 내년 1월 6일부터 30일간 제천지청 홈페이지에 게시된다.&lt;br&gt;&lt;br&gt;앞서 피해자 유족은 A씨의 신상 공개를 요구해 왔다. 유족은 최근 수사기관으로부터 피해자 B씨가 흉기에 100차례 이상 찔렸다는 설명을 들었다며 범행의 잔혹성과 계획성을 주장했다.&lt;br&gt;&lt;br&gt;A씨는 지난 5일 오전 0시 40분쯤 충북 제천시 장락동의 한 아파트에서 동거하던 남자친구 B(30대)씨를 흉기로 찔러 살해한 혐의를 받는다.&lt;br&gt;&lt;br&gt;두 사람은 지난 5월 약사 모임에서 만나 교제를 시작했다. 내년 4월 결혼식을 올리기로 하고 신혼집에서 함께 살았지만, 성격 차이로 갈등을 빚다 B씨가 파혼을 통보한 것으로 알려졌다.&lt;br&gt;&lt;br&gt;조사 결과 A씨는 파혼 통보를 받은 뒤 B씨에게 마지막으로 저녁을 함께 먹자고 제안했다. 이후 졸피뎀 성분의 수면제를 탄 음료를 먹이고 흉기를 휘두른 것으로 파악됐다. 수면제는 자신이 운영하는 약국에서 미리 준비한 것으로 조사됐다.&lt;br&gt;&lt;br&gt;범행 직후 A씨는 술을 마신 채 차를 몰고 언니가 사는 서울로 향했다. 도중 가드레일을 들이받자 자신을 도우려던 다른 운전자의 차량을 훔쳐 달아났다. 이후 또다시 가드레일을 들이받는 사고를 냈다. A씨는 경찰에서 남자 친구를 살해한 뒤 스스로 목숨을 끊으려 일부러 사고를 냈다는 취지로 진술한 것으로 전해졌다.&lt;br&gt;&lt;br&gt;범행은 가족의 신고를 계기로 드러났다. A씨의 언니는 동생이 남자 친구와 다툰 것으로 보이는데 연락이 닿지 않자 신변을 걱정해 경찰에 신고했다.&lt;br&gt;&lt;br&gt;이후 가족이 A씨를 만났다고 경찰에 알렸지만, 경찰은 신고를 종결하기 전 A씨의 안전을 직접 확인하기 위해 파출소 방문을 요구했다. A씨는 혈흔이 묻은 옷을 입고 서울의 한 파출소를 찾았다. 이를 수상히 여긴 경찰이 경위를 묻자 범행을 털어놓았고, 현장에서 긴급 체포됐다.&lt;br&gt;&lt;br&gt;공소청은 A씨가 수면제를 미리 준비하는 등 계획적으로 범행한 것으로 보고 이날 구속 기소했다.&lt;br&gt;&lt;br&gt;</content:encoded>
     </item>
     <item>
-      <title>10대 전 연인 살해한 40대 구속… “새 남자친구와 비교해 격분”</title>
-      <link>https://www.chosun.com/national/regional/2026/12/31/W7G2XM7SZRFMJDAWTUAFIYUWTU/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/regional/2026/12/31/W7G2XM7SZRFMJDAWTUAFIYUWTU/</guid>
-      <dc:creator>김해=김주영 기자</dc:creator>
-      <description/>
-      <pubDate>Thu, 31 Dec 2026 08:23:40 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/62WQBCC4GB52G3XJZ5EAKJ5FLY.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;김해 중부경찰서 전경. /뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;경남 김해중부경찰서는 말다툼 끝에 전 연인인 10대 여성을 목 졸라 살해한 혐의(살인)로 40대 남성 A씨를 구속했다고 31일 밝혔다.&lt;br&gt;&lt;br&gt;A씨는 지난 26일 오후 경남 김해시의 한 차량 안에서 과거 교제한 B씨와 말다툼을 벌이다 성인인 B씨를 목 졸라 살해한 혐의를 받는다.&lt;br&gt;&lt;br&gt;경찰에 따르면, A씨는 사건 당일 B씨에게 잠깐만 만나 달라고 연락해 함께 차를 타고 이동하던 중 범행을 저질렀다. 그는 경찰 조사에서 B씨가 새 남자친구와 자신을 비교하는 듯한 말을 해 격분했다고 진술한 것으로 알려졌다.&lt;br&gt;&lt;br&gt;A씨는 범행 후 경북 포항시 구룡포로 이동해 바다에 뛰어들었으나 물살이 거세자 스스로 빠져나왔다.&lt;br&gt;&lt;br&gt;이튿날 오전 B씨의 가족으로부터 가출 신고를 받은 경찰은 CCTV 영상을 통해 B씨가 A씨 차에 타고 이동하는 모습을 확인하고 추적에 나섰다. 경찰은 경남 양산시의 한 졸음쉼터에서 A씨를 붙잡았다. 차 안에 있던 B씨는 이미 숨진 상태였다.&lt;br&gt;&lt;br&gt;경찰은 A씨를 창원지방공소청에 송치할 방침이다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>‘청와대 학생총회 저지 공문’ 허위 글… 경찰, 내사 착수</title>
-      <link>https://www.chosun.com/national/national_general/2026/12/31/22WLKKBOPRDELC75WJFBWSXUDU/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/12/31/22WLKKBOPRDELC75WJFBWSXUDU/</guid>
-      <dc:creator>수원=김은진 기자</dc:creator>
-      <description/>
-      <pubDate>Thu, 31 Dec 2026 07:59:34 +0000</pubDate>
-      <content:encoded>&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MQ3GKMDEHFTDCNBSGE3TENBSMY.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;경기남부경찰청 전경. /뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;‘청와대 학생총회 저지 공문’ 허위 글과 관련해 경찰이 SNS 계정 운영자들을 상대로 입건 전 조사(내사)에 착수했다.&lt;br&gt;&lt;br&gt;경기남부경찰청 사이버수사과는 전기통신기본법 위반 혐의와 관련해 해당 글을 게시한 SNS 계정 명의자들을 조사하고 있다고 31일 밝혔다.&lt;br&gt;&lt;br&gt;이번 조사는 청와대가 허위 사실 유포 행위에 대해 수사를 의뢰했고, 경찰청 본청을 거쳐 경기남부경찰청에 배당되면서 시작됐다. &lt;br&gt;&lt;br&gt;문제가 된 글은 최근 대학가에서 진행되는 학생총회와 관련해 청와대가 각 대학 총장에게 이를 막아달라는 공문을 보냈고, 공문을 받은 이길여 가천대 총장이 항의성 답신을 보냈다는 내용이다. 이러한 논란에 청와대는 지난 29일 김성완 대변인의 언론 공지를 통해 “전혀 사실이 아니다”라며 수사 의뢰 방침을 밝혔다.&lt;br&gt;&lt;br&gt;가천대도 같은 날 청와대 공문을 받거나 답신을 보낸 사실이 전혀 없다며 게시물 내용을 전면 부인하는 공식 입장을 냈다.&lt;br&gt;&lt;br&gt;경찰은 우선 게시글 작성자와 최초 유포자 등을 특정해 정확한 게시·전파 경위를 확인할 방침이다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)</title>
-      <link>https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/</guid>
-      <dc:creator>한소평</dc:creator>
-      <description/>
-      <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
-      <content:encoded>&lt;img src="https://www.chosun.com/resizer/v2/5IGLZDMABVE3FH4TEHBX53HF5E.jpg?auth=67b64aeaf47c28fa02dc263af79116256eae079c70a8b66c21dc10712506b4af&amp;smart=true&amp;width=1232&amp;height=652" alt="" height="652" width="1232"/&gt;&lt;p&gt;조선일보의 ‘오늘의 운세’를 2017년부터 연재한 금오산방(金烏山房) 한소평 강주. 그가 풀어주는 띠별·나이별 운세를 매일 아침 전해드립니다.&lt;/p&gt;</content:encoded>
-      <media:content url="https://www.chosun.com/resizer/v2/5IGLZDMABVE3FH4TEHBX53HF5E.jpg?auth=67b64aeaf47c28fa02dc263af79116256eae079c70a8b66c21dc10712506b4af&amp;smart=true&amp;width=1232&amp;height=652" type="image/jpeg" height="652" width="1232">
-        <media:credit role="author" scheme="urn:ebu"/>
-      </media:content>
-    </item>
-    <item>
       <title>대학생들 “민주당 안 변하면, 1월 8일 여의도서 2차 총궐기”</title>
       <link>https://www.chosun.com/national/national_general/2026/12/31/L76MC2A4QBDTFLAVP5Q7KDOU7A/</link>
       <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/12/31/L76MC2A4QBDTFLAVP5Q7KDOU7A/</guid>
@@ -917,66 +975,6 @@
     seephoto@yna.co.kr/2026-12-31 15:34:06/
 &lt;저작권자 ⓒ 1980-2026 ㈜연합뉴스. 무단 전재 재배포 금지, AI 학습 및 활용 금지&gt;</media:description>
         <media:credit role="author" scheme="urn:ebu">박희원</media:credit>
-      </media:content>
-    </item>
-    <item>
-      <title>구조 대상 60대 순찰차로 치어 숨지게 한 경찰관 송치</title>
-      <link>https://www.chosun.com/national/incident/2026/12/31/G53UUIPYCFBCFEFGIERECKN6AQ/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/incident/2026/12/31/G53UUIPYCFBCFEFGIERECKN6AQ/</guid>
-      <dc:creator>인천=이현준 기자</dc:creator>
-      <description/>
-      <pubDate>Thu, 31 Dec 2026 07:23:37 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MEZDIZRXMY4TEMBSGQ2DQMJUGI.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;경찰 로고 / 뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;한밤 도로에 쓰러져 있던 60대 여성을 순찰차로 치어 숨지게 한 현직 경찰관이 공소청에 넘겨졌다. &lt;br&gt;&lt;br&gt;인천 서부경찰서는 교통사고처리 특례법상 치사 혐의로 미추홀경찰서 소속 순경 20대 A씨를 인천지방공소청에 송치했다고 31일 밝혔다. &lt;br&gt;&lt;br&gt;A씨는 지난 7월 3일 오전 0시 45분쯤 인천시 미추홀구 숭의동의 한 주택가 이면도로에서 순찰차를 운행하던 중 60대 여성 B씨를 치어 숨지게 한 혐의를 받고 있다. &lt;br&gt;&lt;br&gt;“도로에 사람이 쓰러져 있다”는 신고를 받고 동료 경찰관과 함께 출동한 A씨는 구조 대상자인 B씨를 친 것으로 조사됐다. B씨는 당시 술에 취해 이면도로에 쓰러진 것으로 파악됐다.&lt;br&gt;&lt;br&gt;A씨는 “어두워서 B씨가 누워있는 것을 제대로 보지 못했다”는 취지로 진술한 것으로 알려졌다. &lt;br&gt;&lt;br&gt;경찰은 현장 검증과 국립과학수사연구원 부검 결과 등을 토대로 A씨가 운전 당시 주의 의무 위반 등 혐의가 있다고 봤다. &lt;br&gt;&lt;br&gt;경찰 관계자는 “치사 혐의 외에 다른 범죄 혐의는 없는 것으로 판단됐다”고 했다. &lt;br&gt;&lt;br&gt;한편 미추홀경찰서는 A씨에 대한 징계 절차를 밟을 예정이다. &lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>국힘, 배현진 징계 무효에 항소... 裵 “거머리 정치, 대표 연명쇼”</title>
-      <link>https://www.chosun.com/national/national_general/2026/12/31/PC6EUDNN4ZDJ3KWJKT43SL2Y2M/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/national_general/2026/12/31/PC6EUDNN4ZDJ3KWJKT43SL2Y2M/</guid>
-      <dc:creator>윤성은 기자</dc:creator>
-      <description/>
-      <pubDate>Thu, 31 Dec 2026 06:02:34 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/GZSDMMZYMM3WEYZSGI3DMMTGGU.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;배현진 국민의힘 의원이 24일 서울 여의도 국회 소통관에서 '당원권 1년 정지' 징계 무효 소송 승소 관련 기자회견을 마친 후 회견장을 나서고 있다./뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;국민의힘이 배현진 국민의힘 의원에 대한 ‘당원권 정지 1년’ 징계를 무효로 판단한 법원 판결에 불복해 항소했다. &lt;br&gt;&lt;br&gt;국민의힘은 배 의원이 제기한 징계 무효 확인 소송에서 원고 승소 판결을 내린 1심 판결에 대한 항소장을 서울남부지방법원에 31일 제출했다. &lt;br&gt;&lt;br&gt;앞서 2월 국민의힘 윤리위원회는 배 의원이 자신을 비판한 누리꾼의 미성년 손녀 사진을 페이스북에 게시한 것이 아동 인권을 침해했다며 ‘당원권 정지 1년’ 중징계를 내렸다. 배 의원은 이에 불복해 징계 무효 확인 소송을 제기했다. &lt;br&gt;&lt;br&gt;지난 24일 서울남부지법 민사합의15부(재판장 윤찬영)는 배 의원이 국민의힘을 상대로 낸 징계 무효 확인 소송 1심에서 원고 승소로 판결했다. &lt;br&gt;&lt;br&gt;재판부는 배 의원의 사진 게시 행위가 “초상권 침해로 위법 행위”라며 “당이 징계할 수 있다”고 보면서도 “당원권 정지 1년은 지나치게 과다하다”고 판단했다. 윤리위에서 “충실한 심의가 이루어졌다고 보기 어렵다”고도 했다. &lt;br&gt;&lt;br&gt;배 의원은 국민의힘의 항소 결정을 “당 대표 연명쇼” “여지껏 본적 없는 거머리 정치”라고 비판했다. 배 의원은 이날 페이스북에 “장 대표는 당규에 따라 잘못된 징계를 취소하고 당의 상처를 봉합할 기회를 걷어차고 당력을 낭비하는 무책임을 또 선택했다”고 썼다. &lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>홍성교도소 수용자 도주 시도…폭행당한 교도관 안와골절</title>
-      <link>https://www.chosun.com/national/court_law/2026/12/31/DYTYHW4PXNA3HBAQR5ZGEBB7HU/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/court_law/2026/12/31/DYTYHW4PXNA3HBAQR5ZGEBB7HU/</guid>
-      <dc:creator>지혜진 기자</dc:creator>
-      <description/>
-      <pubDate>Thu, 31 Dec 2026 06:01:48 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/7J46ZK2YAZGYTE67NDVNHUICDU.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;/일러스트=조선디자인랩·Midjourney&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;충남 홍성교도소에서 수용자가 교도관을 폭행해 얼굴 부위에 부상을 입힌 뒤 도주를 시도하다 붙잡혔다.&lt;br&gt;&lt;br&gt;법무부 교정본부는 지난 24일 홍성교도소에서 수용자 A씨가 교도관을 폭행한 뒤 건물 배관을 타고 옥상으로 올라갔다가 붙잡혔다고 31일 밝혔다. &lt;br&gt;&lt;br&gt;당시 실외 운동 중이던 A씨는 몸 상태가 좋지 않다며 수용동으로 먼저 복귀하겠다는 의사를 밝혔다. 이에 교도관이 수용동 출입문을 열어주던 중 A씨는 뒤에서 교도관을 가격했다.&lt;br&gt;&lt;br&gt;A씨는 폭행 직후 건물 배관을 타고 옥상으로 올라가 도주를 시도했으나 교정본부에 붙잡혔다.&lt;br&gt;&lt;br&gt;피해 교도관은 안와골절 진단을 받고 현재 병원에 입원해 치료받고 있다.&lt;br&gt;&lt;br&gt;통상 교도소에서는 수용자 20~30명이 한 조를 이뤄 30분간 실외 운동을 하며 교도관 1명이 이들을 관리한다. A씨는 독거 수용자여서 폭행 당시 5명이 한 조를 이뤄 실외 운동을 하고 있던 것으로 알려졌다. &lt;br&gt;&lt;br&gt;교정본부는 A씨를 조사·징벌 수용동에 분리해 범행 동기와 구체적인 사건 경위 등을 조사하고 있다.&lt;br&gt;&lt;br&gt;</content:encoded>
-      <media:content url="https://www.chosun.com/resizer/v2/4TEW5X4FB5DJLEBTW3KDDKY6FU.jpg?auth=69d5833e7f6de171204887ce036264d3a855c9d212a7868e7695e28781191a53&amp;smart=true&amp;width=500&amp;height=281" type="image/jpeg" height="281" width="500">
-        <media:description type="plain">//첨부용// 삽화 사건사고 그래픽 교도소 폭행 재소자 폭행</media:description>
-      </media:content>
-    </item>
-    <item>
-      <title>조희대 측 “대법원장, 격려금 지급주체 아냐”</title>
-      <link>https://www.chosun.com/national/court_law/2026/12/31/RTKLCVZA2JBAVJPXUJ4VMTGCII/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/court_law/2026/12/31/RTKLCVZA2JBAVJPXUJ4VMTGCII/</guid>
-      <dc:creator>이민경 기자</dc:creator>
-      <description/>
-      <pubDate>Thu, 31 Dec 2026 06:47:23 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/AQ4WYO2EABOKZJ7H5F33R4AA7Y.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;조희대 대법원장 탄핵 심판 첫 변론준비기일이 열린 지난 29일 서울 종로구 헌법재판소에서 조 대법원장의 법률대리인단 이종석 전 헌법재판소장이 심판정에 입장하기 전 취재진 앞에 입장을 밝히고 있다. 왼쪽부터 이진혁·이은애·이종석·이정민 법률대리인. 연합뉴스&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;조희대 대법원장 법률대리인단이 탄핵소추 사유 중 하나인 ‘대법관 격려금 지급’과 관련해 법률상 대법원장은 격려금 지급 주체가 될 수 없다며 국회 탄핵소추단의 주장을 반박했다.&lt;br&gt;&lt;br&gt;조 대법원장 대리인단은 31일 보도자료를 내고 “법률상 대법원장이 격려금의 지급주체가 될 수 없음이 명백하다”고 밝혔다. &lt;br&gt;&lt;br&gt;이날 탄핵소추단장인 더불어민주당 서영교 의원은 기자회견을 열고 조 대법원장이 대법관들에게 격려금을 지급한 점을 확인했다는 취지의 감사원 답변서를 공개했다. 지난 10월 국회 법제사법위원회 질의에 따라 작성된 이 답변서에서 감사원은 “격려금 지급 관련 회계 관계 서류와 법원행정처 재무 담당관실의 확인서 등을 통해 대법원장이 대법관 및 법원행정처장에게 격려금을 지급한 사실을 확인했다”고 했다. &lt;br&gt;&lt;br&gt;탄핵소추단은 지난 30일 감사원이 대법원 감사 과정에서 올해 3월 작성한 내부 문건도 언급했다. 해당 문건에도 대법원장이 격려금 지급 주체로 적혀 있는 것으로 알려졌다.&lt;br&gt;&lt;br&gt;그러나 조 대법원장 대리인단은 “국가재정법 6조 3항에서 중앙관서의 장을 ‘법원행정처장’으로 정했다”며 “그 취지는 이 사건과 같이 예산 집행과 관련해 대법원장에게 논란이 발생할 것을 사전에 차단하기 위해서다”라고 반박했다. 그러면서 “소추단 측은 격려금 지급주체가 대법원장이고 격려금의 지급은 국가재정법 위반이라는 취지로 주장하지만, 국가재정법과 법원조직법에 따르면 대법원 예산의 집행은 법원행정처장의 사무이고 대법원장은 이와 무관하므로 격려금 지급과 관련된 소추사유는 대법원장에 대한 탄핵사유가 될 수 없음이 명백하다”고 했다.&lt;br&gt;&lt;br&gt;조 대법원장 대리인단은 탄핵소추단이 제시한 감사원 자료의 신빙성에도 의문을 제기했다.&lt;br&gt;&lt;br&gt;대리인단은 지난 29일 첫 변론준비기일에서 탄핵소추단 측이 제시한 올해 8월 자 감사원 정기감사 최종보고서에는 격려금 지급 주체가 대법원장이라는 내용이 없고, ‘주의’ 대상도 법원행정처장으로 특정돼 있다고 했다. 또 “주의 조치 이유는 ‘2025년도 대법원 예산 및 기금운용계획 집행지침’이라는 법원행정처 지침을 위반하였다는 것”이라며 “헌법과 법률을 위반했다는 이유가 전혀 아니었다”고 했다. &lt;br&gt;&lt;br&gt;탄핵소추단이 지난 30일 언급한 감사원 내부 문건에 대해서도 “감사원 내부 문건이라고 하는데, 시기상 대법원 감사 중 작성한 것으로 보인다”며 “감사원은 지난 8월경 최종 감사보고서를 작성했으므로, 그 이전 감사 중 작성된 내부 문건을 근거로 최종 감사보고서의 내용을 번복할 수는 없다”고 했다.&lt;br&gt;&lt;br&gt;또한 지난 10월 법사위 질의에 따라 작성된 감사원 답변서에 대해서는 “감사원의 답변 근거인 ‘격려금 지급 관련 회계관계서류’와 ‘법원행정처 재무담당관실의 확인서’ 등을 확인할 수 없어 그 신빙성은 최종 감사보고서 에 미치지 못한다”고 지적했다.&lt;br&gt;&lt;br&gt;조 대법원장 대리인단은 “탄핵소추단 측이 탄핵소추로 헌재 탄핵심판이 개시된 이후에 헌재의 증거 채부 결정을 받지 않고 국회의원의 권한을 이용해 취득 경위가 불명확한 감사원의 내부 자료를 근거로 주장하는 것은 적절하지 않다”며 “현재 대법원장은 권한이 정지된 상태로서 대법원이나 법원행정처에 어떠한 접촉도 할 수 없고 실제로 하고 있지 않아 관련 자료를 입수할 수 없는 상황과 비교할 때 위와 같은 소추단 측의 행위는 공정하지도 않다”고 덧붙였다.&lt;br&gt;&lt;br&gt;헌재는 내년 1월 12일 조 대법원장 탄핵심판의 2차 변론준비기일을 열고 증인 채택 여부 등을 논의할 예정이다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>이용철 법무장관 신년사 “새 형사사법, 수사·기소 분리 안착”</title>
-      <link>https://www.chosun.com/national/court_law/2026/12/31/EAATIFQ6VRH7JLMMTD64UVYMOU/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/court_law/2026/12/31/EAATIFQ6VRH7JLMMTD64UVYMOU/</guid>
-      <dc:creator>박혜연 기자</dc:creator>
-      <description/>
-      <pubDate>Thu, 31 Dec 2026 06:26:48 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/OUYWI725LFIGPJ33C3GBT6B33A.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;이용철 법무부 장관. /뉴시스&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;이용철 법무부 장관과 이정현 검찰총장 후보자(공소청 차장검사)가 2027년 신년사에서 수사·기소 분리로 달라진 형사 사법 체계를 안착시키겠다고 밝혔다.&lt;br&gt;&lt;br&gt;이용철 장관은 31일 신년사를 통해 “새로운 제도를 무사히 안착시켜 사법 정의 구현과 인권 보장이라는 실질적인 성과를 만들어야 한다”며 “공정하고 정확한 공소권 행사를 위해 수사기관과 긴밀한 협조 체계를 구축하는 한편, 수사권이 온전히 국민을 위해 행사되는지 감시하고 견제하는 역할을 충실히 수행하자”고 했다.&lt;br&gt;&lt;br&gt;이어 “소극적으로 제도를 안착시키는 데 그치지 않고 적극적으로 미비점을 개선해야 한다”며 “사건 처리가 지연되거나 공정성이 흔들리지 않는 새로운 ‘형사 사법 체계 2.0’을 만들어 가자”고 했다.&lt;br&gt;&lt;br&gt;이 장관은 촉법소년 연령 하향과 가석방 없는 무기형 도입을 추진하겠다고 밝혔다. 그는 “흉악 범죄에 대한 국민 불안을 해소하고, 죄에 상응하는 처벌이 이루어져야 할 것”이라고 했다. 이 밖에도 범죄 유형별 재범 방지 프로그램 운영, 보편적 출생 등록제 도입, 외국인 사회 통합 정책 확대 등을 올해 주요 과제로 제시했다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/GRRDEMDGGJSWEMZXGM2GCYTBMM.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;검찰총장 후보자로 지명된 이정현 검찰총장 직무대행이 지난 30일 서울 공소청에서 퇴근하며 취재진에 지명 소감을 밝히고 있다. /뉴스1&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;이 후보자도 이날 신년사에서 “개정 법령상 유예 기간이 종료됐고, 수사와 기소가 분리된 형사 사법 체계 아래에서 우리의 업무와 역할을 보다 구체적으로 정립해 나가야 하는 상황”이라고 했다. 이 후보자는 송치 사건의 기소 여부 결정, 구속영장 청구 전 피의자 면담 및 사실관계 확인, 보완 수사 요구와 이행 여부 점검 등 국민의 권익 보호를 위한 공소청의 역할이 더욱 중요해질 것이라고 했다.&lt;br&gt;&lt;br&gt;이 후보자는 공소청의 인력 배치와 조직 운영 방식도 재정비하겠다고 밝혔다. 그는 “줄어든 (공소청) 인력으로 인해 기존의 업무에 더하여 새롭게 부여된 업무까지 감당해야 하는 어려움도 있었다”며 “일선청의 여건과 업무의 성격, 구성원들의 업무 부담 등을 두루 고려하여 인력 배치와 업무 분장을 합리적으로 조정하고, 불필요한 업무와 절차는 줄여 나가겠다”고 했다. 달라진 업무 환경에 맞춰 검사실과 사무국의 구조 개편도 추진할 방침이다.&lt;br&gt;&lt;br&gt;이 후보자는 또 경찰·중대범죄수사청(중수청) 등 수사기관과의 소통과 협력을 강화하면서도 법과 원칙에 따라 국가소추기관으로서 공소청의 역할을 충실히 수행하겠다고 했다.&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>새해 결심 또 작심삼일? 습관 하나 만드는 데 66일 걸린다</title>
-      <link>https://www.chosun.com/national/welfare-medical/2026/12/31/JEHKFUZC3JGGTHOB5LFN7U2EHE/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/welfare-medical/2026/12/31/JEHKFUZC3JGGTHOB5LFN7U2EHE/</guid>
-      <dc:creator>김지원 기자</dc:creator>
-      <description/>
-      <pubDate>Thu, 31 Dec 2026 06:00:19 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/2IOY6MBFUVCEHOXAZ2SQJ3I7AI.png"&gt;&lt;figcaption&gt;&lt;small&gt;/AI 생성 이미지&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;새해부터는 매일 퇴근 후 운동을 하겠다고 굳게 다짐했지만, 나흘째 되는 날 야근을 마치고 집에 돌아오니 어느새 소파에 누워 스마트폰을 들여다보고 있다. 매년 새해 결심이 ‘작심삼일’로 끝나는 건 의지력이 부족해서일까.&lt;br&gt;&lt;br&gt;우리 뇌는 익숙한 행동을 할 때보다 새로운 행동을 할 때 더 많은 노력을 들인다. 매일 다니는 출근길은 다른 생각을 하면서도 쉽게 찾아갈 수 있지만, 처음 가는 길에선 끊임없이 표지판을 살펴야 하는 것과 같은 이치다. 운동으로 건강이 좋아지기까지는 오랜 시간이 걸리지만, 소파에 누워 스마트폰을 보면 당장 만족감을 느낄 수 있다는 점도 새해 결심을 지키기 어려운 이유다.&lt;br&gt;&lt;br&gt;실제로 영국 유니버시티칼리지런던(UCL) 연구팀은 96명을 대상으로 물 마시기, 과일 먹기, 운동하기 등 건강에 좋은 행동 한 가지를 정해 12주간 매일 같은 상황에서 반복하도록 했다. 이 가운데 습관 형성 과정이 뚜렷하게 나타난 39명을 분석한 결과, 의식적으로 노력하지 않아도 해당 행동을 하게 되기까지 66일(중앙값)이 걸리는 것으로 추정됐다. 개인에 따라 짧게는 18일, 길게는 254일이 걸렸다. 하루 정도 실천을 건너뛰어도 습관 형성에는 별다른 영향이 없었다.&lt;br&gt;&lt;br&gt;특히 스트레스를 많이 받으면 집중력과 충동 조절 능력 등이 떨어져 기존 습관으로 돌아가기 쉬워진다. 수면 부족 역시 집중력을 떨어뜨리고 피로감을 높여 새로 세운 계획을 실천하는 데 걸림돌이 된다.&lt;br&gt;&lt;br&gt;전문가들은 새해 결심을 오래 유지하려면 목표를 작게 세우고 기존 생활 습관과 연계하는 것이 좋다고 조언한다. 가령 ‘매일 한 시간 운동하기’보다 ‘저녁 식사 후 10분 걷기’로 목표를 정하는 식이다. 피곤한 날에도 지킬 수 있도록 ‘운동화를 신고 집 앞까지 나가기’ 같은 최소한의 목표를 따로 정해두는 것도 방법이다.&lt;br&gt;&lt;br&gt;이승훈 고려대 구로병원 정신건강의학과 교수는 “새로운 행동이 습관으로 자리 잡기까지는 충분한 시간과 반복적인 경험이 필요하다”며 “사흘 하고 하루 쉬었더라도 다시 시작하면 그 사흘은 실패가 아니라 연습이 된다”고 했다.&lt;br&gt;&lt;br&gt;</content:encoded>
-      <media:content url="https://www.chosun.com/resizer/v2/2IOY6MBFUVCEHOXAZ2SQJ3I7AI.png?auth=871fc0932b4816ffe56f8ae16943e4061579574851619d6f8698b19444009611&amp;smart=true&amp;width=1672&amp;height=941" type="image/png" height="941" width="1672">
-        <media:description type="plain">/AI 생성 이미지</media:description>
       </media:content>
     </item>
     <item>
