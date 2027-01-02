@@ -13,6 +13,24 @@
       <link>https://www.chosun.com</link>
     </image>
     <item>
+      <title>청년 정규직 3년 새 38만명 줄어…청년 비정규직 비중 46% </title>
+      <link>https://www.chosun.com/national/labor/2027/01/02/NI7VVEWRPRENLCK6W52N5L6FSE/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/labor/2027/01/02/NI7VVEWRPRENLCK6W52N5L6FSE/</guid>
+      <dc:creator>장윤 기자</dc:creator>
+      <description/>
+      <pubDate>Sat, 02 Jan 2027 00:23:39 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/DTK6HU27TZBGVMIO7W2Q7SNR5E.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;지난 4월 서울 성북구 성신여대에서 한 학생이 채용 정보 게시판을 살펴보고 있다./고운호 기자&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;최근 3년간 국내 임금 근로자 중 비정규직 비율이 높아진 것은 상당 부분 고령층 근로자가 증가한 데 따른 것이라는 분석이 나왔다. 반면 청년층에서는 비정규직보다 정규직 근로자가 더 큰 폭으로 감소하면서 고용의 질이 악화한 것으로 나타났다.&lt;br&gt;&lt;br&gt;2일 한국고용정보원이 발간한 ‘고용동향브리프’에 실린 ‘최근 비정규직 증가 추이의 원인’ 보고서에 따르면, 지난해 8월 기준 국내 임금 근로자 중 비정규직 비율은 38.5%였다. 2014년 32.2%였던 비정규직 비율은 2021년 38.4%까지 높아졌다가 2023년 37.0%로 낮아졌으나, 이후 다시 상승해 3년 새 1.5%포인트 올랐다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/Q3NGROFQANBHRESDLL6JIWO6KA.PNG"&gt;&lt;figcaption&gt;&lt;small&gt;/그래픽=조선디자인랩 오어진&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;보고서를 작성한 이정아 한국고용정보원 부연구위원이 비정규직 비율 상승 요인을 분석한 결과, 전체 상승분의 80.8%는 65세 이상 고령층 임금 근로자의 비율이 커진 데 따른 것으로 나타났다. 비정규직 비율이 상대적으로 높은 고령층 근로자가 늘면서 전체 비정규직 비율도 함께 높아졌다는 것이다.&lt;br&gt;&lt;br&gt;반면 청년 임금 근로자 중 비정규직 비율은 2023년 42.6%에서 지난해 46.0%로 3.4%포인트 상승했다. 같은 기간 청년 비정규직 근로자는 9만5000명 줄었으나 정규직 근로자는 이보다 4배가량 많은 38만3000명 감소했다.&lt;br&gt;&lt;br&gt;이 같은 정규직 근로자 감소는 청년 인구 감소만으로는 설명하기 어려운 것으로 나타났다. 청년 정규직 근로자 감소분 38만3000명 중 인구 감소에 따른 감소분은 13만9000명이었으며, 나머지 24만4000명은 정규직 고용 비율이 낮아진 데 따른 것으로 분석됐다. 청년 인구 감소와 별개로 정규직 일자리에 진입할 기회 자체가 줄어들었다는 것이다.&lt;br&gt;&lt;br&gt;이 부연구위원은 고령화가 지속되는 한 전체 비정규직 비중의 상승 압력이 구조적으로 이어질 것으로 전망했다. 청년층에 대해서는 “청년층 인구 감소 규모를 고려해도 정규직 진입 기회 축소가 지속된 것으로 보인다”며 “청년 인구 감소에 가려진 더 큰 청년 노동시장 문제가 있을 수 있으므로, 이에 대한 면밀한 관찰과 분석이 필요하다”고 지적했다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
+      <title>새해 첫 주말 강추위…전라권 폭설, 서울 아침 영하 10도</title>
+      <link>https://www.chosun.com/national/transport-environment/2027/01/02/GT3245MBIVFUPK6ONEPY74GJE4/</link>
+      <guid isPermaLink="true">https://www.chosun.com/national/transport-environment/2027/01/02/GT3245MBIVFUPK6ONEPY74GJE4/</guid>
+      <dc:creator>장윤 기자</dc:creator>
+      <description/>
+      <pubDate>Sat, 02 Jan 2027 00:05:52 +0000</pubDate>
+      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/GA2DMMZRMU2DKNDFHA4GKODBGY.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;전남광주 곳곳에 20㎝ 이상의 폭설이 내린 27일 광산구 수완동 한 아파트에서 시민이 눈길을 걷고 있다./뉴스1 &lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;새해 첫 토요일인 2일 전국 대부분 지역에 강추위가 이어지는 가운데 충남 서해안과 전라권, 제주도를 중심으로 비나 눈이 내리겠다. 일요일인 3일 밤에는 수도권에도 최대 7㎝의 눈이 내릴 전망이다.&lt;br&gt;&lt;br&gt;기상청에 따르면 2일 낮 최고기온은 영하 6도~영상 5도로 평년(영상 1~9도)보다 낮겠다. 중부지방과 경북 중·북부에 한파특보가 발효된 가운데 바람도 강하게 불어 체감온도는 더욱 낮겠다. 이날 오전 8시 기준 주요 지역 기온은 서울 영하 10.4도, 인천 영하 8.3도, 춘천 영하 13.6도, 대구 영하 4도 등이었다.&lt;br&gt;&lt;br&gt;3일 오전까지 예상 적설량은 전북 서해안과 광주·전남 서해안 및 중부 내륙 3~8㎝, 충남 서해안과 남부 내륙 1~5㎝, 제주도 산지 5~10㎝ 등이다. 전북 서해안에는 10㎝ 이상, 울릉도·독도에는 최대 20㎝의 눈이 쌓이는 곳도 있겠다.&lt;br&gt;&lt;br&gt;3일 아침 최저기온은 영하 15~영하 1도, 낮 최고기온은 영하 3도~영상 4도로 예보됐다. 수도권과 강원 내륙·산지, 충북을 중심으로 아침 기온이 영하 10도 안팎까지 떨어지겠다.&lt;br&gt;&lt;br&gt;3일 오후 충남 서해안에서 다시 눈이 내리기 시작해 밤에는 중부지방과 전라권, 경북 내륙 등으로 확대되겠다. 4일 새벽까지 예상 적설량은 서울·인천·경기 2~7㎝, 강원 내륙·산지와 충청권, 전북 1~5㎝ 등이다.&lt;br&gt;&lt;br&gt;특히 3일 늦은 밤 수도권에는 시간당 1~3㎝의 강한 눈이 내리면서 대설특보가 발효될 가능성이 있다. 낮에도 영하권에 머무는 지역이 많은 만큼 빙판길과 도로 살얼음에 각별히 주의해야겠다.&lt;br&gt;&lt;br&gt;</content:encoded>
+    </item>
+    <item>
       <title>[단독] 엘니뇨가 만든 가장 축축했던 12월</title>
       <link>https://www.chosun.com/national/transport-environment/2027/01/02/2V2ZCX642RG5BKDEY6MJ2WUL5Q/</link>
       <guid isPermaLink="true">https://www.chosun.com/national/transport-environment/2027/01/02/2V2ZCX642RG5BKDEY6MJ2WUL5Q/</guid>
@@ -960,24 +978,6 @@
       <media:content url="https://www.chosun.com/resizer/v2/2IOY6MBFUVCEHOXAZ2SQJ3I7AI.png?auth=871fc0932b4816ffe56f8ae16943e4061579574851619d6f8698b19444009611&amp;smart=true&amp;width=1672&amp;height=941" type="image/png" height="941" width="1672">
         <media:description type="plain">/AI 생성 이미지</media:description>
       </media:content>
-    </item>
-    <item>
-      <title>공소청 “구속영장 청구 전 검사 허가받아 범죄사실 열람·복사 가능”</title>
-      <link>https://www.chosun.com/national/court_law/2026/12/31/ILU2BUEI3REETGHXFUSMAWR46A/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/court_law/2026/12/31/ILU2BUEI3REETGHXFUSMAWR46A/</guid>
-      <dc:creator>김희래 기자</dc:creator>
-      <description/>
-      <pubDate>Thu, 31 Dec 2026 05:57:30 +0000</pubDate>
-      <content:encoded>공소청은 구속영장 청구 전 면담 때 피의자나 변호인이 경찰 등의 구속영장 신청서에 적힌 범죄사실의 열람·복사를 신청하면 검사가 허가할 수 있도록 지침을 개정했다고 31일 밝혔다. 그동안 피의자 측은 신청서상 구체적인 범죄사실을 모른 채 면담에 나서는 경우가 있었다.&lt;br&gt;&lt;br&gt;&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/M6PJK4ROONO63EUPMC6TJRI7X4.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;공소청 본청. /연합뉴스&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;구속영장 청구 전 면담은 경찰 등이 구속영장을 신청하면 검사가 법원에 영장을 청구하기 전 피의자를 만나 구속 필요성을 따지는 절차다. 검찰은 종전에도 법무부령인 ‘인권보호수사규칙’에 따라 피의자를 면담해 왔다. 그런데 지난 10월 2일 공소청 출범과 함께 시행된 개정 형사소송법에 면담 근거가 명시됐다.&lt;br&gt;&lt;br&gt;검사는 체포되지 않은 피의자를 원칙적으로 면담한다. 이미 체포된 피의자는 구속 필요성에 의문이 들거나 경찰이 기각된 영장을 같은 혐의로 재신청한 경우, 사회적 관심이 큰 사건 등일 경우 면담한다.&lt;br&gt;&lt;br&gt;검사는 수사에 지장이 우려되면 열람·복사를 일부 또는 전부 제한할 수 있다. 검사가 면담 일정을 통보할 때 혐의 요지를 알리고, 면담 후 영장 청구 여부도 통지할 수 있게 됐다.&lt;br&gt;&lt;br&gt;공소청은 또 압수수색의 적법성을 점검하는 지침을 신설했다. 형사소송법상 피의자 등은 종전에도 위법한 압수수색을 검사에게 직접 신고할 수 있었고, 검사는 수사기관에 시정을 요구할 수 있었다.&lt;br&gt;&lt;br&gt;앞으로 검사는 신고가 없어도 영장 청구 여부나 사건 기록을 검토할 때 수사기관이 영장 범위를 벗어나거나 사건과 무관한 전자정보를 불필요하게 수집·보관했는지 등을 점검해야 한다. 위법 사실이 확인되면 검사는 수사기관에 위법한 정보 탐색 중단이나 압수한 전자정보의 반환·삭제·폐기를 요구하고 이행 여부까지 확인해야 한다.&lt;br&gt;&lt;br&gt;</content:encoded>
-    </item>
-    <item>
-      <title>수영장선 남녀 합석 가능한데… 사우나 냉탕은 위법</title>
-      <link>https://www.chosun.com/national/welfare-medical/2026/12/31/PLDLTKUSGBASHO3CVEN3QWSIEM/</link>
-      <guid isPermaLink="true">https://www.chosun.com/national/welfare-medical/2026/12/31/PLDLTKUSGBASHO3CVEN3QWSIEM/</guid>
-      <dc:creator>조성호 기자</dc:creator>
-      <description/>
-      <pubDate>Thu, 31 Dec 2026 05:55:48 +0000</pubDate>
-      <content:encoded>&lt;figure&gt;&lt;img align="center" src="https://cloudfront-ap-northeast-1.images.arcpublishing.com/chosun/MSYX7CU5ZNBU7NGUTKYWRMGJTM.jpg"&gt;&lt;figcaption&gt;&lt;small&gt;&lt;/small&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;20·30대 사이에서 인기를 끈 서울 마포구의 한 ‘혼성 사우나’가 내년 1월부터 남녀 손님을 따로 받기로 했다. 남녀가 수영복이나 사우나복을 입고 함께 땀을 빼는 건 괜찮지만, 그 차림으로 냉탕까지 함께 쓰는 건 목욕장업 시설 기준에 어긋난다며 마포구가 시정을 요구했기 때문이다.&lt;br&gt;&lt;br&gt;31일 서울 마포구 서교동 ‘우사나 사우나 하우스’에 따르면, 이 업체는 전날 소셜미디어에 “1월부터는 평일과 주말 모두 성별을 구분하여 운영할 예정”이라고 공지했다. 지난 11월 문을 연 이곳은 화·목요일엔 남성, 수·금요일엔 여성만 받았다. 토·일요일엔 수영복이나 사우나복을 입은 남녀가 함께 이용할 수 있었다.&lt;br&gt;&lt;br&gt;주택을 개조한 이곳은 사우나 6개와 냉탕, 노천탕 등을 갖췄다. 이용료는 1인당 2시간에 3만9000원이다. 업체 측은 당초 내년 1월부터 혼성 운영일을 주 2일에서 4일(목~일요일)로 늘릴 계획이었다. 그러나 지난 29일 민원을 접수한 마포구가 현장 점검을 거쳐 시정을 요구하자 주말 혼성 운영도 접기로 했다.&lt;br&gt;&lt;br&gt;구청이 문제 삼은 건 남녀가 함께 쓰는 냉탕이었다. 이곳 2층에는 소금 사우나와 습식 사우나, 수온 15도의 냉탕이 한 공간에 있다. 마포구는 이 냉탕도 남녀를 구분해야 하는 목욕실로 봤다.&lt;br&gt;&lt;br&gt;공중위생관리법 시행규칙에 따르면 목욕실과 탈의실에는 만 4세(48개월) 이상 남녀가 함께 들어갈 수 없다. 반면 땀을 내는 공간인 ‘발한실’은 발한복(찜질복)을 입으면 남녀가 함께 쓸 수 있다. 정부는 2005년 찜질방을 목욕장업에 포함하면서 목욕실과 발한실을 구분해 설치하도록 했다. 일반 찜질방은 남녀가 따로 쓰는 목욕탕과 함께 쓰는 찜질 공간을 분리해 놓았다.&lt;br&gt;&lt;br&gt;이에 우사나 측은 탈의실과 샤워실을 남녀별로 분리했고, 구청에도 “사우나가 중심이고 냉탕은 부대시설”이라고 설명해 왔다고 밝혔다. 일부 이용객은 수영장이나 온천의 노천탕에선 수영복을 입고 남녀가 함께 물에 들어가는데 사우나 냉탕은 왜 안 되느냐고 했다. 마포구는 체육 시설인 수영장과 목욕장에 적용되는 법이 다르다고 설명했다. 또 우사나가 영업 신고 때 제출한 도면에는 남녀 동선이 나뉘어 있었다고 했다.&lt;br&gt;&lt;br&gt;보건복지부는 발한복을 입고 남녀가 함께 이용하는 사우나는 현행 규정으로도 운영할 수 있지만, 허용 여부는 업소별 구조와 영업 방식에 따라 달라진다는 입장이다. 복지부는 새로운 형태의 사우나가 늘어나는 만큼 업계 등의 의견을 들어 제도 개선이 필요한지 검토할 방침이다.&lt;br&gt;&lt;br&gt;</content:encoded>
     </item>
     <item>
       <title>빈소 없이 90분간 고인 추모... 새롭게 등장한 ‘작은 장례식’</title>
